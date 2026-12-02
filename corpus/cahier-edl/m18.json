@@ -1,0 +1,165 @@
+{
+ "id": "edl-18",
+ "titre": "Cahier d'étude de la langue · 18 · Compléments du verbe, du nom, de phrase",
+ "type": "manuel",
+ "auteur": "",
+ "oeuvre": "Dans mon cahier ! CM2 – Étude de la langue",
+ "editeur": "",
+ "annee": "",
+ "serie": "Notion 18",
+ "consigne": "Relie chaque complément au mot qu'il complète. Écris CV (complément du verbe), CN (complément du nom) ou CP (complément de phrase).",
+ "droits": "autorisé",
+ "validé": false,
+ "phrases": [
+  {
+   "phrase": "[Ce matin]CCT, [Emma]Sf range{ranger|3s} [sa chambre]COD.",
+   "exercice": 180,
+   "validé": false
+  },
+  {
+   "phrase": "[Hugo]S lit{lire|3s} [un livre [sur les dinosaures]CDN]COD.",
+   "exercice": 180,
+   "validé": false
+  },
+  {
+   "phrase": "[Les élèves]S parlent{parler|3p} [à leur/DPO professeur]COI.",
+   "exercice": 180,
+   "validé": false
+  },
+  {
+   "phrase": "[Avec beaucoup de patience]CCM, [le mécanicien]S répare{réparer|3s} [le moteur]COD.",
+   "exercice": 181,
+   "validé": false
+  },
+  {
+   "phrase": "[Lina]Sf observe{observer|3s} [un livre [de minéraux]CDN]COD.",
+   "exercice": 181,
+   "validé": false
+  },
+  {
+   "phrase": "[Les spectateurs]S applaudissent{applaudir|3p} [les artistes]COD.",
+   "exercice": 181,
+   "validé": false
+  },
+  {
+   "phrase": "[Les enfants]S jouent{jouer|3p} [près de la/DA rivière]CCL.",
+   "exercice": 182,
+   "validé": false
+  },
+  {
+   "phrase": "[Le professeur]S explique{expliquer|3s} [les règles [du tournoi]CDN]COD.",
+   "exercice": 182,
+   "validé": false
+  },
+  {
+   "phrase": "[Camille]Sf admire{admirer|3s} [une statue [en marbre]CDN]COD.",
+   "exercice": 182,
+   "validé": false
+  },
+  {
+   "phrase": "[Hugo]S téléphone{téléphoner|3s} [à son cousin]COI.",
+   "exercice": 183,
+   "validé": false
+  },
+  {
+   "phrase": "[Dans quelques instants]CCT, [les cloches]Sf sonneront{sonner|3p|fut} [midi]COD.",
+   "exercice": 183,
+   "validé": false
+  },
+  {
+   "phrase": "[Les visiteurs]S découvrent{découvrir|3p} [un château [du Moyen Âge]CDN]COD.",
+   "exercice": 183,
+   "validé": false
+  },
+  {
+   "phrase": "[Les élèves]S réfléchissent{réfléchir|3p} [à cette énigme]COI.",
+   "exercice": 184,
+   "validé": false
+  },
+  {
+   "phrase": "[Le guide]S présente{présenter|3s} [une carte [de la/DA région]CDN]COD.",
+   "exercice": 184,
+   "validé": false
+  },
+  {
+   "phrase": "[Après le repas]CCT, [les randonneurs]S reprendront{reprendre|3p|fut} [leur/DPO marche]COD.",
+   "exercice": 184,
+   "validé": false
+  },
+  {
+   "phrase": "[Sous les grands sapins]CCL, [les campeurs]S installent{installer|3p} [leur/DPO tente]COD.",
+   "exercice": 185,
+   "validé": false
+  },
+  {
+   "phrase": "[Zoé]Sf feuillette{feuilleter|3s} [un album [de photographies]CDN]COD.",
+   "exercice": 185,
+   "validé": false
+  },
+  {
+   "phrase": "[Les chercheurs]S participent{participer|3p} [à une conférence]COI.",
+   "exercice": 185,
+   "validé": false
+  },
+  {
+   "phrase": "[Le marin]S raconte{raconter|3s} [son voyage]COD [à ses amis]COI.",
+   "exercice": 186,
+   "validé": false
+  },
+  {
+   "phrase": "[Les touristes]S admirent{admirer|3p} [un pont [de pierre]CDN]COD.",
+   "exercice": 186,
+   "validé": false
+  },
+  {
+   "phrase": "[Hier soir]CCT, [la/DA pluie]Sf a{rafraîchir|3s|pc|aux} rafraîchi/PPA [l'atmosphère]COD.",
+   "exercice": 186,
+   "validé": false
+  },
+  {
+   "phrase": "[Les élèves]S consultent{consulter|3p} [un dictionnaire [de latin]CDN]COD.",
+   "exercice": 187,
+   "validé": false
+  },
+  {
+   "phrase": "[Au lever du jour]CCT, [les pêcheurs]S quittent{quitter|3p} [le port]COD.",
+   "exercice": 187,
+   "validé": false
+  },
+  {
+   "phrase": "[Le conférencier]S répond{répondre|3s} [aux journalistes]COI.",
+   "exercice": 187,
+   "validé": false
+  },
+  {
+   "phrase": "[Les archéologues]S étudient{étudier|3p} [les vestiges [d'une ancienne cité]CDN]COD.",
+   "exercice": 188,
+   "validé": false
+  },
+  {
+   "phrase": "[Avec beaucoup d'attention]CCM, [Inès]Sf recopie{recopier|3s} [sa leçon]COD.",
+   "exercice": 188,
+   "validé": false
+  },
+  {
+   "phrase": "[Les voyageurs]S montent{monter|3p} [dans le train]CCL.",
+   "exercice": 188,
+   "validé": false
+  },
+  {
+   "phrase": "[Le vétérinaire]S soigne{soigner|3s} [un cheval [de trait]CDN]COD.",
+   "exercice": 189,
+   "validé": false
+  },
+  {
+   "phrase": "[Les enfants]S pensent{penser|3p} [à leurs grands-parents]COI.",
+   "exercice": 189,
+   "validé": false
+  },
+  {
+   "phrase": "[Pendant les vacances]CCT, [la/DA famille]Sf visitera{visiter|3s|fut} [la/DA Bretagne]COD.",
+   "exercice": 189,
+   "validé": false
+  }
+ ]
+}

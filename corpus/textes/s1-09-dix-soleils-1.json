@@ -1,0 +1,84 @@
+{
+ "id": "dix-soleils-1",
+ "titre": "Les dix soleils (1)",
+ "auteur": "Guillaume Olive",
+ "oeuvre": "La déesse Niwa (contes chinois)",
+ "editeur": "Syros",
+ "annee": 2002,
+ "serie": "Série 1 · Livret B · n° 9",
+ "temps": "imparfait et passé simple",
+ "droits": "protégé",
+ "validé": false,
+ "phrases": [
+  {
+   "phrase": "[Dix/DNU soleils]S, les/DA dix/DNU fils de l'/DA Empereur céleste et de l'/DA Impératrice, habitaient{habiter|3p|imp|=habitent} là.",
+   "validé": false
+  },
+  {
+   "phrase": "À Tanggu se dressait{se dresser|3s|imp|=dresse} [un/DI mûrier]S haut comme une/DI montagne et large comme un/DI fleuve.",
+   "validé": false
+  },
+  {
+   "phrase": "[Ce/DDE mûrier]S se nommait{se nommer|3s|imp|=nomme} Fusang.",
+   "validé": false
+  },
+  {
+   "phrase": "[La/DA nuit]CCT, [les/DA soleils]S dormaient{dormir|3p|imp|=dorment} [sur les/DA branches [du/DA [grand]EPI arbre]CDN]CCL.",
+   "validé": false
+  },
+  {
+   "phrase": "[Le/DA jour/N]CCT, [l'/DA Impératrice/N]Sf lavait{laver|3s|imp|=lave} [ses/DPO fils/N]COD [dans/PREP les/DA eaux/N [de/PREP Tanggu/NP]CDN]CCL, [elle]Sf les/PRP nettoyait{nettoyer|3s|imp|=nettoie} chacun/PRO [très/ADV proprement/ADV]CCM afin/CSU? qu'/CSU? [ils]S brillent{briller|3p|x} d'/PREP une/DI clarté/N étincelante/ADJ.",
+   "validé": false,
+   "vers": {
+    "type": "genre",
+    "phrase": "Le jour, l'Empereur lavait ses fils dans les eaux de Tanggu, il les nettoyait chacun très proprement afin qu'ils brillent d'une clarté étincelante."
+   },
+   "adverbe": {
+    "mot": "proprement",
+    "complète": "nettoyait"
+   }
+  },
+  {
+   "phrase": "[Les/DA rivières/NOY [de Tanggu]CDN]Sf étaient{être|3p|imp|=sont} toujours/ADV [bouillantes]ATT car [les/DA soleils]S s'y baignaient{se baigner|3p|imp|=baignent} et y jouaient{jouer|3p|imp|=jouent} tout au/DA long de l'/DA année.",
+   "validé": false
+  },
+  {
+   "phrase": "[Un/DI [grand]EPI coq/NOY [de jade]CDN]S était{être|3s|imp|=est} perché sur la/DA cime [du/DA mûrier]CDN.",
+   "validé": false
+  },
+  {
+   "phrase": "Chaque/DIND matin, [il]S battait{battre|3s|imp|=bat} des/DA ailes et chantait{chanter|3s|imp|=chante} un/DI retentissant « cocorico » ; [tous/DIND? les/DA coqs/NOY de la/DA Terre]S répondaient{répondre|3p|imp|=répondent} alors ensemble à son/DPO appel.",
+   "validé": false
+  },
+  {
+   "phrase": "[Au/DA chant [du/DA coq [de jade]CDN]CDN]CCT, [l'/DA Impératrice]Sf conduisait{conduire|3s|imp|=conduit} [un/DI char [doré]EPI mené par six/DNU dragons]COD et emmenait{emmener|3s|imp|=emmène} [l'/DA? un de ses/DPO fils]COD [dans le/DA ciel]CCL.",
+   "validé": false,
+   "fonctions": true
+  },
+  {
+   "phrase": "[Le/DA char]S avançait{avancer|3s|imp|=avance} [d'est en ouest]CCL et dégageait{dégager|3s|imp|=dégage} une/DI lumière [éblouissante]EPI [qui]S éveillait{éveiller|3s|imp|=éveille|rel} le/DA monde [endormi]EPI.",
+   "validé": false
+  },
+  {
+   "phrase": "Jour après jour, année après année, [les/DA dix/DNU soleils]S prenaient{prendre|3p|imp|=prennent} place tour à tour dans le/DA ciel.",
+   "validé": false
+  },
+  {
+   "phrase": "[Depuis des/DI dizaines de milliers d'années]CCT, [le/DA monde]S profitait{profiter|3s|imp|=profite} ainsi/ADV [de la/DA [douce]EPI lumière [des/DA soleils]CDN]COI.",
+   "validé": false,
+   "fonctions": true,
+   "adverbe": {
+    "mot": "ainsi",
+    "complète": "profitait"
+   }
+  },
+  {
+   "phrase": "Pourtant, [ils]S finirent{finir|3p|ps|=finissent} par se lasser.",
+   "validé": false
+  },
+  {
+   "phrase": "Un/DI soir, [ils]S s'assemblèrent{s'assembler|3p|ps|=assemblent} sur l'/DA arbre Fusang et discutèrent{discuter|3p|ps|=discutent} en chuchotant.",
+   "validé": false
+  }
+ ]
+}

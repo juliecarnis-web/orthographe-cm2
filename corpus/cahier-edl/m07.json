@@ -1,0 +1,215 @@
+{
+ "id": "edl-07",
+ "titre": "Cahier d'étude de la langue · 07 · L'attribut du sujet",
+ "type": "manuel",
+ "auteur": "",
+ "oeuvre": "Dans mon cahier ! CM2 – Étude de la langue",
+ "editeur": "",
+ "annee": "",
+ "serie": "Notion 07",
+ "consigne": "Lis chaque texte. Recopie en ajoutant les mots proposés. Souligne le verbe d'état et l'attribut du sujet.",
+ "droits": "autorisé",
+ "validé": false,
+ "phrases": [
+  {
+   "phrase": "Après plusieurs mois d'entraînement, [Lina]Sf monte{monter|3s} sur la/DA plus haute marche du podium.",
+   "exercice": 70,
+   "validé": false
+  },
+  {
+   "phrase": "[Lina]Sf est{être|3s} [la/DA nouvelle championne départementale]ATT.",
+   "exercice": 70,
+   "validé": false
+  },
+  {
+   "phrase": "Depuis le début de l'expédition, [le ciel]S devient{devenir|3s} [de plus en plus sombre]ATT.",
+   "exercice": 70,
+   "validé": false
+  },
+  {
+   "phrase": "[Le ciel]S devient{devenir|3s} [très menaçant]ATT.",
+   "exercice": 70,
+   "validé": false
+  },
+  {
+   "phrase": "Après plusieurs semaines de répétition, [l'orchestre]S reçoit{recevoir|3s} [une longue ovation]COD à la/DA fin du concert.",
+   "exercice": 71,
+   "validé": false
+  },
+  {
+   "phrase": "[L'orchestre]S paraît{paraître|3s} [parfaitement uni]ATT.",
+   "exercice": 71,
+   "validé": false
+  },
+  {
+   "phrase": "Au fil de l'après-midi, [la/DA rivière]Sf prend{prendre|3s} [une teinte brunâtre]COD après les fortes pluies.",
+   "exercice": 71,
+   "validé": false
+  },
+  {
+   "phrase": "[La/DA rivière]Sf devient{devenir|3s} [très boueuse]ATT.",
+   "exercice": 71,
+   "validé": false
+  },
+  {
+   "phrase": "Depuis son arrivée au refuge, [le jeune chien]S retrouve{retrouver|3s} progressivement [confiance]COD auprès des soigneurs.",
+   "exercice": 72,
+   "validé": false
+  },
+  {
+   "phrase": "[Le jeune chien]S reste{rester|3s} [très méfiant avec les inconnus]ATT.",
+   "exercice": 72,
+   "validé": false
+  },
+  {
+   "phrase": "Après plusieurs essais, [Hugo]S résout{résoudre|3s} enfin [le problème]COD sans aucune aide.",
+   "exercice": 72,
+   "validé": false
+  },
+  {
+   "phrase": "[Hugo]S est{être|3s} [un élève persévérant]ATT.",
+   "exercice": 72,
+   "validé": false
+  },
+  {
+   "phrase": "Grâce à un entraînement régulier, [l'équipe]Sf remporte{remporter|3s} [toutes ses rencontres de la/DA semaine]COD.",
+   "exercice": 73,
+   "validé": false
+  },
+  {
+   "phrase": "[L'équipe]Sf demeure{demeurer|3s} [la/DA meilleure du championnat]ATT.",
+   "exercice": 73,
+   "validé": false
+  },
+  {
+   "phrase": "En quelques minutes, [le ciel]S se couvre{se couvrir|3s} d'épais nuages noirs.",
+   "exercice": 73,
+   "validé": false
+  },
+  {
+   "phrase": "[Le temps]S semble{sembler|3s} [prêt à éclater]ATT.",
+   "exercice": 73,
+   "validé": false
+  },
+  {
+   "phrase": "[Les bénévoles]S terminent{terminer|3p} [la/DA restauration de l'ancienne fontaine du village]COD.",
+   "exercice": 74,
+   "validé": false
+  },
+  {
+   "phrase": "[La/DA fontaine]Sf est{être|3s} [un véritable patrimoine local]ATT.",
+   "exercice": 74,
+   "validé": false
+  },
+  {
+   "phrase": "À mesure que [la/DA soirée]Sf avance{avancer|3s}, [l'ambiance]Sf change{changer|3s} dans la/DA salle des fêtes.",
+   "exercice": 74,
+   "validé": false
+  },
+  {
+   "phrase": "[L'atmosphère]Sf devient{devenir|3s} [beaucoup plus chaleureuse]ATT.",
+   "exercice": 74,
+   "validé": false
+  },
+  {
+   "phrase": "Depuis plusieurs années, [cette librairie]Sf accueille{accueillir|3s} [de nombreux passionnés de lecture]COD.",
+   "exercice": 75,
+   "validé": false
+  },
+  {
+   "phrase": "[Cette librairie]Sf demeure{demeurer|3s} [un lieu incontournable]ATT.",
+   "exercice": 75,
+   "validé": false
+  },
+  {
+   "phrase": "Après plusieurs heures de marche, [les randonneurs]S aperçoivent{apercevoir|3p} enfin [le refuge]COD.",
+   "exercice": 75,
+   "validé": false
+  },
+  {
+   "phrase": "[Les marcheurs]S paraissent{paraître|3p} [très fatigués]ATT.",
+   "exercice": 75,
+   "validé": false
+  },
+  {
+   "phrase": "Grâce aux soins reçus pendant plusieurs semaines, [la/DA jument]Sf retrouve{retrouver|3s} [toute son énergie]COD.",
+   "exercice": 76,
+   "validé": false
+  },
+  {
+   "phrase": "[La/DA jument]Sf est{être|3s} [en excellente santé]ATT.",
+   "exercice": 76,
+   "validé": false
+  },
+  {
+   "phrase": "Au lever du soleil, [une légère brume]Sf recouvre{recouvrir|3s} encore [les prairies]COD.",
+   "exercice": 76,
+   "validé": false
+  },
+  {
+   "phrase": "[Le paysage]S semble{sembler|3s} [presque irréel]ATT.",
+   "exercice": 76,
+   "validé": false
+  },
+  {
+   "phrase": "Après plusieurs mois d'observation, [les apiculteurs]S constatent{constater|3p} [une excellente récolte de miel]COD.",
+   "exercice": 77,
+   "validé": false
+  },
+  {
+   "phrase": "[La/DA saison]Sf est{être|3s} [particulièrement favorable]ATT.",
+   "exercice": 77,
+   "validé": false
+  },
+  {
+   "phrase": "Depuis qu'[il]S s'entraîne{s'entraîner|3s} chaque semaine, [Yanis]S progresse{progresser|3s} rapidement en natation.",
+   "exercice": 77,
+   "validé": false
+  },
+  {
+   "phrase": "[Yanis]S devient{devenir|3s} [un nageur très prometteur]ATT.",
+   "exercice": 77,
+   "validé": false
+  },
+  {
+   "phrase": "Pendant toute la/DA représentation, [les spectateurs]S suivent{suivre|3p} [l'histoire]COD avec beaucoup d'attention.",
+   "exercice": 78,
+   "validé": false
+  },
+  {
+   "phrase": "[Le spectacle]S paraît{paraître|3s} [captivant]ATT.",
+   "exercice": 78,
+   "validé": false
+  },
+  {
+   "phrase": "Depuis la/DA rénovation complète du bâtiment, [les habitants]S fréquentent{fréquenter|3p} davantage [la/DA médiathèque]COD.",
+   "exercice": 78,
+   "validé": false
+  },
+  {
+   "phrase": "[La/DA médiathèque]Sf reste{rester|3s} [un lieu très apprécié]ATT.",
+   "exercice": 78,
+   "validé": false
+  },
+  {
+   "phrase": "À la/DA fin de la/DA journée, [les jardiniers]S admirent{admirer|3p} [le résultat de leur/DPO travail]COD.",
+   "exercice": 79,
+   "validé": false
+  },
+  {
+   "phrase": "[Le parc]S est{être|3s} [magnifique]ATT au printemps.",
+   "exercice": 79,
+   "validé": false
+  },
+  {
+   "phrase": "Après plusieurs explications, [les consignes]Sf deviennent{devenir|3p} enfin [faciles à comprendre]ATT pour toute la/DA classe.",
+   "exercice": 79,
+   "validé": false
+  },
+  {
+   "phrase": "[Les consignes]Sf semblent{sembler|3p} [parfaitement claires]ATT.",
+   "exercice": 79,
+   "validé": false
+  }
+ ]
+}

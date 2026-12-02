@@ -1,0 +1,120 @@
+{
+ "id": "bufflon-blanc-2",
+ "titre": "Le bufflon blanc (2)",
+ "auteur": "Fabienne Thiéry",
+ "oeuvre": "Le bufflon blanc",
+ "editeur": "Rue du monde",
+ "annee": 2008,
+ "serie": "Série 1 · Livret A · n° 6",
+ "temps": "présent et passé composé",
+ "droits": "protégé",
+ "validé": false,
+ "phrases": [
+  {
+   "phrase": "[Une/DI semaine plus tard/ADV]CCT, [on]S entend{entendre|3s} [au/DA loin]CCL [des/DI roulements [menaçants]EPI]COD, [des/DI nuages/NOY [de fumée]CDN]S noircissent{noircir|3p} [le/DA ciel [de la/DA vallée]CDN]COD.",
+   "validé": false,
+   "fonctions": true
+  },
+  {
+   "phrase": "[Tous/DIND? les/DA hommes]S vont{aller|3p} devoir quitter leur/DPO famille et partir au/DA combat.",
+   "validé": false
+  },
+  {
+   "phrase": "[La/DA guerre]Sf dure{durer|3s} des/DI saisons et des/DI années.",
+   "validé": false
+  },
+  {
+   "phrase": "[On]S les/PRP arrache{arracher|3s} à leur/DPO maison et [on]S les/PRP oblige{obliger|3s} à enfiler, sur-le-champ, leur/DPO habit militaire.",
+   "validé": false
+  },
+  {
+   "phrase": "[La/DA vallée des/DA Perles]Sf a{souffrir|3s|pc|aux} beaucoup/ADV souffert/PPA.",
+   "validé": false
+  },
+  {
+   "phrase": "[La/DA guerre]Sf n'a{épargner|3s|pc|aux} épargné/PPA ni les/DA plantes ni les/DA animaux.",
+   "validé": false
+  },
+  {
+   "phrase": "[Des/DI buffles [égarés]EPI]S errent{errer|3p} [à travers des/DI champs [saccagés]EPI]CCL, [en quête d'un/DI brin [d'herbe]CDN ou d'un/DI refuge]CC.",
+   "validé": false,
+   "fonctions": true
+  },
+  {
+   "phrase": "Quand [la/DA guerre]Sf ne trouve{trouver|3s} plus rien à détruire, [elle]Sf s'essouffle{s'essouffler|3s}, puis s'arrête{s'arrêter|3s}.",
+   "validé": false
+  },
+  {
+   "phrase": "[Par une/DI nuit [de [pleine]EPI lune]CDN]CCT, enfin/ADV, [les/DA [derniers]EPI roulements/NOY [de tambours]CDN]S s'éloignent{s'éloigner|3p} et se perdent{se perdre|3p} [dans le/DA silence [étoilé]EPI]CCL.",
+   "validé": false
+  },
+  {
+   "phrase": "[Le/DA lendemain matin]CCT, [un/DI air/NOY [de printemps]CDN]S flotte{flotter|3s} [autour de la/DA ferme]CCL.",
+   "validé": false
+  },
+  {
+   "phrase": "[Le/DA père]S se réveille{se réveiller|3s} dès l'/DA aube et entend{entendre|3s} comme une/DI musique.",
+   "validé": false
+  },
+  {
+   "phrase": "[La/DA mélodie]Sf persiste{persister|3s}, insiste{insister|3s}.",
+   "validé": false
+  },
+  {
+   "phrase": "[Li]S n'en croit{croire|3s} pas ses/DPO [pauvres]EPI oreilles [sourdes]EPI.",
+   "validé": false
+  },
+  {
+   "phrase": "[Il]S sort{sortir|3s} de la/DA maison.",
+   "validé": false
+  },
+  {
+   "phrase": "[Li]S n'est{être|3s} plus sourd, [il]S se réjouit{se réjouir|3s} !",
+   "validé": false
+  },
+  {
+   "phrase": "[Il]S cherche{chercher|3s} à genoux dans le/DA jardin [la/DA source [du/DA parfum]CDN]COD, cette/DDE fleur [qui]Sf l'/PRP appelle{appeler|3s|rel} de loin.",
+   "validé": false
+  },
+  {
+   "phrase": "[Ses/DPO yeux]S s'ouvrent{s'ouvrir|3p} enfin/ADV et [il]S voit{voir|3s} une/DI délicate orchidée bleue [qui]Sf frémit{frémir|3s|rel} au/DA vent.",
+   "validé": false,
+   "adverbe": {
+    "mot": "enfin",
+    "complète": "ouvrent"
+   }
+  },
+  {
+   "phrase": "[Il]S embrasse{embrasser|3s} la/DA fleur, lève{lever|3s} la/DA tête et retrouve{retrouver|3s} au/DA loin les/DA monts Nanling, puis la/DA vallée, la/DA ferme et, plus près encore/ADV, au/DA pied du/DA prunier, son/DPO père en extase devant le/DA chant du/DA rossignol.",
+   "validé": false
+  },
+  {
+   "phrase": "Au/DA premier jour de paix, [ses/DPO yeux]S se sont{se réveiller|3p|pc|aux} réveillés/PPA.",
+   "validé": false
+  },
+  {
+   "phrase": "Après s'être serré longtemps/ADV l'/DA? un contre l'/DA? autre, [le/DA père et le/DA fils]S se mettent{se mettre|3p} à l'/DA ouvrage.",
+   "validé": false
+  },
+  {
+   "phrase": "Un/DI jour, [un/DI premier voyageur]S a{oser|3s|pc|aux} osé/PPA franchir le/DA pont.",
+   "validé": false
+  },
+  {
+   "phrase": "[Les/DA gens [de la/DA vallée]CDN]S lui ont{offrir|3p|pc|aux} offert/PPA [une/DI tasse [de thé]CDN]COD et ont{chanter|3p|pc|aux} chanté/PPA.",
+   "validé": false
+  },
+  {
+   "phrase": "[De nombreux enfants et de nombreux bufflons]S sont{naître|3p|pc|aux} nés/PPA.",
+   "validé": false
+  },
+  {
+   "phrase": "[La/DA fable]Sf s'est{se transmettre|3s|pc|aux} transmise/PPA dans cette/DDE vallée des/DA Perles.",
+   "validé": false
+  },
+  {
+   "phrase": "Et quand [un/DI bufflon/NOY d'une/DI couleur nouvelle]S vient{venir|3s} au/DA jour, [on]S l'/PRP accueille{accueillir|3s} à bras ouverts.",
+   "validé": false
+  }
+ ]
+}

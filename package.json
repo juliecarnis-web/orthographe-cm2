@@ -1,0 +1,13 @@
+{
+  "name": "orthographe-cm2",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Application web d'entraînement en orthographe pour le CM2 (leçons, méthodes, exercices sur des textes littéraires et le cahier, mode TNI).",
+  "scripts": {
+    "corpus": "node tools/corpus.mjs",
+    "test": "node tools/corpus.mjs && node tests/run.mjs",
+    "test:navigateur": "python3 tests/e2e.py",
+    "start": "npx --yes serve public"
+  },
+  "license": "UNLICENSED"
+}

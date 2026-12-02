@@ -1,0 +1,114 @@
+{
+ "id": "riquet-1",
+ "titre": "Riquet à la loupe (1)",
+ "auteur": "Jean-Pierre Kerloc'h",
+ "oeuvre": "Riquet à la loupe",
+ "editeur": "Élan vert",
+ "annee": 2009,
+ "serie": "Série 1 · Livret B · n° 13",
+ "temps": "passé simple et imparfait (dialogues au présent)",
+ "droits": "protégé",
+ "validé": false,
+ "phrases": [
+  {
+   "phrase": "[Le/DA chevêche de Contebeurré et le/DA maire du/DA palais]S avaient{concélébrer|3p|pqp|aux} concélébré/PPA la/DA cérémonie.",
+   "validé": false
+  },
+  {
+   "phrase": "[Les/DA invités]S, par l'/DA odeur alléchés, se bousculaient{se bousculer|3p|imp} devant les/DA tables bien garnies pour grasse ripaille et liquide rasade.",
+   "validé": false
+  },
+  {
+   "phrase": "[Un/DI sac/NOY à patates]S fit{faire|3s|ps} son/DPO apparition.",
+   "validé": false
+  },
+  {
+   "phrase": "– Prenez{prendre|2p|imper} place, chère tata, lui dit{dire|3s|ps} [le/DA roi]S, [on]S n'attendait{attendre|3s|imp} plus que vous.",
+   "validé": false
+  },
+  {
+   "phrase": "Telle une/DI furie, furibarde et furibonde, [elle]Sf se rua{se ruer|3s|ps} vers les/DA jeunes mariés.",
+   "validé": false
+  },
+  {
+   "phrase": "[Votre/DPO première fille]Sf sera{être|3s|fut} bête, bête, bête comme ses/DPO pieds !",
+   "validé": false
+  },
+  {
+   "phrase": "Là-dessus, [elle]Sf sortit{sortir|3s|ps} en tricotant des/DA? pieds et en ricanant des/DA? dents.",
+   "validé": false
+  },
+  {
+   "phrase": "– Ne vous inquiétez{s'inquiéter|2p|imper} pas, dit{dire|3s|ps} [le/DA Grand Singe Éloi]S.",
+   "validé": false
+  },
+  {
+   "phrase": "[Je]S saute{sauter|1s} sur mon/DPO vélicoptère et [je]S vous rapporte{rapporter|1s} mon/DPO amie Dodotoradulolo.",
+   "validé": false
+  },
+  {
+   "phrase": "[Le/DA Grand Singe Éloi]S revint{revenir|3s|ps} bien vite/ADV avec la/DA fée Dodotoradulolo.",
+   "validé": false
+  },
+  {
+   "phrase": "Un/DI an plus tard/ADV, [la/DA reine Pénicilline]Sf donna{donner|3s|ps} naissance à la/DA petite Papillonne.",
+   "validé": false
+  },
+  {
+   "phrase": "Émerveillés, [le/DA roi et la/DA reine]S se penchèrent{se pencher|3p|ps} sur son/DPO berceau.",
+   "validé": false
+  },
+  {
+   "phrase": "[Le/DA roi]S mordit{mordre|3s|ps} sa/DPO moustache et posa{poser|3s|ps} sur l'/DA infante un/DI regard chargé de mécontentement.",
+   "validé": false
+  },
+  {
+   "phrase": "À 5 ans, [Papillonne]Sf ne parlait{parler|3s|imp} toujours/ADV pas.",
+   "validé": false
+  },
+  {
+   "phrase": "[Ses/DPO parents]S consultèrent{consulter|3p|ps} un/DI médecin bobologue.",
+   "validé": false
+  },
+  {
+   "phrase": "[On]S la/PRP mit{mettre|3s|ps} à l'/DA école.",
+   "validé": false
+  },
+  {
+   "phrase": "[Elle]Sf restait{rester|3s|imp} souriante et bouche cousue.",
+   "validé": false
+  },
+  {
+   "phrase": "Et [ses/DPO camarades]S se moquaient{se moquer|3p|imp} d'elle.",
+   "validé": false
+  },
+  {
+   "phrase": "– Comment/ADV les/PRP soignez{soigner|2p}-[vous]S ? demanda{demander|3s|ps|@2} [le/DA roi]S.",
+   "validé": false
+  },
+  {
+   "phrase": "– [Nous]S leur/PRP faisons{faire|1p} apprendre le/DA dictionnaire par cœur.",
+   "validé": false
+  },
+  {
+   "phrase": "Avec eux, [elle]Sf sautait{sauter|3s|imp} à la/DA corde, [elle]Sf jouait{jouer|3s|imp} à la/DA marelle, [elle]Sf dansait{danser|3s|imp} la/DA danse des/DA canards...",
+   "validé": false
+  },
+  {
+   "phrase": "[Les/DA années]Sf passèrent{passer|3p|ps}.",
+   "validé": false
+  },
+  {
+   "phrase": "[La/DA petite/ADJ fille/N]Sf devint{devenir|3s|ps} damoiselle/N.",
+   "validé": false,
+   "vers": {
+    "type": "genre",
+    "phrase": "Le petit garçon devint damoiseau."
+   }
+  },
+  {
+   "phrase": "– Belle princesse, descendons{descendre|1p|imper} ensemble au/DA jardin regarder le/DA soleil se coucher.",
+   "validé": false
+  }
+ ]
+}

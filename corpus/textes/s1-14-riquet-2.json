@@ -1,0 +1,106 @@
+{
+  "id": "riquet-2",
+  "titre": "Riquet à la loupe (2)",
+  "auteur": "Jean-Pierre Kerloc'h",
+  "oeuvre": "Riquet à la loupe",
+  "editeur": "Élan vert",
+  "annee": 2009,
+  "serie": "Série 1 · Livret B · n° 14",
+  "temps": "passé simple et imparfait (dialogues au présent, au futur)",
+  "droits": "protégé",
+  "validé": false,
+  "phrases": [
+    {
+      "phrase": "Dès qu'[il]S la/PRP vit{voir|3s|ps}, [il]S fonça{foncer|3s|ps}.",
+      "validé": false
+    },
+    {
+      "phrase": "En dix/DNU secondes vingt/DNU centièmes, [il]S arriva{arriver|3s|ps} près d'elle.",
+      "validé": false
+    },
+    {
+      "phrase": "[Il]S braqua{braquer|3s|ps} sa/DPO [grosse]EPI loupe [sous le/DA nez [de Papillonne]CDN]CCL et examina{examiner|3s|ps} son/DPO visage.",
+      "validé": false
+    },
+    {
+      "phrase": "– [Je]S ne suis{être|1s} pas une/DI belle princesse, [je]S suis{être|1s} un/DI comte laid.",
+      "validé": false
+    },
+    {
+      "phrase": "– Pardonnez{pardonner|2p|imper}-moi, [j']S emploie{employer|1s} des/DI mots compliqués pour faire le/DA savant.",
+      "validé": false
+    },
+    {
+      "phrase": "[Papillonne]Sf éclata{éclater|3s|ps} de rire, tellement/ADV [le/DA personnage]S lui semblait{sembler|3s|imp} rigolo.",
+      "validé": false
+    },
+    {
+      "phrase": "– Ne riez{rire|2p|imper} pas, Madame, [je]S suis{être|1s} laid mais [je]S vous aime{aimer|1s}.",
+      "validé": false
+    },
+    {
+      "phrase": "[Vous]S devez{devoir|2p} avoir une/DI multitude de prétendants bien plus beaux que moi.",
+      "validé": false
+    },
+    {
+      "phrase": "– Ho non ! [Les/DA damoiseaux]S tombent{tomber|3p} amoureux de mon/DPO visage, mais [ma/DPO bêtise]Sf les/PRP fait{faire|3s} fuir à toutes/DIND? jambes.",
+      "validé": false
+    },
+    {
+      "phrase": "– Madame, dit{dire|3s|ps} [Riquet]S, [j']S irai{aller|1s|fut} trouver votre/DPO père pour le/PRP prier de me donner votre/DPO main.",
+      "validé": false
+    },
+    {
+      "phrase": "Retrouvons{se retrouver|1p|imper}-nous ici/ADV demain/ADV, [je]S vous offrirai{offrir|1s|fut} le/DA premier secret...",
+      "validé": false
+    },
+    {
+      "phrase": "[Ils]S se revirent{se revoir|3p|ps} le/DA lendemain au/DA cœur du/DA Bois-Joli.",
+      "validé": false
+    },
+    {
+      "phrase": "[Papillonne]Sf revit{revoir|3s|ps} le/DA comte tous/DIND? les/DA autres jours et [ils]S devinrent{devenir|3p|ps} amis, car [les/DA bons comtes]S font{faire|3p} les/DA bons amis.",
+      "validé": false
+    },
+    {
+      "phrase": "[Le/DA comte/N]S lui/PRP contait{conter|3s|imp} fleurette/N et/CCO, avec/PREP lui/PRP, [la/DA princesse/N]Sf parlait{parler|3s|imp} de/PREP? mieux/ADV en/PREP? mieux/ADV.",
+      "validé": false,
+      "vers": {
+        "type": "genre",
+        "phrase": "La comtesse lui contait fleurette et, avec elle, le prince parlait de mieux en mieux."
+      }
+    },
+    {
+      "phrase": "Un/DI soir, [Riquet]S lui proposa{proposer|3s|ps} d'aller regarder le/DA Soleil se coucher.",
+      "validé": false
+    },
+    {
+      "phrase": "Mais, en réalité, [le/DA Soleil]S ne se couche{se coucher|3s} pas.",
+      "validé": false
+    },
+    {
+      "phrase": "Quand [je]S regarde{regarder|1s} les/DA mots, [je]S vois{voir|1s} des/DI personnages et des/DI paysages.",
+      "validé": false
+    },
+    {
+      "phrase": "Comme [on]S se moquait{se moquer|3s|imp} de ma/DPO laideur, [je]S restais{rester|1s|imp} enfermé dans la/DA bibliothèque.",
+      "validé": false
+    },
+    {
+      "phrase": "– [Je]S vais{aller|1s} les/PRP entraîner, pour qu'[ils]S deviennent{devenir|3p|x} encore/ADV plus intelligents.",
+      "validé": false
+    },
+    {
+      "phrase": "[Vous]S serez{être|2p|x} devenue intelligente, alors [nous]S nous marierons{se marier|1p|fut}.",
+      "validé": false
+    },
+    {
+      "phrase": "À peine arrivée au/DA palais, [Papillonne]Sf écrivit{écrire|3s|ps} une/DI [longue]EPI lettre à Riquet.",
+      "validé": false
+    },
+    {
+      "phrase": "[Elle]Sf leur/PRP apprit{apprendre|3s|ps} à monter sur des/DI échasses, à faire du/DPA patin à roulettes, du/DPA foot, de la/DA? boxe française.",
+      "validé": false
+    }
+  ]
+}

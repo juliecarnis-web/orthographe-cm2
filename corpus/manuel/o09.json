@@ -1,0 +1,414 @@
+{
+ "id": "ortho-09",
+ "titre": "Cahier d'orthographe · 09 · Je maîtrise les pronoms et les déterminants qui commencent par s ou c",
+ "type": "manuel",
+ "auteur": "",
+ "oeuvre": "Dans mon cahier ! CM2 – Orthographe",
+ "editeur": "",
+ "annee": "",
+ "serie": "Notion 09",
+ "consigne": "Recopie en complétant avec s, c ou ç.",
+ "droits": "autorisé",
+ "validé": false,
+ "phrases": [
+  {
+   "phrase": "J'ai retrouvé ce vieux journal qui date de 1998 : cette année-là, la/DA France a gagné la/DA Coupe du monde de football.",
+   "exercice": 90,
+   "cibles": [
+    "ce:DDE"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Mes parents se rappellent très bien cette victoire.",
+   "exercice": 90,
+   "cibles": [
+    "se:PRP",
+    "cette:DDE"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Marion n'a pas vu ses amies depuis très longtemps. Elle se réjouit de les revoir ce soir.",
+   "exercice": 90,
+   "cibles": [
+    "ses:DPO",
+    "se:PRP",
+    "ce:DDE"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Chaque soir, le grand-père raconte une histoire à ses petits-enfants avant d'aller se coucher.",
+   "exercice": 90,
+   "cibles": [
+    "ses:DPO",
+    "se:PRP"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Ce train s'est arrêté en pleine campagne : ses passagers se demandent pourquoi.",
+   "exercice": 91,
+   "cibles": [
+    "Ce:DDE",
+    "s':PRP",
+    "se:PRP"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Anna est très imaginative : ses idées sont souvent surprenantes.",
+   "exercice": 91,
+   "cibles": [
+    "ses:DPO"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Ce vent froid qui vient du nord, c'est la/DA bise.",
+   "exercice": 91,
+   "cibles": [
+    "Ce:DDE",
+    "c':PRO"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Ce chien s'est échappé : ses maîtres se mettent aussitôt à sa recherche.",
+   "exercice": 92,
+   "cibles": [
+    "Ce:DDE",
+    "s':PRP",
+    "ses:DPO",
+    "se:PRP",
+    "sa:DPO"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Élodie range toujours ses affaires avant de partir.",
+   "exercice": 92,
+   "cibles": [
+    "ses:DPO"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Ce matin, c'est le facteur qui a sonné à la/DA porte.",
+   "exercice": 92,
+   "cibles": [
+    "Ce:DDE",
+    "c':PRO"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Quentin se pose une question : qui l'aidera à faire ses devoirs ce soir ?",
+   "exercice": 93,
+   "cibles": [
+    "se:PRP",
+    "ses:DPO",
+    "ce:DDE"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Ces vacanciers se protègent du soleil en cherchant un peu d'ombre sous ce palmier.",
+   "exercice": 93,
+   "cibles": [
+    "Ces:DDE",
+    "se:PRP",
+    "ce:DDE"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "J'aime beaucoup ce film, mais je préfère celui qu'on a vu l'autre jour.",
+   "exercice": 93,
+   "cibles": [
+    "ce:DDE",
+    "celui:PRO"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Comme Victor ne donne pas beaucoup de ses nouvelles, ses parents se demandent souvent comment il va.",
+   "exercice": 94,
+   "cibles": [
+    "ses:DPO",
+    "ses#2:DPO",
+    "se:PRP"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Ça te dirait d'aller à la/DA piscine avec moi cet après-midi ?",
+   "exercice": 94,
+   "cibles": [
+    "Ça:PRO",
+    "cet:DDE"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Félix s'est installé dans un fauteuil et lit son journal.",
+   "exercice": 94,
+   "cibles": [
+    "s':PRP"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le jardinier a perdu sa cisaille. Comment va-t-il tailler cette haie ?",
+   "exercice": 95,
+   "cibles": [
+    "sa:DPO",
+    "cette:DDE"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Paul cherche sa clé. Il se demande s'il va la/PRP retrouver, car elle est tombée dans ce tas de feuilles mortes.",
+   "exercice": 95,
+   "cibles": [
+    "sa:DPO",
+    "se:PRP",
+    "ce:DDE"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Thérèse s'est enrhumée en faisant du ski. Elle se soigne avec des tisanes et du repos. Ce traitement a l'air de lui réussir.",
+   "exercice": 95,
+   "cibles": [
+    "s':PRP",
+    "se:PRP",
+    "Ce:DDE"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Regarde ce nuage dans le ciel ! On dirait un oiseau qui étend ses ailes.",
+   "exercice": 96,
+   "cibles": [
+    "ce:DDE",
+    "ses:DPO"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Ce matin, Léa se promène en ville avec ses copines.",
+   "exercice": 96,
+   "cibles": [
+    "Ce:DDE",
+    "se:PRP",
+    "ses:DPO"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "C'est mamie qui m'a offert ces boucles d'oreilles et ce bracelet.",
+   "exercice": 96,
+   "cibles": [
+    "C':PRO",
+    "ce:DDE"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Ces fleurs poussent vite lorsque ce jardin reçoit beaucoup de pluie.",
+   "exercice": 97,
+   "cibles": [
+    "Ces:DDE",
+    "ce:DDE"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Ça m'étonne que tu sois déjà de retour !",
+   "exercice": 97,
+   "cibles": [
+    "Ça:PRO"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Clara s'est blessée en tombant, mais ce n'est pas grave.",
+   "exercice": 97,
+   "cibles": [
+    "s':PRP",
+    "ce:PRO"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Cette voiture est neuve : son propriétaire se réjouit de pouvoir enfin l'utiliser.",
+   "exercice": 98,
+   "cibles": [
+    "Cette:DDE",
+    "se:PRP"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les élèves ont oublié leurs cahiers, c'est pourquoi ils ne peuvent pas travailler.",
+   "exercice": 98,
+   "cibles": [
+    "c':PRO"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Ces fleurs sont magnifiques : tout le monde s'arrête pour les admirer.",
+   "exercice": 98,
+   "cibles": [
+    "Ces:DDE",
+    "s':PRP"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Nous rangerons ces livres dans cette bibliothèque.",
+   "exercice": 99,
+   "cibles": [
+    "cette:DDE"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Ce chien se couche toujours devant la/DA cheminée.",
+   "exercice": 99,
+   "cibles": [
+    "Ce:DDE",
+    "se:PRP"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Paul préfère ce gâteau à celui au chocolat.",
+   "exercice": 99,
+   "cibles": [
+    "ce:DDE",
+    "celui:PRO"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Ça alors, Léa a oublié sa trousse !",
+   "ajout": true,
+   "cibles": [
+    "Ça:PRO",
+    "sa:DPO"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Ce sont mes cousins qui arrivent.",
+   "ajout": true,
+   "cibles": [
+    "Ce:PRO"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le chat se cache sous le lit.",
+   "ajout": true,
+   "cibles": [
+    "se:PRP"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Cet arbre perd ses feuilles en automne.",
+   "ajout": true,
+   "cibles": [
+    "Cet:DDE",
+    "ses:DPO"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Il se lève tôt : ce matin, il s'est levé à six heures.",
+   "ajout": true,
+   "cibles": [
+    "se:PRP",
+    "ce:DDE",
+    "s':PRP"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "C'est ça que je voulais !",
+   "ajout": true,
+   "cibles": [
+    "C':PRO",
+    "ça:PRO"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Cette fille et sa sœur se ressemblent beaucoup.",
+   "ajout": true,
+   "cibles": [
+    "Cette:DDE",
+    "sa:DPO",
+    "se:PRP"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Mon voisin s'est acheté un vélo : c'est son cadeau d'anniversaire.",
+   "ajout": true,
+   "cibles": [
+    "s':PRP",
+    "c':PRO"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Ceux qui ont fini peuvent sortir en récréation.",
+   "ajout": true,
+   "cibles": [
+    "Ceux:PRO"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Regarde cet oiseau : il se pose sur la/DA branche.",
+   "ajout": true,
+   "cibles": [
+    "cet:DDE",
+    "se:PRP"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Ma tante a perdu sa montre ; elle se demande où elle l'a posée.",
+   "ajout": true,
+   "cibles": [
+    "sa:DPO",
+    "se:PRP"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Tu vois ces nuages noirs ? Ça annonce l'orage.",
+   "ajout": true,
+   "cibles": [
+    "ces:DDE",
+    "Ça:PRO"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Celle que je préfère, c'est la/DA robe bleue.",
+   "ajout": true,
+   "cibles": [
+    "Celle:PRO",
+    "c':PRO"
+   ],
+   "validé": false
+  }
+ ]
+}

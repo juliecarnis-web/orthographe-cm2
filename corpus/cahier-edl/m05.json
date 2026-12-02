@@ -1,0 +1,195 @@
+{
+ "id": "edl-05",
+ "titre": "Cahier d'étude de la langue · 05 · Les types de phrases",
+ "type": "manuel",
+ "auteur": "",
+ "oeuvre": "Dans mon cahier ! CM2 – Étude de la langue",
+ "editeur": "",
+ "annee": "",
+ "serie": "Notion 05",
+ "consigne": "Indique le type de chaque phrase, puis transpose-la dans le type indiqué.",
+ "droits": "autorisé",
+ "validé": false,
+ "phrases": [
+  {
+   "phrase": "[Les randonneurs]S atteignent{atteindre|3p} enfin le sommet avant le coucher du soleil.",
+   "exercice": 50,
+   "vers": {
+    "type": "interrogative",
+    "phrase": "Les randonneurs atteignent-ils enfin le sommet avant le coucher du soleil ?"
+   },
+   "validé": false
+  },
+  {
+   "phrase": "Fermez{fermer|2p|imper} soigneusement le portail avant de partir.",
+   "exercice": 50,
+   "vers": {
+    "type": "exclamative",
+    "phrase": "Comme vous fermez soigneusement le portail avant de partir !"
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Les jeunes scientifiques]S installent{installer|3p} soigneusement leur/DPO matériel avant le début de l'expérience.",
+   "exercice": 51,
+   "vers": {
+    "type": "impérative",
+    "phrase": "Installez soigneusement votre matériel avant le début de l'expérience."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "Pourquoi [les oiseaux migrateurs]S reviennent{revenir|3p}-ils chaque printemps dans cette région ?",
+   "exercice": 51,
+   "vers": {
+    "type": "déclarative",
+    "phrase": "Les oiseaux migrateurs reviennent chaque printemps dans cette région."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "Comme [ce panorama]S est{être|3s} magnifique au lever du soleil !",
+   "exercice": 52,
+   "vers": {
+    "type": "interrogative",
+    "phrase": "Ce panorama est-il magnifique au lever du soleil ?"
+   },
+   "validé": false
+  },
+  {
+   "phrase": "Refermez{refermer|2p|imper} délicatement cette ancienne malle après avoir observé son contenu.",
+   "exercice": 52,
+   "vers": {
+    "type": "déclarative",
+    "phrase": "Vous refermez délicatement cette ancienne malle après avoir observé son contenu."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Le conservateur]S présente{présenter|3s} les nouvelles collections du musée aux visiteurs.",
+   "exercice": 53,
+   "vers": {
+    "type": "exclamative",
+    "phrase": "Comme le conservateur présente bien les nouvelles collections du musée aux visiteurs !"
+   },
+   "validé": false
+  },
+  {
+   "phrase": "Avez{retrouver|2p|pc|aux}-[vous]S retrouvé/PPA tous les documents nécessaires à votre exposé ?",
+   "exercice": 53,
+   "vers": {
+    "type": "impérative",
+    "phrase": "Retrouvez tous les documents nécessaires à votre exposé."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "N'oubliez{oublier|2p|imper} jamais de vérifier vos calculs avant de rendre votre travail.",
+   "exercice": 54,
+   "vers": {
+    "type": "interrogative",
+    "phrase": "Oubliez-vous de vérifier vos calculs avant de rendre votre travail ?"
+   },
+   "validé": false
+  },
+  {
+   "phrase": "Quel incroyable exploit [cette jeune alpiniste]Sf vient{venir|3s} de réaliser !",
+   "exercice": 54,
+   "vers": {
+    "type": "déclarative",
+    "phrase": "Cette jeune alpiniste vient de réaliser un incroyable exploit."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Les archéologues]S découvrent{découvrir|3p} une vaste salle souterraine sous les anciennes fondations.",
+   "exercice": 55,
+   "vers": {
+    "type": "interrogative",
+    "phrase": "Les archéologues découvrent-ils une vaste salle souterraine sous les anciennes fondations ?"
+   },
+   "validé": false
+  },
+  {
+   "phrase": "Comme [les vagues]Sf sont{être|3p} impressionnantes pendant cette tempête !",
+   "exercice": 55,
+   "vers": {
+    "type": "impérative",
+    "phrase": "Observez les vagues impressionnantes pendant cette tempête."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Les randonneurs]S atteindront{atteindre|3p|fut} bientôt le refuge situé au sommet de la/DA montagne.",
+   "exercice": 56,
+   "vers": {
+    "type": "exclamative",
+    "phrase": "Comme les randonneurs atteindront bientôt le refuge situé au sommet de la montagne !"
+   },
+   "validé": false
+  },
+  {
+   "phrase": "Écoutez{écouter|2p|imper} attentivement les explications du guide avant d'entrer dans la/DA grotte.",
+   "exercice": 56,
+   "vers": {
+    "type": "déclarative",
+    "phrase": "Vous écoutez attentivement les explications du guide avant d'entrer dans la grotte."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "Pourquoi [ce jeune chercheur]S observe{observer|3s}-t-il cette étrange roche avec autant d'attention ?",
+   "exercice": 57,
+   "vers": {
+    "type": "exclamative",
+    "phrase": "Comme ce jeune chercheur observe cette étrange roche avec attention !"
+   },
+   "validé": false
+  },
+  {
+   "phrase": "Comme [cette œuvre]Sf paraît{paraître|3s} fascinante sous cet éclairage !",
+   "exercice": 57,
+   "vers": {
+    "type": "déclarative",
+    "phrase": "Cette œuvre paraît fascinante sous cet éclairage."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "Approchez{s'approcher|2p|imper}-vous doucement de l'observatoire afin de ne pas déranger les animaux.",
+   "exercice": 58,
+   "vers": {
+    "type": "exclamative",
+    "phrase": "Comme vous vous approchez doucement de l'observatoire !"
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Les élèves]S terminent{terminer|3p} leur/DPO maquette avant la/DA présentation devant toute la/DA classe.",
+   "exercice": 58,
+   "vers": {
+    "type": "interrogative",
+    "phrase": "Les élèves terminent-ils leur maquette avant la présentation devant toute la classe ?"
+   },
+   "validé": false
+  },
+  {
+   "phrase": "Quel remarquable travail [cette équipe/NOY de sauveteurs]Sf accomplit{accomplir|3s} chaque jour !",
+   "exercice": 59,
+   "vers": {
+    "type": "interrogative",
+    "phrase": "Quel travail cette équipe de sauveteurs accomplit-elle chaque jour ?"
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Les techniciens]S vérifient{vérifier|3p} minutieusement chaque appareil avant son utilisation.",
+   "exercice": 59,
+   "vers": {
+    "type": "impérative",
+    "phrase": "Vérifiez minutieusement chaque appareil avant son utilisation."
+   },
+   "validé": false
+  }
+ ]
+}

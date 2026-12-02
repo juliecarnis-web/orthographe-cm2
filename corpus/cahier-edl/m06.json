@@ -1,0 +1,165 @@
+{
+ "id": "edl-06",
+ "titre": "Cahier d'étude de la langue · 06 · Phrases simples et complexes",
+ "type": "manuel",
+ "auteur": "",
+ "oeuvre": "Dans mon cahier ! CM2 – Étude de la langue",
+ "editeur": "",
+ "annee": "",
+ "serie": "Notion 06",
+ "consigne": "Souligne le(s) verbe(s) conjugué(s). Indique si chaque phrase est simple (S) ou complexe (C).",
+ "droits": "autorisé",
+ "validé": false,
+ "phrases": [
+  {
+   "phrase": "[L'archéologue]S écarta{écarter|3s|ps} délicatement la/DA poussière [qui]Sf recouvrait{recouvrir|3s|imp|rel} la/DA pierre gravée.",
+   "exercice": 60,
+   "validé": false
+  },
+  {
+   "phrase": "[Il]S découvrit{découvrir|3s|ps} une inscription que [personne]S n'avait{avoir|3s|x} encore remarquée.",
+   "exercice": 60,
+   "validé": false
+  },
+  {
+   "phrase": "À la/DA tombée de la/DA nuit, [les chercheurs]S rangèrent{ranger|3p|ps} soigneusement leur/DPO matériel.",
+   "exercice": 60,
+   "validé": false
+  },
+  {
+   "phrase": "[Le boulanger]S enfourna{enfourner|3s|ps} les pains avant l'aube.",
+   "exercice": 61,
+   "validé": false
+  },
+  {
+   "phrase": "[Les premiers clients]S arrivèrent{arriver|3p|ps} lorsque [les viennoiseries]Sf commencèrent{commencer|3p|ps} à dorer.",
+   "exercice": 61,
+   "validé": false
+  },
+  {
+   "phrase": "[Une agréable odeur]Sf envahit{envahir|3s|ps} toute la/DA rue.",
+   "exercice": 61,
+   "validé": false
+  },
+  {
+   "phrase": "Lorsque [le feu]S passa{passer|3s|ps} au vert, [les cyclistes]S s'élancèrent{s'élancer|3p|ps} avec énergie.",
+   "exercice": 62,
+   "validé": false
+  },
+  {
+   "phrase": "[Les spectateurs]S applaudirent{applaudir|3p|ps} leur/DPO départ.",
+   "exercice": 62,
+   "validé": false
+  },
+  {
+   "phrase": "[Les bénévoles]S distribuèrent{distribuer|3p|ps} des bouteilles d'eau.",
+   "exercice": 62,
+   "validé": false
+  },
+  {
+   "phrase": "[Les élèves]S installèrent{installer|3p|ps} leur/DPO matériel de peinture sur les grandes tables.",
+   "exercice": 63,
+   "validé": false
+  },
+  {
+   "phrase": "[Chacun]S choisit{choisir|3s|ps} soigneusement ses couleurs.",
+   "exercice": 63,
+   "validé": false
+  },
+  {
+   "phrase": "[Le professeur]S observa{observer|3s|ps} les productions pendant que [les artistes]S travaillaient{travailler|3p|imp} en silence.",
+   "exercice": 63,
+   "validé": false
+  },
+  {
+   "phrase": "[Le vétérinaire]S examina{examiner|3s|ps} le chiot [qui]S boitait{boiter|3s|imp|rel} depuis plusieurs jours.",
+   "exercice": 64,
+   "validé": false
+  },
+  {
+   "phrase": "[Il]S rassura{rassurer|3s|ps} immédiatement la/DA famille.",
+   "exercice": 64,
+   "validé": false
+  },
+  {
+   "phrase": "Lorsque [le traitement]S fut{être|3s|x} expliqué, [chacun]S écouta{écouter|3s|ps} attentivement les conseils.",
+   "exercice": 64,
+   "validé": false
+  },
+  {
+   "phrase": "[Le jardinier]S tailla{tailler|3s|ps} les rosiers avec précision.",
+   "exercice": 65,
+   "validé": false
+  },
+  {
+   "phrase": "[Les abeilles]Sf revinrent{revenir|3p|ps} dès que [les premières fleurs]Sf s'ouvrirent{s'ouvrir|3p|ps}.",
+   "exercice": 65,
+   "validé": false
+  },
+  {
+   "phrase": "[Les visiteurs]S admirèrent{admirer|3p|ps} les massifs [qui]S embaumaient{embaumer|3p|imp|rel} tout le parc.",
+   "exercice": 65,
+   "validé": false
+  },
+  {
+   "phrase": "Comme [le vent]S soufflait{souffler|3s|imp} avec violence, [les voiliers]S restèrent{rester|3p|ps} au port.",
+   "exercice": 66,
+   "validé": false
+  },
+  {
+   "phrase": "[Les pêcheurs]S réparèrent{réparer|3p|ps} leurs filets pendant que [la/DA pluie]Sf tombait{tomber|3s|imp} sans interruption.",
+   "exercice": 66,
+   "validé": false
+  },
+  {
+   "phrase": "[Le calme]S revint{revenir|3s|ps} en fin d'après-midi.",
+   "exercice": 66,
+   "validé": false
+  },
+  {
+   "phrase": "[Le cuisinier]S prépara{préparer|3s|ps} une pâte légère pour le dessert.",
+   "exercice": 67,
+   "validé": false
+  },
+  {
+   "phrase": "[Les apprentis]S pesèrent{peser|3p|ps} soigneusement tous les ingrédients.",
+   "exercice": 67,
+   "validé": false
+  },
+  {
+   "phrase": "[Chacun]S goûta{goûter|3s|ps} la/DA préparation avant qu'[elle]Sf ne soit{être|3s|x} enfournée.",
+   "exercice": 67,
+   "validé": false
+  },
+  {
+   "phrase": "Dès que [la/DA répétition]Sf commença{commencer|3s|ps}, [les musiciens]S retrouvèrent{retrouver|3p|ps} leur/DPO concentration.",
+   "exercice": 68,
+   "validé": false
+  },
+  {
+   "phrase": "[Le chef]S leva{lever|3s|ps} sa baguette.",
+   "exercice": 68,
+   "validé": false
+  },
+  {
+   "phrase": "[Les instruments]S se turent{se taire|3p|ps} lorsqu'[il]S abaissa{abaisser|3s|ps} lentement les bras.",
+   "exercice": 68,
+   "validé": false
+  },
+  {
+   "phrase": "[Le garde forestier]S inspecta{inspecter|3s|ps} les sentiers dès le lever du jour.",
+   "exercice": 69,
+   "validé": false
+  },
+  {
+   "phrase": "[Il]S remarqua{remarquer|3s|ps} plusieurs branches [qui]Sf obstruaient{obstruer|3p|imp|rel} le passage.",
+   "exercice": 69,
+   "validé": false
+  },
+  {
+   "phrase": "[Les promeneurs]S poursuivirent{poursuivre|3p|ps} ensuite leur/DPO balade en toute sécurité.",
+   "exercice": 69,
+   "validé": false
+  }
+ ]
+}

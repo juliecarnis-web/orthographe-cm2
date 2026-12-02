@@ -1,0 +1,215 @@
+{
+ "id": "edl-10",
+ "titre": "Cahier d'étude de la langue · 10 · Groupe sujet et groupe verbal",
+ "type": "manuel",
+ "auteur": "",
+ "oeuvre": "Dans mon cahier ! CM2 – Étude de la langue",
+ "editeur": "",
+ "annee": "",
+ "serie": "Notion 10",
+ "consigne": "Remets les phrases dans l'ordre. Souligne le groupe sujet (GS) et le groupe verbal (GV).",
+ "droits": "autorisé",
+ "validé": false,
+ "phrases": [
+  {
+   "phrase": "[Ils]S plantèrent{planter|3p|ps} ensuite le drapeau américain dans le sol lunaire.",
+   "exercice": 100,
+   "validé": false
+  },
+  {
+   "phrase": "[Neil Armstrong]S posa{poser|3s|ps} le premier le pied sur la/DA Lune.",
+   "exercice": 100,
+   "validé": false
+  },
+  {
+   "phrase": "[Des millions/NOY de téléspectateurs]S suivirent{suivre|3p|ps} cet exploit historique en direct.",
+   "exercice": 100,
+   "validé": false
+  },
+  {
+   "phrase": "Quelques minutes plus tard, [Buzz Aldrin]S le rejoignit{rejoindre|3s|ps}.",
+   "exercice": 100,
+   "validé": false
+  },
+  {
+   "phrase": "[Les habitants]S applaudirent{applaudir|3p|ps} cette démonstration extraordinaire.",
+   "exercice": 101,
+   "validé": false
+  },
+  {
+   "phrase": "[Le ballon]S s'éleva{s'élever|3s|ps} lentement dans le ciel.",
+   "exercice": 101,
+   "validé": false
+  },
+  {
+   "phrase": "[Les deux frères]S préparèrent{préparer|3p|ps} soigneusement leur/DPO immense ballon.",
+   "exercice": 101,
+   "validé": false
+  },
+  {
+   "phrase": "[Les curieux]S se rassemblèrent{se rassembler|3p|ps} dès le matin sur la/DA place.",
+   "exercice": 101,
+   "validé": false
+  },
+  {
+   "phrase": "Enfin, [toute l'équipe]Sf retrouva{retrouver|3s|ps} le point d'arrivée.",
+   "exercice": 102,
+   "validé": false
+  },
+  {
+   "phrase": "[Les élèves]S étudièrent{étudier|3p|ps} attentivement leur/DPO carte.",
+   "exercice": 102,
+   "validé": false
+  },
+  {
+   "phrase": "Quelques minutes plus tard, [ils]S repérèrent{repérer|3p|ps} la/DA première balise.",
+   "exercice": 102,
+   "validé": false
+  },
+  {
+   "phrase": "[Ils]S traversèrent{traverser|3p|ps} ensuite un petit bois.",
+   "exercice": 102,
+   "validé": false
+  },
+  {
+   "phrase": "Enfin, [le papillon]S déploya{déployer|3s|ps} lentement ses ailes.",
+   "exercice": 103,
+   "validé": false
+  },
+  {
+   "phrase": "[Une chenille]Sf fabriqua{fabriquer|3s|ps} d'abord son cocon.",
+   "exercice": 103,
+   "validé": false
+  },
+  {
+   "phrase": "[Plusieurs jours]S passèrent{passer|3p|ps}.",
+   "exercice": 103,
+   "validé": false
+  },
+  {
+   "phrase": "Un matin, [le cocon]S s'ouvrit{s'ouvrir|3s|ps} délicatement.",
+   "exercice": 103,
+   "validé": false
+  },
+  {
+   "phrase": "Enfin, [le metteur en scène]S félicita{féliciter|3s|ps} toute la/DA troupe.",
+   "exercice": 104,
+   "validé": false
+  },
+  {
+   "phrase": "[Les comédiens]S répétèrent{répéter|3p|ps} plusieurs scènes.",
+   "exercice": 104,
+   "validé": false
+  },
+  {
+   "phrase": "[Chacun]S apprit{apprendre|3s|ps} soigneusement son texte.",
+   "exercice": 104,
+   "validé": false
+  },
+  {
+   "phrase": "Ensuite, [ils]S enfilèrent{enfiler|3p|ps} leurs costumes.",
+   "exercice": 104,
+   "validé": false
+  },
+  {
+   "phrase": "[Les sauveteurs]S transportèrent{transporter|3p|ps} ensuite le blessé jusqu'à l'ambulance.",
+   "exercice": 105,
+   "validé": false
+  },
+  {
+   "phrase": "[Un promeneur]S donna{donner|3s|ps} rapidement l'alerte.",
+   "exercice": 105,
+   "validé": false
+  },
+  {
+   "phrase": "Quelques minutes plus tard, [les secours]S arrivèrent{arriver|3p|ps} sur les lieux.",
+   "exercice": 105,
+   "validé": false
+  },
+  {
+   "phrase": "[Les médecins]S examinèrent{examiner|3p|ps} immédiatement le randonneur.",
+   "exercice": 105,
+   "validé": false
+  },
+  {
+   "phrase": "Enfin, [toute la/DA classe]Sf arrosa{arroser|3s|ps} généreusement le jeune arbre.",
+   "exercice": 106,
+   "validé": false
+  },
+  {
+   "phrase": "[Les élèves]S creusèrent{creuser|3p|ps} un trou dans la/DA cour.",
+   "exercice": 106,
+   "validé": false
+  },
+  {
+   "phrase": "[Ils]S installèrent{installer|3p|ps} ensuite le jeune chêne.",
+   "exercice": 106,
+   "validé": false
+  },
+  {
+   "phrase": "[Le maître]S expliqua{expliquer|3s|ps} d'abord les différentes étapes.",
+   "exercice": 106,
+   "validé": false
+  },
+  {
+   "phrase": "Enfin, [la/DA guide]Sf répondit{répondre|3s|ps} aux nombreuses questions des visiteurs.",
+   "exercice": 107,
+   "validé": false
+  },
+  {
+   "phrase": "[Les enfants]S observèrent{observer|3p|ps} attentivement les fossiles exposés.",
+   "exercice": 107,
+   "validé": false
+  },
+  {
+   "phrase": "[La/DA visite]Sf commença{commencer|3s|ps} dans la/DA salle des dinosaures.",
+   "exercice": 107,
+   "validé": false
+  },
+  {
+   "phrase": "Ensuite, [chacun]S compléta{compléter|3s|ps} son carnet d'observation.",
+   "exercice": 107,
+   "validé": false
+  },
+  {
+   "phrase": "Enfin, [les navigateurs]S franchirent{franchir|3p|ps} la/DA ligne d'arrivée.",
+   "exercice": 108,
+   "validé": false
+  },
+  {
+   "phrase": "[Les voiliers]S quittèrent{quitter|3p|ps} le port au lever du soleil.",
+   "exercice": 108,
+   "validé": false
+  },
+  {
+   "phrase": "[Le vent]S gonfla{gonfler|3s|ps} rapidement les voiles.",
+   "exercice": 108,
+   "validé": false
+  },
+  {
+   "phrase": "Quelques heures plus tard, [les concurrents]S longèrent{longer|3p|ps} la/DA côte.",
+   "exercice": 108,
+   "validé": false
+  },
+  {
+   "phrase": "Enfin, [le boulanger]S enfourna{enfourner|3s|ps} les pains.",
+   "exercice": 109,
+   "validé": false
+  },
+  {
+   "phrase": "[Il]S mélangea{mélanger|3s|ps} d'abord la/DA farine, l'eau et la/DA levure.",
+   "exercice": 109,
+   "validé": false
+  },
+  {
+   "phrase": "Ensuite, [il]S pétrit{pétrir|3s|ps} longuement la/DA pâte.",
+   "exercice": 109,
+   "validé": false
+  },
+  {
+   "phrase": "Après le temps de repos, [la/DA pâte]Sf gonfla{gonfler|3s|ps} parfaitement.",
+   "exercice": 109,
+   "validé": false
+  }
+ ]
+}

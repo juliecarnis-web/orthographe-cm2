@@ -1,0 +1,15 @@
+/* ═════════════════════════════════════════════════════════════════════
+   THÈME DE LA MATIÈRE — le seul fichier qui change d'une application à l'autre
+   (avec assets/logo.png, assets/favicon.png et le nom dans index.html).
+   Calcul mental : --subject: #141414 (noir).  Étude de la langue : bleu roi #2855a6.  Orthographe : vert #33702a.
+   ═════════════════════════════════════════════════════════════════════ */
+
+:root {
+  --subject: #33702a;       /* couleur de la matière (boutons, cartes, bordures, puces) */
+  --subject-soft: #ebf3e7;  /* fond clair de la même couleur (sélections, encadrés) */
+  --subject-ink: #23501c;   /* version foncée (textes colorés sur fond clair) */
+  --accent-2: #c62828;      /* 2e couleur de la matière : terminaisons en rouge (code des slides) */
+}
+
+/* Logo de la matière (en-tête, accueil, TNI) */
+.logo { background-image: url('../assets/logo.png'); }

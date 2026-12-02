@@ -1,0 +1,115 @@
+{
+ "id": "edl-02",
+ "titre": "Cahier d'étude de la langue · 02 · La phrase impérative",
+ "type": "manuel",
+ "auteur": "",
+ "oeuvre": "Dans mon cahier ! CM2 – Étude de la langue",
+ "editeur": "",
+ "annee": "",
+ "serie": "Notion 02",
+ "consigne": "Recopie les phrases en les transposant à la forme impérative.",
+ "droits": "autorisé",
+ "validé": false,
+ "phrases": [
+  {
+   "phrase": "[Tu]S ranges{ranger|2s} soigneusement tous les documents avant de quitter la/DA salle de classe.",
+   "exercice": 20,
+   "validé": false
+  },
+  {
+   "phrase": "[Vous]S observez{observer|2p} attentivement les indices avant de proposer une explication.",
+   "exercice": 20,
+   "validé": false
+  },
+  {
+   "phrase": "[Tu]S refermes{refermer|2s} soigneusement la/DA boîte de matériel avant de quitter l'atelier de sciences.",
+   "exercice": 21,
+   "validé": false
+  },
+  {
+   "phrase": "[Vous]S comparez{comparer|2p} les différentes hypothèses avant de rédiger votre conclusion.",
+   "exercice": 21,
+   "validé": false
+  },
+  {
+   "phrase": "[Tu]S observes{observer|2s} les indices laissés sur le sol avant de répondre aux questions de l'enquête.",
+   "exercice": 22,
+   "validé": false
+  },
+  {
+   "phrase": "[Vous]S rangez{ranger|2p} les livres dans les bonnes étagères après la/DA séance de lecture.",
+   "exercice": 22,
+   "validé": false
+  },
+  {
+   "phrase": "[Tu]S relis{relire|2s} attentivement ton texte afin de corriger les dernières erreurs d'orthographe.",
+   "exercice": 23,
+   "validé": false
+  },
+  {
+   "phrase": "[Vous]S suivez{suivre|2p} le sentier balisé jusqu'au sommet de la/DA colline.",
+   "exercice": 23,
+   "validé": false
+  },
+  {
+   "phrase": "[Tu]S prépares{préparer|2s} soigneusement ton matériel avant de commencer l'expérience.",
+   "exercice": 24,
+   "validé": false
+  },
+  {
+   "phrase": "[Vous]S respectez{respecter|2p} les consignes de sécurité pendant toute la/DA visite du laboratoire.",
+   "exercice": 24,
+   "validé": false
+  },
+  {
+   "phrase": "[Tu]S cherches{chercher|2s} les informations importantes dans le documentaire avant de compléter ta fiche.",
+   "exercice": 25,
+   "validé": false
+  },
+  {
+   "phrase": "[Vous]S écoutez{écouter|2p} les arguments de vos camarades avant de donner votre avis.",
+   "exercice": 25,
+   "validé": false
+  },
+  {
+   "phrase": "[Tu]S traces{tracer|2s} les figures avec précision en utilisant correctement la/DA règle et l'équerre.",
+   "exercice": 26,
+   "validé": false
+  },
+  {
+   "phrase": "[Vous]S terminez{terminer|2p} les calculs puis [vous]S vérifiez{vérifier|2p} chacun de vos résultats.",
+   "exercice": 26,
+   "validé": false
+  },
+  {
+   "phrase": "[Tu]S soulignes{souligner|2s} les mots importants avant de répondre aux questions de compréhension.",
+   "exercice": 27,
+   "validé": false
+  },
+  {
+   "phrase": "[Vous]S choisissez{choisir|2p} les documents les plus utiles pour préparer votre exposé.",
+   "exercice": 27,
+   "validé": false
+  },
+  {
+   "phrase": "[Tu]S avances{avancer|2s} calmement jusqu'à la/DA ligne de départ puis [tu]S attends{attendre|2s} le signal de l'arbitre.",
+   "exercice": 28,
+   "validé": false
+  },
+  {
+   "phrase": "[Vous]S observez{observer|2p} attentivement les œuvres exposées avant de remplir votre carnet de visite.",
+   "exercice": 28,
+   "validé": false
+  },
+  {
+   "phrase": "[Tu]S compares{comparer|2s} les différentes stratégies proposées avant de résoudre le problème.",
+   "exercice": 29,
+   "validé": false
+  },
+  {
+   "phrase": "[Vous]S rassemblez{rassembler|2p} toutes les informations nécessaires puis [vous]S rédigez{rédiger|2p} un compte rendu précis de vos observations.",
+   "exercice": 29,
+   "validé": false
+  }
+ ]
+}

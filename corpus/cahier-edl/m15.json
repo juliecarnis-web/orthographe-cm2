@@ -1,0 +1,281 @@
+{
+ "id": "edl-15",
+ "titre": "Cahier d'étude de la langue · 15 · Les adverbes",
+ "type": "manuel",
+ "auteur": "",
+ "oeuvre": "Dans mon cahier ! CM2 – Étude de la langue",
+ "editeur": "",
+ "annee": "",
+ "serie": "Notion 15",
+ "consigne": "Recopie les phrases en plaçant correctement l'adverbe proposé. Indique le mot qu'il complète par une flèche.",
+ "droits": "autorisé",
+ "validé": false,
+ "phrases": [
+  {
+   "phrase": "[Le/DA vieux/ADJ pont/N]S semblait{sembler|3s|imp} toujours/ADV solide/ADJ malgré/PREP la/DA tempête/N.",
+   "exercice": 150,
+   "adverbe": {
+    "mot": "toujours",
+    "complète": "semblait"
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Cette/DDE énigme/N]Sf est{être|3s} très/ADV difficile/ADJ à/PREP résoudre/INF.",
+   "exercice": 150,
+   "adverbe": {
+    "mot": "très",
+    "complète": "difficile"
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[L'/DA explorateur/N]S avançait{avancer|3s|imp} extrêmement/ADV prudemment/ADV dans/PREP la/DA grotte/N.",
+   "exercice": 150,
+   "adverbe": {
+    "mot": "extrêmement",
+    "complète": "prudemment"
+   },
+   "validé": false
+  },
+  {
+   "phrase": "Chaque/DIND soir/N, [les/DA habitants/N]S admirent{admirer|3p} les/DA illuminations/N du/DA château/N pendant/PREP le/DA festival/N.",
+   "exercice": 151,
+   "validé": false
+  },
+  {
+   "phrase": "[Le/DA sentier/N]S devient{devenir|3s} particulièrement/ADV glissant/ADJ après/PREP l'/DA orage/N.",
+   "exercice": 151,
+   "adverbe": {
+    "mot": "particulièrement",
+    "complète": "glissant"
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Les/DA randonneurs/N]S progressaient{progresser|3p|imp} très/ADV lentement/ADV dans/PREP la/DA neige/N épaisse/ADJ.",
+   "exercice": 151,
+   "adverbe": {
+    "mot": "très",
+    "complète": "lentement"
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Les/DA bibliothécaires/N]S rangent{ranger|3p} soigneusement/ADV les/DA nouveaux/ADJ ouvrages/N dans/PREP les/DA rayonnages/N.",
+   "exercice": 152,
+   "adverbe": {
+    "mot": "soigneusement",
+    "complète": "rangent"
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Cette/DDE maquette/N]Sf semble{sembler|3s} assez/ADV complexe/ADJ à/PREP construire/INF.",
+   "exercice": 152,
+   "adverbe": {
+    "mot": "assez",
+    "complète": "complexe"
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Le/DA jeune/ADJ musicien/N]S interpréta{interpréter|3s|ps} incroyablement/ADV délicatement/ADV cette/DDE mélodie/N.",
+   "exercice": 152,
+   "adverbe": {
+    "mot": "incroyablement",
+    "complète": "délicatement"
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Les/DA voiliers/N]S quittent{quitter|3p} toujours/ADV le/DA port/N avant/PREP le/DA lever/N du/DA soleil/N.",
+   "exercice": 153,
+   "adverbe": {
+    "mot": "toujours",
+    "complète": "quittent"
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Cette/DDE démonstration/N]Sf paraît{paraître|3s} vraiment/ADV convaincante/ADJ.",
+   "exercice": 153,
+   "adverbe": {
+    "mot": "vraiment",
+    "complète": "convaincante"
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Les/DA secouristes/N]S avancèrent{avancer|3p|ps} extrêmement/ADV prudemment/ADV sur/PREP la/DA falaise/N.",
+   "exercice": 153,
+   "adverbe": {
+    "mot": "extrêmement",
+    "complète": "prudemment"
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Les/DA scientifiques/N]S observent{observer|3p} régulièrement/ADV les/DA étoiles/N depuis/PREP l'/DA observatoire/N.",
+   "exercice": 154,
+   "adverbe": {
+    "mot": "régulièrement",
+    "complète": "observent"
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Cette/DDE sculpture/N]Sf est{être|3s} particulièrement/ADV impressionnante/ADJ.",
+   "exercice": 154,
+   "adverbe": {
+    "mot": "particulièrement",
+    "complète": "impressionnante"
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Les/DA abeilles/N]Sf butinent{butiner|3p} très/ADV paisiblement/ADV autour/PREP des/DA fleurs/N.",
+   "exercice": 154,
+   "adverbe": {
+    "mot": "très",
+    "complète": "paisiblement"
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Les/DA élèves/N]S relisent{relire|3p} attentivement/ADV leurs/DPO productions/N avant/PREP de/PREP les/PRP rendre/INF.",
+   "exercice": 155,
+   "adverbe": {
+    "mot": "attentivement",
+    "complète": "relisent"
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Ce/DDE problème/N]S paraît{paraître|3s} vraiment/ADV difficile/ADJ à/PREP résoudre/INF.",
+   "exercice": 155,
+   "adverbe": {
+    "mot": "vraiment",
+    "complète": "difficile"
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Le/DA navigateur/N]S dirigeait{diriger|3s|imp} remarquablement/ADV habilement/ADV son/DPO voilier/N entre/PREP les/DA récifs/N.",
+   "exercice": 155,
+   "adverbe": {
+    "mot": "remarquablement",
+    "complète": "habilement"
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Les/DA écureuils/N]S cachent{cacher|3p} souvent/ADV leurs/DPO provisions/N avant/PREP l'/DA hiver/N.",
+   "exercice": 156,
+   "adverbe": {
+    "mot": "souvent",
+    "complète": "cachent"
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Cette/DDE cathédrale/N]Sf demeure{demeurer|3s} toujours/ADV majestueuse/ADJ malgré/PREP les/DA siècles/N.",
+   "exercice": 156,
+   "adverbe": {
+    "mot": "toujours",
+    "complète": "demeure"
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Les/DA archéologues/N]S fouillaient{fouiller|3p|imp} extrêmement/ADV minutieusement/ADV le/DA site/N antique/ADJ.",
+   "exercice": 156,
+   "adverbe": {
+    "mot": "extrêmement",
+    "complète": "minutieusement"
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Les/DA pompiers/N]S interviennent{intervenir|3p} rapidement/ADV en/PREP quelques/DIND minutes/N après/PREP l'/DA alerte/N.",
+   "exercice": 157,
+   "adverbe": {
+    "mot": "rapidement",
+    "complète": "interviennent"
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Ce/DDE sentier/N]S devient{devenir|3s} très/ADV dangereux/ADJ après/PREP les/DA fortes/ADJ pluies/N.",
+   "exercice": 157,
+   "adverbe": {
+    "mot": "très",
+    "complète": "dangereux"
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Les/DA acteurs/N]S répétaient{répéter|3p|imp} particulièrement/ADV consciencieusement/ADV leurs/DPO répliques/N avant/PREP la/DA représentation/N.",
+   "exercice": 157,
+   "adverbe": {
+    "mot": "particulièrement",
+    "complète": "consciencieusement"
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Les/DA nageurs/N]S s'/PRP échauffent{s'échauffer|3p} systématiquement/ADV avant/PREP le/DA départ/N de/PREP la/DA course/N.",
+   "exercice": 158,
+   "adverbe": {
+    "mot": "systématiquement",
+    "complète": "échauffent"
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Cette/DDE expérience/N]Sf semble{sembler|3s} vraiment/ADV étonnante/ADJ.",
+   "exercice": 158,
+   "adverbe": {
+    "mot": "vraiment",
+    "complète": "étonnante"
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Les/DA jardiniers/N]S taillaient{tailler|3p|imp} très/ADV soigneusement/ADV les/DA rosiers/N au/DA printemps/N.",
+   "exercice": 158,
+   "adverbe": {
+    "mot": "très",
+    "complète": "soigneusement"
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Les/DA astronomes/N]S consultent{consulter|3p} attentivement/ADV leurs/DPO relevés/N avant/PREP chaque/DIND observation/N.",
+   "exercice": 159,
+   "adverbe": {
+    "mot": "attentivement",
+    "complète": "consultent"
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Cette/DDE solution/N]Sf paraît{paraître|3s} assez/ADV efficace/ADJ.",
+   "exercice": 159,
+   "adverbe": {
+    "mot": "assez",
+    "complète": "efficace"
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Les/DA alpinistes/N]S grimpaient{grimper|3p|imp} exceptionnellement/ADV lentement/ADV vers/PREP le/DA sommet/N enneigé/ADJ.",
+   "exercice": 159,
+   "adverbe": {
+    "mot": "exceptionnellement",
+    "complète": "lentement"
+   },
+   "validé": false
+  }
+ ]
+}

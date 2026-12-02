@@ -1,0 +1,165 @@
+{
+ "id": "edl-21",
+ "titre": "Cahier d'étude de la langue · 21 · Les fonctions grammaticales",
+ "type": "manuel",
+ "auteur": "",
+ "oeuvre": "Dans mon cahier ! CM2 – Étude de la langue",
+ "editeur": "",
+ "annee": "",
+ "serie": "Notion 21",
+ "consigne": "Indique la fonction grammaticale des groupes en gras.",
+ "droits": "autorisé",
+ "validé": false,
+ "phrases": [
+  {
+   "phrase": "[Le vieux chêne]S domine{dominer|3s} [toute la/DA vallée]COD.",
+   "exercice": 210,
+   "validé": false
+  },
+  {
+   "phrase": "[Les enfants]S jouent{jouer|3p} [dans le jardin]CCL [après la/DA classe]CCT.",
+   "exercice": 210,
+   "validé": false
+  },
+  {
+   "phrase": "[Ma sœur]Sf est{devenir|3s|pc|aux} devenue/PPA [une excellente pianiste]ATT.",
+   "exercice": 210,
+   "validé": false
+  },
+  {
+   "phrase": "[Les jeunes randonneurs]S traversent{traverser|3p} [le sentier forestier]COD.",
+   "exercice": 211,
+   "validé": false
+  },
+  {
+   "phrase": "[Le gardien]S ferme{fermer|3s} [la/DA grande grille]COD [chaque soir]CCT.",
+   "exercice": 211,
+   "validé": false
+  },
+  {
+   "phrase": "[Le ciel]S devient{devenir|3s} [très sombre]ATT [avant l'orage]CCT.",
+   "exercice": 211,
+   "validé": false
+  },
+  {
+   "phrase": "[Les touristes]S admirent{admirer|3p} [la/DA vieille forteresse]COD.",
+   "exercice": 212,
+   "validé": false
+  },
+  {
+   "phrase": "[Nous]S pique-niquerons{pique-niquer|1p|fut} [au bord de la/DA rivière]CCL.",
+   "exercice": 212,
+   "validé": false
+  },
+  {
+   "phrase": "[Le livre/NOY [de Léa]CDN]S est{être|3s} posé sur la/DA table.",
+   "exercice": 212,
+   "validé": false
+  },
+  {
+   "phrase": "[Ce sportif]S semble{sembler|3s} [en pleine forme]ATT.",
+   "exercice": 213,
+   "validé": false
+  },
+  {
+   "phrase": "[Le petit avion]S survole{survoler|3s} [les montagnes]COD.",
+   "exercice": 213,
+   "validé": false
+  },
+  {
+   "phrase": "[Les enfants]S observent{observer|3p} [les étoiles]COD [avec leur/DPO télescope]CCM.",
+   "exercice": 213,
+   "validé": false
+  },
+  {
+   "phrase": "[Le professeur]S distribue{distribuer|3s} [les évaluations]COD.",
+   "exercice": 214,
+   "validé": false
+  },
+  {
+   "phrase": "[Les campeurs]S avancent{avancer|3p} [avec prudence]CCM.",
+   "exercice": 214,
+   "validé": false
+  },
+  {
+   "phrase": "[Le château médiéval]S domine{dominer|3s} [le village]COD.",
+   "exercice": 214,
+   "validé": false
+  },
+  {
+   "phrase": "[Cette sculpture]Sf est{être|3s} [une œuvre remarquable]ATT.",
+   "exercice": 215,
+   "validé": false
+  },
+  {
+   "phrase": "[Les élèves]S rangent{ranger|3p} [leurs cahiers]COD avant de partir.",
+   "exercice": 215,
+   "validé": false
+  },
+  {
+   "phrase": "[Les feuilles/NOY [d'automne]CDN]Sf recouvrent{recouvrir|3p} [les chemins]COD.",
+   "exercice": 215,
+   "validé": false
+  },
+  {
+   "phrase": "[Le vétérinaire]S soigne{soigner|3s} [le jeune poulain]COD.",
+   "exercice": 216,
+   "validé": false
+  },
+  {
+   "phrase": "[Mon voisin]S entretient{entretenir|3s} soigneusement [son potager]COD.",
+   "exercice": 216,
+   "validé": false
+  },
+  {
+   "phrase": "[Les visiteurs]S reviendront{revenir|3p|fut} [au printemps]CCT.",
+   "exercice": 216,
+   "validé": false
+  },
+  {
+   "phrase": "[Le jardinier]S taille{tailler|3s} [les rosiers]COD.",
+   "exercice": 217,
+   "validé": false
+  },
+  {
+   "phrase": "[La/DA girafe]Sf paraît{paraître|3s} [très calme]ATT.",
+   "exercice": 217,
+   "validé": false
+  },
+  {
+   "phrase": "[Le carnet/NOY [de voyage]CDN]S contient{contenir|3s} [de nombreux dessins]COD.",
+   "exercice": 217,
+   "validé": false
+  },
+  {
+   "phrase": "[Ces anciens remparts]S protègent{protéger|3p} encore [la/DA ville]COD.",
+   "exercice": 218,
+   "validé": false
+  },
+  {
+   "phrase": "[Les élèves]S travaillent{travailler|3p} [dans le calme]CCM.",
+   "exercice": 218,
+   "validé": false
+  },
+  {
+   "phrase": "[Ma cousine]Sf offre{offrir|3s} [un bouquet [de fleurs]CDN]COD [à sa grand-mère]COI.",
+   "exercice": 218,
+   "validé": false
+  },
+  {
+   "phrase": "[Le renard]S observe{observer|3s} [les poules]COD [derrière la/DA clôture]CCL.",
+   "exercice": 219,
+   "validé": false
+  },
+  {
+   "phrase": "[Notre nouvelle maîtresse]Sf accueille{accueillir|3s} [les élèves]COD [avec le sourire]CCM.",
+   "exercice": 219,
+   "validé": false
+  },
+  {
+   "phrase": "[Les marins]S naviguent{naviguer|3p} [pendant toute la/DA nuit]CCT.",
+   "exercice": 219,
+   "validé": false
+  }
+ ]
+}

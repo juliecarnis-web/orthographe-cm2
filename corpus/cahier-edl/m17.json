@@ -1,0 +1,165 @@
+{
+ "id": "edl-17",
+ "titre": "Cahier d'étude de la langue · 17 · GS, GV et compléments circonstanciels",
+ "type": "manuel",
+ "auteur": "",
+ "oeuvre": "Dans mon cahier ! CM2 – Étude de la langue",
+ "editeur": "",
+ "annee": "",
+ "serie": "Notion 17",
+ "consigne": "Souligne le groupe sujet (GS), le groupe verbal (GV) et entoure le complément circonstanciel (CC). Écris s'il s'agit d'un CC de temps, de lieu ou de manière.",
+ "droits": "autorisé",
+ "validé": false,
+ "phrases": [
+  {
+   "phrase": "[Ce matin]CCT, [Nathan]S prépare{préparer|3s} [son sac]COD.",
+   "exercice": 170,
+   "validé": false
+  },
+  {
+   "phrase": "[Nathan]S range{ranger|3s} [ses affaires]COD [dans son cartable]CCL.",
+   "exercice": 170,
+   "validé": false
+  },
+  {
+   "phrase": "[Avec beaucoup de soin]CCM, [Léa]Sf décore{décorer|3s} [son cahier]COD.",
+   "exercice": 170,
+   "validé": false
+  },
+  {
+   "phrase": "[Dans quelques minutes]CCT, [les coureurs]S prendront{prendre|3p|fut} [le départ de la/DA course]COD.",
+   "exercice": 171,
+   "validé": false
+  },
+  {
+   "phrase": "[Le guide]S conduit{conduire|3s} [les visiteurs]COD [dans les galeries souterraines]CCL.",
+   "exercice": 171,
+   "validé": false
+  },
+  {
+   "phrase": "[Avec une grande précision]CCM, [l'horloger]S répare{réparer|3s} [cette montre ancienne]COD.",
+   "exercice": 171,
+   "validé": false
+  },
+  {
+   "phrase": "[Les plongeurs]S explorent{explorer|3p} [les fonds marins]COD [près des falaises]CCL.",
+   "exercice": 172,
+   "validé": false
+  },
+  {
+   "phrase": "[Chaque dimanche]CCT, [les grands-parents]S réunissent{réunir|3p} [toute la/DA famille]COD.",
+   "exercice": 172,
+   "validé": false
+  },
+  {
+   "phrase": "[Avec beaucoup de patience]CCM, [Zoé]Sf assemble{assembler|3s} [ce puzzle de mille pièces]COD.",
+   "exercice": 172,
+   "validé": false
+  },
+  {
+   "phrase": "[Au printemps]CCT, [les hirondelles]Sf reviennent{revenir|3p} [dans notre village]CCL.",
+   "exercice": 173,
+   "validé": false
+  },
+  {
+   "phrase": "[Les élèves]S déposent{déposer|3p} [leurs livres]COD [sur les étagères de la/DA bibliothèque]CCL.",
+   "exercice": 173,
+   "validé": false
+  },
+  {
+   "phrase": "[Avec enthousiasme]CCM, [les bénévoles]S préparent{préparer|3p} [la/DA fête du quartier]COD.",
+   "exercice": 173,
+   "validé": false
+  },
+  {
+   "phrase": "[Derrière le château]CCL, [les jardiniers]S taillent{tailler|3p} [les haies]COD.",
+   "exercice": 174,
+   "validé": false
+  },
+  {
+   "phrase": "[Avant le spectacle]CCT, [les danseurs]S s'échauffent{s'échauffer|3p} [en silence]CCM.",
+   "exercice": 174,
+   "validé": false
+  },
+  {
+   "phrase": "[Avec délicatesse]CCM, [le restaurateur]S nettoie{nettoyer|3s} [cette peinture ancienne]COD.",
+   "exercice": 174,
+   "validé": false
+  },
+  {
+   "phrase": "[Les astronomes]S observent{observer|3p} [le ciel]COD [depuis l'observatoire]CCL.",
+   "exercice": 175,
+   "validé": false
+  },
+  {
+   "phrase": "[Demain matin]CCT, [les élèves]S visiteront{visiter|3p|fut} [le musée des sciences]COD.",
+   "exercice": 175,
+   "validé": false
+  },
+  {
+   "phrase": "[Avec attention]CCM, [le vétérinaire]S examine{examiner|3s} [le jeune renard]COD.",
+   "exercice": 175,
+   "validé": false
+  },
+  {
+   "phrase": "[Pendant les vacances]CCT, [Hugo]S lira{lire|3s|fut} [plusieurs romans d'aventure]COD.",
+   "exercice": 176,
+   "validé": false
+  },
+  {
+   "phrase": "[Les pompiers]S installent{installer|3p} [leur/DPO matériel]COD [devant l'immeuble]CCL.",
+   "exercice": 176,
+   "validé": false
+  },
+  {
+   "phrase": "[Avec courage]CCM, [les sauveteurs]S affrontent{affronter|3p} [les vagues]COD.",
+   "exercice": 176,
+   "validé": false
+  },
+  {
+   "phrase": "[Les apiculteurs]S récoltent{récolter|3p} [le miel]COD [dans les ruches]CCL.",
+   "exercice": 177,
+   "validé": false
+  },
+  {
+   "phrase": "[À la/DA tombée de la/DA nuit]CCT, [les chauves-souris]Sf quittent{quitter|3p} [leur/DPO refuge]COD.",
+   "exercice": 177,
+   "validé": false
+  },
+  {
+   "phrase": "[Avec méthode]CCM, [les chercheurs]S classent{classer|3p} [tous les échantillons]COD.",
+   "exercice": 177,
+   "validé": false
+  },
+  {
+   "phrase": "[Sous le grand chêne]CCL, [les promeneurs]S dégustent{déguster|3p} [leur/DPO pique-nique]COD.",
+   "exercice": 178,
+   "validé": false
+  },
+  {
+   "phrase": "[Cet après-midi]CCT, [la/DA classe]Sf plantera{planter|3s|fut} [plusieurs arbres]COD.",
+   "exercice": 178,
+   "validé": false
+  },
+  {
+   "phrase": "[Avec habileté]CCM, [la/DA jeune gymnaste]Sf réalise{réaliser|3s} [son enchaînement]COD.",
+   "exercice": 178,
+   "validé": false
+  },
+  {
+   "phrase": "[Les marins]S amarrent{amarrer|3p} [leur/DPO bateau]COD [au quai]CCL.",
+   "exercice": 179,
+   "validé": false
+  },
+  {
+   "phrase": "[En hiver]CCT, [les bouquetins]S descendent{descendre|3p} [vers la/DA vallée]CCL.",
+   "exercice": 179,
+   "validé": false
+  },
+  {
+   "phrase": "[Avec beaucoup d'assurance]CCM, [le conférencier]S présente{présenter|3s} [ses découvertes]COD.",
+   "exercice": 179,
+   "validé": false
+  }
+ ]
+}

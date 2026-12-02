@@ -1,0 +1,66 @@
+{
+  "id": "cyrano-2",
+  "titre": "Cyrano (2)",
+  "auteur": "Taï-Marc Le Thanh",
+  "oeuvre": "Cyrano",
+  "editeur": "Hachette Livre / Gautier-Languereau",
+  "annee": 2005,
+  "droits": "protégé",
+  "validé": false,
+  "serie": "Série 1 · Livret B · n° 16",
+  "temps": "imparfait et passé simple",
+  "phrases": [
+    {
+      "phrase": "[Christian et Cyrano]S se retrouvèrent{se retrouver|3p|ps} vite/ADV perdus au/DA cœur de la/DA guerre, assiégés par l'/DA ennemi.",
+      "validé": false
+    },
+    {
+      "phrase": "[Les/DA soldats]S avaient{avoir|3p|imp} faim et rêvaient{rêver|3p|imp} de poulardes braisées et de marcassins rôtis.",
+      "validé": false
+    },
+    {
+      "phrase": "La/DA nuit tombée, alors que [la/DA guerre]Sf finissait{finir|3s|imp} par se taire, [Cyrano]S pensait{penser|3s|imp} à Roxanne.",
+      "validé": false
+    },
+    {
+      "phrase": "[Tous/DIND? les/DA jours]CCT, [il]S lui écrivait{écrire|3s|imp} [des/DI lettres [de silence et de beauté]CDN]COD en se faisant passer pour Christian.",
+      "validé": false
+    },
+    {
+      "phrase": "[Il]S traversait{traverser|3s|imp} les/DA plaines de désolation pour porter ses/DPO lettres.",
+      "validé": false
+    },
+    {
+      "phrase": "[Il]S fuit{fuir|3s|ps} dans la/DA tourmente et se fit{se faire|3s|ps} tuer.",
+      "validé": false
+    },
+    {
+      "phrase": "[La/DA guerre]Sf s'épuisa{s'épuiser|3s|ps} et finit{finir|3s|ps} par s'éteindre.",
+      "validé": false
+    },
+    {
+      "phrase": "Alors [Cyrano]S devint{devenir|3s|ps} vieux.",
+      "validé": false
+    },
+    {
+      "phrase": "[Il]S avait{avoir|3s|imp} toujours/ADV un/DI gros nez, mais maintenant/ADV [il]S pendait{pendre|3s|imp}.",
+      "validé": false
+    },
+    {
+      "phrase": "[Elle]Sf n'avait{avoir|3s|imp} plus sa/DPO robe [rouge]EPI mais une/DI robe [noire]EPI.",
+      "validé": false
+    },
+    {
+      "phrase": "[Elle]Sf vivait{vivre|3s|imp} dans un/DI couvent.",
+      "validé": false
+    },
+    {
+      "phrase": "[Cyrano]S allait{aller|3s|imp} souvent/ADV voir Roxanne.",
+      "validé": false
+    },
+    {
+      "phrase": "Car [il]S l'/PRP aimait{aimer|3s|imp} toujours/ADV.",
+      "validé": false
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+ "id": "princesse-desert-2",
+ "titre": "La princesse du désert (2)",
+ "auteur": "Marilyn Plénard",
+ "oeuvre": "Contes de femmes libres, courageuses et sages",
+ "editeur": "La Martinière",
+ "annee": 2021,
+ "serie": "Série 1 · Livret A · n° 2",
+ "temps": "passé simple et imparfait (dialogues au présent)",
+ "droits": "protégé",
+ "validé": false,
+ "phrases": [
+  {
+   "phrase": "[Ses/DPO années [de prison]CDN]Sf avaient{fortifier|3p|pqp|aux} fortifié/PPA [son/DPO endurance, sa/DPO témérité et son/DPO goût [de la/DA simplicité]CDN]COD.",
+   "validé": false,
+   "fonctions": true
+  },
+  {
+   "phrase": "Au/DA lieu de se cacher, apeurée, au/DA creux de quelque/DIND rocher, [elle]Sf explora{explorer|3s|ps} son/DPO nouveau domaine, ne cessant de s'émerveiller :",
+   "validé": false
+  },
+  {
+   "phrase": "[Son/DPO unique entrée]Sf était{être|3s|imp} assez/ADV large pour qu'[elle]Sf puisse{pouvoir|3s|x} s'y glisser et trop/ADV étroite pour qu'[une/DI bête féroce]Sf y pénètre{pénétrer|3s|x}.",
+   "validé": false
+  },
+  {
+   "phrase": "[Il]S se mit{se mettre|3s|ps} à pleuvoir.",
+   "validé": false
+  },
+  {
+   "phrase": "[Le/DA soleil]S reparut{reparaître|3s|ps}, et [la/DA princesse]Sf lui sourit{sourire|3s|ps} :",
+   "validé": false
+  },
+  {
+   "phrase": "[La/DA princesse/N]Sf se/PRP mit{se mettre|3s|ps} à/PREP rire/INF, si/ADV heureuse/ADJ de/PREP n'/ADV avoir/INF jamais/ADV trahi/PPA ses/DPO convictions/N.",
+   "validé": false,
+   "vers": {
+    "type": "genre",
+    "phrase": "Le prince se mit à rire, si heureux de n'avoir jamais trahi ses convictions."
+   }
+  },
+  {
+   "phrase": "Au/DA début, [les/DA gazelles, les/DA lézards, les/DA lièvres]S l'/PRP observaient{observer|3p|imp} avec méfiance.",
+   "validé": false
+  },
+  {
+   "phrase": "Enfin/ADV, [ils]S s'habituèrent{s'habituer|3p|ps} à la/DA présence de celle [qui]Sf ne cherchait{chercher|3s|imp|rel} pas à les/PRP capturer.",
+   "validé": false
+  },
+  {
+   "phrase": "[La/DA princesse]Sf parlait{parler|3s|imp} souvent/ADV au/DA désert :",
+   "validé": false
+  },
+  {
+   "phrase": "– [Les/DA hommes]S te maudissent{maudire|3p}, ô, désert, où [tout]S n'est{être|3s} que paix !",
+   "validé": false
+  },
+  {
+   "phrase": "Ici/ADV, [les/DA éléments]S sont{être|3p} en harmonie.",
+   "validé": false
+  },
+  {
+   "phrase": "[Elle]Sf appréciait{apprécier|3s|imp} profondément/ADV la/DA sérénité de son/DPO quotidien.",
+   "validé": false
+  },
+  {
+   "phrase": "En un/DI instant, [l'/DA amour]S entra{entrer|3s|ps} dans leurs/DPO cœurs.",
+   "validé": false
+  },
+  {
+   "phrase": "[La/DA princesse]Sf quitta{quitter|3s|ps} son/DPO horizon sans limites pour la/DA patrie du/DA voyageur.",
+   "validé": false
+  },
+  {
+   "phrase": "[Les/DA jeunes gens]S se marièrent{se marier|3p|ps}.",
+   "validé": false
+  },
+  {
+   "phrase": "Pierre après pierre, [ils]S bâtirent{bâtir|3p|ps} leur/DPO maison.",
+   "validé": false
+  },
+  {
+   "phrase": "– Mensonge, [une/DI telle ville]Sf ne peut{pouvoir|3s} exister, marmottait{marmotter|3s|imp|@2}-[il]S dans sa/DPO barbe à longueur de journée en faisant les/DA cent/DNU pas dans la/DA salle du/DA trône.",
+   "validé": false
+  },
+  {
+   "phrase": "[Dans une/DI pièce [de leur/DPO maison]CDN]CCL, [le/DA couple/NOY [de sages]CDN]S attendait{attendre|3s|imp} [le/DA roi]COD, [qui]S s'était{se faire|3s|pqp|aux|rel} fait/PPA annoncer.",
+   "validé": false,
+   "fonctions": true
+  },
+  {
+   "phrase": "[Le/DA visage/NOY de la/DA femme]S lui disait{dire|3s|imp} vaguement/ADV quelque/DIND chose...",
+   "validé": false
+  },
+  {
+   "phrase": "[Elle]Sf s'approcha{s'approcher|3s|ps} de lui pour lui chuchoter :",
+   "validé": false
+  },
+  {
+   "phrase": "– [Tu]S vois{voir|2s}, Père, [mon/DPO sort]S était{être|3s|imp} bien entre mes/DPO mains.",
+   "validé": false
+  }
+ ]
+}

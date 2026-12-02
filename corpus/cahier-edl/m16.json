@@ -1,0 +1,165 @@
+{
+ "id": "edl-16",
+ "titre": "Cahier d'étude de la langue · 16 · Le futur",
+ "type": "manuel",
+ "auteur": "",
+ "oeuvre": "Dans mon cahier ! CM2 – Étude de la langue",
+ "editeur": "",
+ "annee": "",
+ "serie": "Notion 16",
+ "consigne": "Recopie le texte en conjuguant les verbes au futur.",
+ "droits": "autorisé",
+ "validé": false,
+ "phrases": [
+  {
+   "phrase": "Demain matin, [nous]S partirons{partir|1p|fut} tôt pour prendre le train.",
+   "exercice": 160,
+   "validé": false
+  },
+  {
+   "phrase": "[Tu]S prépareras{préparer|2s|fut} les billets pendant que [je]S rangerai{ranger|1s|fut} les valises.",
+   "exercice": 160,
+   "validé": false
+  },
+  {
+   "phrase": "Une fois arrivés, [nous]S déposerons{déposer|1p|fut} nos bagages à l'hôtel puis [nous]S visiterons{visiter|1p|fut} la/DA vieille ville.",
+   "exercice": 160,
+   "validé": false
+  },
+  {
+   "phrase": "La/DA semaine prochaine, [vous]S préparerez{préparer|2p|fut} votre matériel avant le départ.",
+   "exercice": 161,
+   "validé": false
+  },
+  {
+   "phrase": "[Les accompagnateurs]S guideront{guider|3p|fut} le groupe dès l'aube.",
+   "exercice": 161,
+   "validé": false
+  },
+  {
+   "phrase": "Une fois arrivés, [nous]S suivrons{suivre|1p|fut} le sentier principal puis [nous]S trouverons{trouver|1p|fut} un refuge où [chacun]S passera{passer|3s|fut} la/DA nuit.",
+   "exercice": 161,
+   "validé": false
+  },
+  {
+   "phrase": "Dans quelques jours, [je]S rejoindrai{rejoindre|1s|fut} mes grands-parents à la/DA campagne.",
+   "exercice": 162,
+   "validé": false
+  },
+  {
+   "phrase": "[Nous]S visiterons{visiter|1p|fut} ensemble le vieux moulin puis [nous]S partagerons{partager|1p|fut} un pique-nique près de la/DA rivière.",
+   "exercice": 162,
+   "validé": false
+  },
+  {
+   "phrase": "Avant de rentrer, [ils]S m'offriront{offrir|3p|fut} quelques légumes de leur/DPO jardin.",
+   "exercice": 162,
+   "validé": false
+  },
+  {
+   "phrase": "Demain après-midi, [les scientifiques]S réaliseront{réaliser|3p|fut} une nouvelle expérience.",
+   "exercice": 163,
+   "validé": false
+  },
+  {
+   "phrase": "[Ils]S noteront{noter|3p|fut} soigneusement tous les résultats pendant que [leur/DPO collègue]S réglera{régler|3s|fut} les instruments.",
+   "exercice": 163,
+   "validé": false
+  },
+  {
+   "phrase": "À la/DA fin de la/DA séance, [ils]S présenteront{présenter|3p|fut} leurs conclusions à toute l'équipe.",
+   "exercice": 163,
+   "validé": false
+  },
+  {
+   "phrase": "L'an prochain, [tu]S entreras{entrer|2s|fut} dans un club d'escalade.",
+   "exercice": 164,
+   "validé": false
+  },
+  {
+   "phrase": "[Ton entraîneur]S te montrera{montrer|3s|fut} les gestes de sécurité puis [vous]S vous exercerez{s'exercer|2p|fut} sur un mur d'entraînement.",
+   "exercice": 164,
+   "validé": false
+  },
+  {
+   "phrase": "Après quelques semaines, [tu]S graviras{gravir|2s|fut} des voies plus difficiles.",
+   "exercice": 164,
+   "validé": false
+  },
+  {
+   "phrase": "Demain, [les musiciens]S effectueront{effectuer|3p|fut} une dernière répétition avant le concert.",
+   "exercice": 165,
+   "validé": false
+  },
+  {
+   "phrase": "[Le chef d'orchestre]S écoutera{écouter|3s|fut} chaque passage avec attention puis [il]S donnera{donner|3s|fut} quelques conseils.",
+   "exercice": 165,
+   "validé": false
+  },
+  {
+   "phrase": "Le soir venu, [le public]S les applaudira{applaudir|3s|fut} chaleureusement.",
+   "exercice": 165,
+   "validé": false
+  },
+  {
+   "phrase": "Dans quelques semaines, [nous]S créerons{créer|1p|fut} un potager derrière l'école.",
+   "exercice": 166,
+   "validé": false
+  },
+  {
+   "phrase": "[Vous]S sèmerez{semer|2p|fut} les graines pendant que [je]S tracerai{tracer|1s|fut} les rangées.",
+   "exercice": 166,
+   "validé": false
+  },
+  {
+   "phrase": "Ensuite, [chacun]S arrosera{arroser|3s|fut} régulièrement les plantations afin qu'[elles]Sf grandissent{grandir|3p|x} rapidement.",
+   "exercice": 166,
+   "validé": false
+  },
+  {
+   "phrase": "Bientôt, [le navigateur]S entreprendra{entreprendre|3s|fut} une longue traversée de l'océan.",
+   "exercice": 167,
+   "validé": false
+  },
+  {
+   "phrase": "Chaque matin, [il]S vérifiera{vérifier|3s|fut} sa position puis [il]S ajustera{ajuster|3s|fut} les voiles selon le vent.",
+   "exercice": 167,
+   "validé": false
+  },
+  {
+   "phrase": "À son arrivée, [il]S racontera{raconter|3s|fut} son aventure aux journalistes.",
+   "exercice": 167,
+   "validé": false
+  },
+  {
+   "phrase": "Demain matin, [les pompiers]S organiseront{organiser|3p|fut} un exercice de secours dans le quartier.",
+   "exercice": 168,
+   "validé": false
+  },
+  {
+   "phrase": "[Ils]S sécuriseront{sécuriser|3p|fut} rapidement les lieux pendant que [les habitants]S écouteront{écouter|3p|fut} les consignes.",
+   "exercice": 168,
+   "validé": false
+  },
+  {
+   "phrase": "Ensuite, [chacun]S appliquera{appliquer|3s|fut} les bons gestes en situation.",
+   "exercice": 168,
+   "validé": false
+  },
+  {
+   "phrase": "Le mois prochain, [vous]S découvrirez{découvrir|2p|fut} un château médiéval avec votre classe.",
+   "exercice": 169,
+   "validé": false
+  },
+  {
+   "phrase": "[Le guide]S vous présentera{présenter|3s|fut} les anciennes fortifications puis [vous]S entrerez{entrer|2p|fut} dans les salles du musée.",
+   "exercice": 169,
+   "validé": false
+  },
+  {
+   "phrase": "Avant de repartir, [chacun]S achètera{acheter|3s|fut} quelques souvenirs dans la/DA boutique.",
+   "exercice": 169,
+   "validé": false
+  }
+ ]
+}

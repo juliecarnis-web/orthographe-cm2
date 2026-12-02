@@ -1,0 +1,195 @@
+{
+ "id": "edl-19",
+ "titre": "Cahier d'étude de la langue · 19 · Plus-que-parfait et passé composé",
+ "type": "manuel",
+ "auteur": "",
+ "oeuvre": "Dans mon cahier ! CM2 – Étude de la langue",
+ "editeur": "",
+ "annee": "",
+ "serie": "Notion 19",
+ "consigne": "Complète le texte avec les verbes conjugués au passé composé ou au plus-que-parfait.",
+ "droits": "autorisé",
+ "validé": false,
+ "phrases": [
+  {
+   "phrase": "Avant de partir en randonnée, [nous]S avions{préparer|1p|pqp|aux} préparé/PPA soigneusement nos sacs.",
+   "exercice": 190,
+   "validé": false
+  },
+  {
+   "phrase": "Puis [nous]S avions{marcher|1p|pqp|aux} marché/PPA jusqu'au départ du sentier.",
+   "exercice": 190,
+   "validé": false
+  },
+  {
+   "phrase": "En arrivant au sommet, [nous]S avons{découvrir|1p|pc|aux} découvert/PPA un magnifique paysage.",
+   "exercice": 190,
+   "validé": false
+  },
+  {
+   "phrase": "À la/DA fin de la/DA journée, [nous]S sommes{rentrer|1p|pc|aux} rentrés/PPA très heureux de cette aventure.",
+   "exercice": 190,
+   "validé": false
+  },
+  {
+   "phrase": "Avant de monter sur scène, [les musiciens]S avaient{accorder|3p|pqp|aux} accordé/PPA leurs instruments.",
+   "exercice": 191,
+   "validé": false
+  },
+  {
+   "phrase": "Ensuite, [ils]S avaient{attendre|3p|pqp|aux} attendu/PPA quelques minutes dans les coulisses.",
+   "exercice": 191,
+   "validé": false
+  },
+  {
+   "phrase": "Lorsque [le rideau]S s'est{se lever|3s|pc|aux} levé/PPA, [ils]S ont{jouer|3p|pc|aux} joué/PPA devant une salle comble.",
+   "exercice": 191,
+   "validé": false
+  },
+  {
+   "phrase": "Après le concert, [ils]S ont{recevoir|3p|pc|aux} reçu/PPA de nombreux applaudissements.",
+   "exercice": 191,
+   "validé": false
+  },
+  {
+   "phrase": "Avant de commencer l'expérience, [tu]S avais{enfiler|2s|pqp|aux} enfilé/PPA une blouse de protection.",
+   "exercice": 192,
+   "validé": false
+  },
+  {
+   "phrase": "Puis [tu]S avais{lire|2s|pqp|aux} lu/PPA soigneusement les consignes.",
+   "exercice": 192,
+   "validé": false
+  },
+  {
+   "phrase": "À la/DA fin de la/DA manipulation, [tu]S as{noter|2s|pc|aux} noté/PPA les résultats dans ton cahier.",
+   "exercice": 192,
+   "validé": false
+  },
+  {
+   "phrase": "Ensuite, [tu]S as{quitter|2s|pc|aux} quitté/PPA le laboratoire.",
+   "exercice": 192,
+   "validé": false
+  },
+  {
+   "phrase": "Avant l'ouverture du musée, [le conservateur]S avait{inspecter|3s|pqp|aux} inspecté/PPA toutes les salles.",
+   "exercice": 193,
+   "validé": false
+  },
+  {
+   "phrase": "Puis [il]S avait{nettoyer|3s|pqp|aux} nettoyé/PPA les vitrines avec soin.",
+   "exercice": 193,
+   "validé": false
+  },
+  {
+   "phrase": "Lorsque [les premiers visiteurs]S sont{arriver|3p|pc|aux} arrivés/PPA, [ils]S ont{admirer|3p|pc|aux} admiré/PPA les nouvelles collections.",
+   "exercice": 193,
+   "validé": false
+  },
+  {
+   "phrase": "À la/DA fermeture, [ils]S sont{repartir|3p|pc|aux} repartis/PPA très satisfaits de leur/DPO visite.",
+   "exercice": 193,
+   "validé": false
+  },
+  {
+   "phrase": "Avant le départ de la/DA course, [nous]S avions{effectuer|1p|pqp|aux} effectué/PPA un long échauffement.",
+   "exercice": 194,
+   "validé": false
+  },
+  {
+   "phrase": "Puis [nous]S avions{écouter|1p|pqp|aux} écouté/PPA quelques conseils de notre entraîneur.",
+   "exercice": 194,
+   "validé": false
+  },
+  {
+   "phrase": "Pendant l'épreuve, [nous]S avons{franchir|1p|pc|aux} franchi/PPA tous les obstacles.",
+   "exercice": 194,
+   "validé": false
+  },
+  {
+   "phrase": "À l'arrivée, [nous]S avons{atteindre|1p|pc|aux} atteint/PPA notre objectif.",
+   "exercice": 194,
+   "validé": false
+  },
+  {
+   "phrase": "Avant la/DA tombée de la/DA nuit, [les campeurs]S avaient{allumer|3p|pqp|aux} allumé/PPA le feu de camp.",
+   "exercice": 195,
+   "validé": false
+  },
+  {
+   "phrase": "Ensuite, [ils]S avaient{préparer|3p|pqp|aux} préparé/PPA le repas tous ensemble.",
+   "exercice": 195,
+   "validé": false
+  },
+  {
+   "phrase": "Après avoir dîné, [ils]S ont{observer|3p|pc|aux} observé/PPA les étoiles pendant plusieurs minutes.",
+   "exercice": 195,
+   "validé": false
+  },
+  {
+   "phrase": "Enfin, [ils]S se sont{s'endormir|3p|pc|aux} endormis/PPA sous leur/DPO tente.",
+   "exercice": 195,
+   "validé": false
+  },
+  {
+   "phrase": "Avant la/DA visite du château, [vous]S aviez{étudier|2p|pqp|aux} étudié/PPA l'histoire de la/DA forteresse en classe.",
+   "exercice": 196,
+   "validé": false
+  },
+  {
+   "phrase": "Puis [vous]S aviez{marcher|2p|pqp|aux} marché/PPA jusqu'à l'entrée principale.",
+   "exercice": 196,
+   "validé": false
+  },
+  {
+   "phrase": "Une fois à l'intérieur, [vous]S avez{découvrir|2p|pc|aux} découvert/PPA les anciennes salles.",
+   "exercice": 196,
+   "validé": false
+  },
+  {
+   "phrase": "En fin de journée, [vous]S avez{prendre|2p|pc|aux} pris/PPA de nombreuses photographies.",
+   "exercice": 196,
+   "validé": false
+  },
+  {
+   "phrase": "Avant de construire la/DA maquette, [j']S avais{rassembler|1s|pqp|aux} rassemblé/PPA tous les matériaux nécessaires.",
+   "exercice": 197,
+   "validé": false
+  },
+  {
+   "phrase": "Ensuite, [j']S avais{découper|1s|pqp|aux} découpé/PPA les différentes pièces.",
+   "exercice": 197,
+   "validé": false
+  },
+  {
+   "phrase": "Lorsque [tout]S a{être|3s|pc|aux} été/PPA prêt, [j']S ai{commencer|1s|pc|aux} commencé/PPA le montage.",
+   "exercice": 197,
+   "validé": false
+  },
+  {
+   "phrase": "À la/DA fin, [j']S ai{être|1s|pc|aux} été/PPA très fier du résultat.",
+   "exercice": 197,
+   "validé": false
+  },
+  {
+   "phrase": "Avant le lever du soleil, [les pêcheurs]S avaient{préparer|3p|pqp|aux} préparé/PPA leurs filets.",
+   "exercice": 198,
+   "validé": false
+  },
+  {
+   "phrase": "Puis [ils]S étaient{partir|3p|pqp|aux} partis/PPA au large.",
+   "exercice": 198,
+   "validé": false
+  },
+  {
+   "phrase": "Après quelques heures, [ils]S ont{capturer|3p|pc|aux} capturé/PPA une belle quantité de poissons.",
+   "exercice": 198,
+   "validé": false
+  },
+  {
+   "phrase": "En rentrant au port, [ils]S ont{décharger|3p|pc|aux} déchargé/PPA leur/DPO cargaison.",
+   "exercice": 198,
+   "validé": false
+  }
+ ]
+}

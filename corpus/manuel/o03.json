@@ -1,0 +1,421 @@
+{
+ "id": "ortho-03",
+ "titre": "Cahier d'orthographe · 03 · J'écris les mots en -ail, -eil, -euil",
+ "type": "manuel",
+ "auteur": "",
+ "oeuvre": "Dans mon cahier ! CM2 – Orthographe",
+ "editeur": "",
+ "annee": "",
+ "serie": "Notion 03",
+ "consigne": "Recopie en complétant.",
+ "droits": "autorisé",
+ "validé": false,
+ "phrases": [
+  {
+   "phrase": "Mon papa adore manger de l'ail.",
+   "exercice": 30,
+   "cibles": [
+    "ail"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Il en ajoute dans sa ratatouille, dans ses nouilles, dans sa soupe à l'oseille.",
+   "exercice": 30,
+   "cibles": [
+    "ratatouille",
+    "nouilles",
+    "oseille"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "« C'est très bon pour le sommeil ! » dit-il en croquant ses gousses à pleines dents.",
+   "exercice": 30,
+   "cibles": [
+    "sommeil"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Dès le réveil, il en mâchouille, comme si c'était du chewing-gum !",
+   "exercice": 31,
+   "cibles": [
+    "réveil",
+    "mâchouille:V:mâchouiller"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Maman n'aime pas son haleine quand il a mangé de l'ail.",
+   "exercice": 31,
+   "cibles": [
+    "ail"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Entre eux, c'est une bataille permanente.",
+   "exercice": 31,
+   "cibles": [
+    "bataille"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Elle le surveille : si elle le surprend et qu'il mordille une gousse, elle le fusille du regard !",
+   "exercice": 32,
+   "cibles": [
+    "surveille:V:surveiller"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Toi, cesse de faire l'andouille ! Toi, mange ton fenouil ! Et toi, finis tes nouilles !",
+   "exercice": 33,
+   "cibles": [
+    "andouille",
+    "fenouil",
+    "nouilles"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Il faut que je fouille dans mon placard.",
+   "exercice": 34,
+   "cibles": [
+    "fouille:V:fouiller"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Il faut que je veille à donner à chacun une part pareille.",
+   "exercice": 34,
+   "cibles": [
+    "veille:V:veiller",
+    "pareille"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Vraiment, vous me cassez les oreilles !",
+   "exercice": 34,
+   "cibles": [
+    "oreilles"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Avant de laver le linge, je le mouille.",
+   "exercice": 35,
+   "cibles": [
+    "mouille:V:mouiller"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Tante Camille reviendra au bercail.",
+   "exercice": 35,
+   "cibles": [
+    "bercail"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Tu entends ces petites canailles qui piaillent sans arrêt ?",
+   "exercice": 35,
+   "cibles": [
+    "canailles",
+    "piaillent:V:piailler"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "À l'automne, quand la/DA pluie ne mouille pas trop, papi va aux champignons.",
+   "exercice": 36,
+   "cibles": [
+    "mouille:V:mouiller"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Il se réveille tôt et passe un chandail.",
+   "exercice": 36,
+   "cibles": [
+    "réveille:V:réveiller",
+    "chandail"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Et hop ! On part en vadrouille, direction la/DA forêt.",
+   "exercice": 36,
+   "cibles": [
+    "vadrouille"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Des corneilles piaillent, sinistres, au-dessus du champ de bataille.",
+   "exercice": 37,
+   "cibles": [
+    "corneilles",
+    "piaillent:V:piailler",
+    "bataille"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Partout résonne la/DA mitraille.",
+   "exercice": 37,
+   "cibles": [
+    "mitraille"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les ennemis grouillent.",
+   "exercice": 37,
+   "cibles": [
+    "grouillent:V:grouiller"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les soldats du troisième bataillon ferraillent.",
+   "exercice": 38,
+   "cibles": [
+    "ferraillent:V:ferrailler"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Ils ne font pas de détail.",
+   "exercice": 38,
+   "cibles": [
+    "détail"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Pourtant, la/DA peur tenaille leurs entrailles.",
+   "exercice": 38,
+   "cibles": [
+    "tenaille:V:tenailler",
+    "entrailles"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Un fantassin vacille, touché en plein poitrail.",
+   "exercice": 39,
+   "cibles": [
+    "poitrail"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Ses camarades l'abritent derrière une muraille et lui font un lit de feuilles.",
+   "exercice": 39,
+   "cibles": [
+    "muraille",
+    "feuilles"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "L'écureuil se cache dans les feuilles du chêne.",
+   "ajout": true,
+   "cibles": [
+    "écureuil",
+    "feuilles"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Grand-mère s'installe dans son fauteuil pour lire un recueil de poèmes.",
+   "ajout": true,
+   "cibles": [
+    "fauteuil",
+    "recueil"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le directeur accueille les parents : l'accueil a lieu dans le préau.",
+   "ajout": true,
+   "cibles": [
+    "accueille:V:accueillir",
+    "accueil"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Une abeille butine les fleurs de la/DA treille.",
+   "ajout": true,
+   "cibles": [
+    "abeille",
+    "treille"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Papa a rangé la/DA bouteille dans la/DA corbeille.",
+   "ajout": true,
+   "cibles": [
+    "bouteille",
+    "corbeille"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Au réveil, le chevreuil franchit le seuil de la/DA forêt.",
+   "ajout": true,
+   "cibles": [
+    "réveil",
+    "chevreuil",
+    "seuil"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Mon grand-père range ses billets dans son portefeuille.",
+   "ajout": true,
+   "cibles": [
+    "portefeuille"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les élèves travaillent en silence pendant que le soleil brille.",
+   "ajout": true,
+   "cibles": [
+    "travaillent:V:travailler",
+    "soleil"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Cette médaille récompense le travail de toute l'équipe.",
+   "ajout": true,
+   "cibles": [
+    "médaille",
+    "travail"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Il cueille des groseilles et de l'oseille dans le jardin.",
+   "ajout": true,
+   "cibles": [
+    "cueille:V:cueillir",
+    "groseilles",
+    "oseille"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "La/DA grenouille saute près de la/DA citrouille.",
+   "ajout": true,
+   "cibles": [
+    "grenouille",
+    "citrouille"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le gouvernail du bateau est couvert de rouille.",
+   "ajout": true,
+   "cibles": [
+    "gouvernail",
+    "rouille"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Je me réveille avec le chant des oiseaux : c'est une merveille !",
+   "ajout": true,
+   "cibles": [
+    "réveille:V:réveiller",
+    "merveille"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Ce vieil homme surveille le jardin du matin au soir.",
+   "ajout": true,
+   "cibles": [
+    "vieil",
+    "surveille:V:surveiller"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les épouvantails protègent les semailles.",
+   "ajout": true,
+   "cibles": [
+    "épouvantails",
+    "semailles"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le bébé bâille dans son berceau.",
+   "ajout": true,
+   "cibles": [
+    "bâille:V:bâiller"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les oiseaux gazouillent dans les branches.",
+   "ajout": true,
+   "cibles": [
+    "gazouillent:V:gazouiller"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Mon orteil me fait mal depuis que j'ai couru.",
+   "ajout": true,
+   "cibles": [
+    "orteil"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Ma tante m'a donné un conseil précieux.",
+   "ajout": true,
+   "cibles": [
+    "conseil"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le portail du jardin grince à chaque passage.",
+   "ajout": true,
+   "cibles": [
+    "portail"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le soleil se lève : la/DA cour se réveille.",
+   "ajout": true,
+   "cibles": [
+    "soleil",
+    "réveille:V:réveiller"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Une vieille dame donne des graines aux volailles.",
+   "ajout": true,
+   "cibles": [
+    "vieille",
+    "volailles"
+   ],
+   "validé": false
+  }
+ ]
+}

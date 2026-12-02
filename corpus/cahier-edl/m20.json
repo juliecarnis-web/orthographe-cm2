@@ -1,0 +1,165 @@
+{
+ "id": "edl-20",
+ "titre": "Cahier d'étude de la langue · 20 · Les classes grammaticales",
+ "type": "manuel",
+ "auteur": "",
+ "oeuvre": "Dans mon cahier ! CM2 – Étude de la langue",
+ "editeur": "",
+ "annee": "",
+ "serie": "Notion 20",
+ "consigne": "Indique précisément la classe grammaticale de tous les mots de ces phrases.",
+ "droits": "autorisé",
+ "validé": false,
+ "phrases": [
+  {
+   "phrase": "[Ma/DPO cousine/N]Sf joue{jouer|3s} souvent/ADV au/DA basket/N avec/PREP ses/DPO amies/N.",
+   "exercice": 200,
+   "validé": false
+  },
+  {
+   "phrase": "[Le/DA petit/ADJ écureuil/N]S grimpe{grimper|3s} rapidement/ADV dans/PREP le/DA grand/ADJ chêne/N.",
+   "exercice": 200,
+   "validé": false
+  },
+  {
+   "phrase": "Demain/ADV, [nous/PRP]S préparerons{préparer|1p|fut} un/DI délicieux/ADJ gâteau/N pour/PREP mamie/N.",
+   "exercice": 200,
+   "validé": false
+  },
+  {
+   "phrase": "[Notre/DPO professeur/N]S explique{expliquer|3s} patiemment/ADV cette/DDE nouvelle/ADJ leçon/N.",
+   "exercice": 201,
+   "validé": false
+  },
+  {
+   "phrase": "[Les/DA courageux/ADJ pompiers/N]S éteignent{éteindre|3p} rapidement/ADV un/DI incendie/N.",
+   "exercice": 201,
+   "validé": false
+  },
+  {
+   "phrase": "Hier/ADV, [ils/PRP]S ont{retrouver|3p|pc|aux} retrouvé/PPA leurs/DPO fidèles/ADJ compagnons/N.",
+   "exercice": 201,
+   "validé": false
+  },
+  {
+   "phrase": "[Cette/DDE jeune/ADJ scientifique/N]Sf observe{observer|3s} attentivement/ADV les/DA étoiles/N.",
+   "exercice": 202,
+   "validé": false
+  },
+  {
+   "phrase": "[Vous/PRP]S franchirez{franchir|2p|fut} bientôt/ADV ce/DDE long/ADJ pont/N suspendu/ADJ.",
+   "exercice": 202,
+   "validé": false
+  },
+  {
+   "phrase": "[Les/DA visiteurs/N]S admirent{admirer|3p} souvent/ADV cette/DDE magnifique/ADJ cathédrale/N.",
+   "exercice": 202,
+   "validé": false
+  },
+  {
+   "phrase": "[Mon/DPO voisin/N]S cultive{cultiver|3s} plusieurs/DIND légumes/N dans/PREP son/DPO jardin/N.",
+   "exercice": 203,
+   "validé": false
+  },
+  {
+   "phrase": "Demain/ADV, [nous/PRP]S découvrirons{découvrir|1p|fut} un/DI ancien/ADJ château/N.",
+   "exercice": 203,
+   "validé": false
+  },
+  {
+   "phrase": "[Les/DA petits/ADJ hérissons/N]S avancent{avancer|3p} lentement/ADV sous/PREP les/DA buissons/N.",
+   "exercice": 203,
+   "validé": false
+  },
+  {
+   "phrase": "[La/DA talentueuse/ADJ violoniste/N]Sf interprète{interpréter|3s} brillamment/ADV ce/DDE morceau/N.",
+   "exercice": 204,
+   "validé": false
+  },
+  {
+   "phrase": "[Nous/PRP]S avons{visiter|1p|pc|aux} visité/PPA plusieurs/DIND villages/N pendant/PREP nos/DPO vacances/N.",
+   "exercice": 204,
+   "validé": false
+  },
+  {
+   "phrase": "Chaque/DIND printemps/N, [ces/DDE magnifiques/ADJ tulipes/N]Sf fleurissent{fleurir|3p} abondamment/ADV.",
+   "exercice": 204,
+   "validé": false
+  },
+  {
+   "phrase": "[Votre/DPO fidèle/ADJ chien/N]S retrouve{retrouver|3s} toujours/ADV son/DPO maître/N.",
+   "exercice": 205,
+   "validé": false
+  },
+  {
+   "phrase": "[Les/DA jeunes/ADJ explorateurs/N]S traversaient{traverser|3p|imp} courageusement/ADV la/DA forêt/N.",
+   "exercice": 205,
+   "validé": false
+  },
+  {
+   "phrase": "[Ce/DDE célèbre/ADJ écrivain/N]S publiera{publier|3s|fut} bientôt/ADV un/DI nouveau/ADJ roman/N.",
+   "exercice": 205,
+   "validé": false
+  },
+  {
+   "phrase": "[Le/DA vieux/ADJ marin/N]S racontait{raconter|3s|imp} souvent/ADV ses/DPO aventures/N.",
+   "exercice": 206,
+   "validé": false
+  },
+  {
+   "phrase": "[Cette/DDE imposante/ADJ montagne/N]Sf domine{dominer|3s} toute/DIND la/DA vallée/N.",
+   "exercice": 206,
+   "validé": false
+  },
+  {
+   "phrase": "[Vous/PRP]S apporterez{apporter|2p|fut} quelques/DIND délicieuses/ADJ pâtisseries/N pour/PREP nos/DPO invités/N.",
+   "exercice": 206,
+   "validé": false
+  },
+  {
+   "phrase": "[Ma/DPO meilleure/ADJ amie/N]Sf dessine{dessiner|3s} facilement/ADV des/DI paysages/N.",
+   "exercice": 207,
+   "validé": false
+  },
+  {
+   "phrase": "[Les/DA élèves/N]S observeront{observer|3p|fut} attentivement/ADV cette/DDE expérience/N.",
+   "exercice": 207,
+   "validé": false
+  },
+  {
+   "phrase": "Autrefois/ADV, [les/DA courageux/ADJ chevaliers/N]S protégeaient{protéger|3p|imp} le/DA royaume/N.",
+   "exercice": 207,
+   "validé": false
+  },
+  {
+   "phrase": "[Nos/DPO grands-parents/N]S cultivent{cultiver|3p} soigneusement/ADV leurs/DPO rosiers/N.",
+   "exercice": 208,
+   "validé": false
+  },
+  {
+   "phrase": "[Le/DA jeune/ADJ astronaute/N]S contemplera{contempler|3s|fut} bientôt/ADV la/DA Terre/NP.",
+   "exercice": 208,
+   "validé": false
+  },
+  {
+   "phrase": "Aujourd'hui/ADV, [elles/PRP]Sf préparent{préparer|3p} un/DI excellent/ADJ repas/N.",
+   "exercice": 208,
+   "validé": false
+  },
+  {
+   "phrase": "[Ces/DDE habiles/ADJ artisans/N]S fabriquent{fabriquer|3p} des/DI meubles/N en/PREP bois/N.",
+   "exercice": 209,
+   "validé": false
+  },
+  {
+   "phrase": "[Nous/PRP]S avons{rencontrer|1p|pc|aux} rencontré/PPA plusieurs/DIND sympathiques/ADJ randonneurs/N.",
+   "exercice": 209,
+   "validé": false
+  },
+  {
+   "phrase": "Demain/ADV, [ton/DPO petit/ADJ frère/N]S recevra{recevoir|3s|fut} un/DI magnifique/ADJ cadeau/N.",
+   "exercice": 209,
+   "validé": false
+  }
+ ]
+}

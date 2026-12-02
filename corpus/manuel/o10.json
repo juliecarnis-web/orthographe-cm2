@@ -1,0 +1,355 @@
+{
+ "id": "ortho-10",
+ "titre": "Cahier d'orthographe · 10 · Je maîtrise l'accord du participe passé",
+ "type": "manuel",
+ "auteur": "",
+ "oeuvre": "Dans mon cahier ! CM2 – Orthographe",
+ "editeur": "",
+ "annee": "",
+ "serie": "Notion 10",
+ "consigne": "Recopie en accordant correctement les participes passés. Puis, trace une flèche pour montrer avec quel mot chaque participe passé s'accorde.",
+ "droits": "autorisé",
+ "validé": false,
+ "phrases": [
+  {
+   "phrase": "Le maître a posé une question aux élèves.",
+   "exercice": 100,
+   "cibles": [
+    "posé:poser:avoir:après"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "La/DA question qu'il a posée n'est pas facile.",
+   "exercice": 100,
+   "cibles": [
+    "posée:poser:avoir:avant:question"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "J'ai posé une carafe d'eau sur la/DA table.",
+   "exercice": 100,
+   "cibles": [
+    "posé:poser:avoir:après"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "La/DA carafe que j'ai posée sur la/DA table est en cristal.",
+   "exercice": 101,
+   "cibles": [
+    "posée:poser:avoir:avant:carafe"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Ces affiches ont été posées à l'envers.",
+   "exercice": 101,
+   "cibles": [
+    "posées:poser:être::affiches"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Pourrais-tu m'aider à résoudre la/DA multiplication que j'ai posée ?",
+   "exercice": 101,
+   "cibles": [
+    "posée:poser:avoir:avant:multiplication"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les ouvriers ont posé du carrelage dans la/DA salle de bains.",
+   "exercice": 102,
+   "cibles": [
+    "posé:poser:avoir:après"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les livres que j'ai posés sur ton bureau viennent de la/DA médiathèque.",
+   "exercice": 102,
+   "cibles": [
+    "posés:poser:avoir:avant:livres"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les nombreuses bêtises que Perrine a racontées ont fait rire ses amis.",
+   "exercice": 102,
+   "cibles": [
+    "racontées:raconter:avoir:avant:bêtises"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "La/DA carte que Léo a dessinée est très précise.",
+   "exercice": 103,
+   "cibles": [
+    "dessinée:dessiner:avoir:avant:carte"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les fresques ont été dessinées sur les murs de l'école.",
+   "exercice": 103,
+   "cibles": [
+    "dessinées:dessiner:être::fresques"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "As-tu vu la/DA maison que j'ai dessinée hier ?",
+   "exercice": 103,
+   "cibles": [
+    "dessinée:dessiner:avoir:avant:maison"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les élèves de madame Évrard ont fait de gros progrès.",
+   "exercice": 104,
+   "cibles": [
+    "fait:faire:avoir:après"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Il faut que je corrige les erreurs que j'ai faites.",
+   "exercice": 104,
+   "cibles": [
+    "faites:faire:avoir:avant:erreurs"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Joëlle et Pierre ont fait de fabuleux voyages.",
+   "exercice": 104,
+   "cibles": [
+    "fait:faire:avoir:après"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les étagères que le menuisier a installées sont très solides.",
+   "exercice": 105,
+   "cibles": [
+    "installées:installer:avoir:avant:étagères"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les nouvelles fenêtres ont été installées pendant les vacances.",
+   "exercice": 105,
+   "cibles": [
+    "installées:installer:être::fenêtres"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Nous utilisons toujours l'application que tu as installée sur la/DA tablette.",
+   "exercice": 105,
+   "cibles": [
+    "installée:installer:avoir:avant:application"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Dommage, la/DA photo que tu as prise est un peu floue.",
+   "exercice": 106,
+   "cibles": [
+    "prise:prendre:avoir:avant:photo"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les vêtements chauds que j'ai pris ne me serviront pas.",
+   "exercice": 106,
+   "cibles": [
+    "pris:prendre:avoir:avant:vêtements:mp"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "J'ai pris une malle au grenier pour y ranger des affaires.",
+   "exercice": 106,
+   "cibles": [
+    "pris:prendre:avoir:après"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le chien a pris une saucisse dans le panier de courses.",
+   "exercice": 107,
+   "cibles": [
+    "pris:prendre:avoir:après"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "L'armoire que j'ai prise au grenier mérite un bon dépoussiérage.",
+   "exercice": 107,
+   "cibles": [
+    "prise:prendre:avoir:avant:armoire"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les randonneurs ont pris des précautions afin de ne pas salir la/DA nature.",
+   "exercice": 107,
+   "cibles": [
+    "pris:prendre:avoir:après"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les précautions qu'ils ont prises ont été utiles.",
+   "exercice": 108,
+   "cibles": [
+    "prises:prendre:avoir:avant:précautions"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "J'ai envoyé une carte postale à mon cousin.",
+   "exercice": 108,
+   "cibles": [
+    "envoyé:envoyer:avoir:après"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "La/DA carte que je lui ai envoyée n'est pas encore arrivée.",
+   "exercice": 108,
+   "cibles": [
+    "envoyée:envoyer:avoir:avant:carte",
+    "arrivée:arriver:être::carte"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les Américains ont envoyé une nouvelle fusée hier soir.",
+   "exercice": 109,
+   "cibles": [
+    "envoyé:envoyer:avoir:après"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "La/DA fusée qu'ils ont envoyée se dirige actuellement vers la/DA Lune.",
+   "exercice": 109,
+   "cibles": [
+    "envoyée:envoyer:avoir:avant:fusée"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Ces bottes fourrées ont été envoyées de Russie par ta grand-mère.",
+   "exercice": 109,
+   "cibles": [
+    "envoyées:envoyer:être::bottes"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Mes sœurs sont parties en vacances.",
+   "ajout": true,
+   "cibles": [
+    "parties:partir:être::sœurs"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "La/DA neige est tombée toute la/DA nuit.",
+   "ajout": true,
+   "cibles": [
+    "tombée:tomber:être::neige"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les enfants sont rentrés de l'école.",
+   "ajout": true,
+   "cibles": [
+    "rentrés:rentrer:être::enfants"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les lettres que tu as écrites sont arrivées.",
+   "ajout": true,
+   "cibles": [
+    "écrites:écrire:avoir:avant:lettres",
+    "arrivées:arriver:être::lettres"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Ces chansons, nous les avons chantées à la/DA fête.",
+   "ajout": true,
+   "cibles": [
+    "chantées:chanter:avoir:avant:les"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Mon frère a mangé les crêpes que maman a préparées.",
+   "ajout": true,
+   "cibles": [
+    "mangé:manger:avoir:après",
+    "préparées:préparer:avoir:avant:crêpes"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "La/DA porte est restée ouverte toute la/DA journée.",
+   "ajout": true,
+   "cibles": [
+    "restée:rester:être::porte"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les fleurs que j'ai cueillies sont déjà fanées.",
+   "ajout": true,
+   "cibles": [
+    "cueillies:cueillir:avoir:avant:fleurs",
+    "fanées:faner:être::fleurs"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les invités ont apporté des cadeaux.",
+   "ajout": true,
+   "cibles": [
+    "apporté:apporter:avoir:après"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Ma cousine est venue avec ses parents.",
+   "ajout": true,
+   "cibles": [
+    "venue:venir:être::cousine"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "La/DA leçon que nous avons apprise était difficile.",
+   "ajout": true,
+   "cibles": [
+    "apprise:apprendre:avoir:avant:leçon"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les oiseaux sont revenus au printemps.",
+   "ajout": true,
+   "cibles": [
+    "revenus:revenir:être::oiseaux"
+   ],
+   "validé": false
+  }
+ ]
+}

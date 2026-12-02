@@ -1,0 +1,410 @@
+[
+  {
+    "id": "princesse-desert-1",
+    "titre": "La princesse du désert (1)",
+    "auteur": "Marilyn Plénard",
+    "droits": "protégé",
+    "phrases": 14,
+    "validées": 0
+  },
+  {
+    "id": "princesse-desert-2",
+    "titre": "La princesse du désert (2)",
+    "auteur": "Marilyn Plénard",
+    "droits": "protégé",
+    "phrases": 21,
+    "validées": 0
+  },
+  {
+    "id": "montagne-1",
+    "titre": "La montagne aux trois questions (1)",
+    "auteur": "Béatrice Tanaka",
+    "droits": "protégé",
+    "phrases": 36,
+    "validées": 0
+  },
+  {
+    "id": "montagne-2",
+    "titre": "La montagne aux trois questions (2)",
+    "auteur": "Béatrice Tanaka",
+    "droits": "protégé",
+    "phrases": 24,
+    "validées": 0
+  },
+  {
+    "id": "bufflon-blanc-1",
+    "titre": "Le bufflon blanc (1)",
+    "auteur": "Fabienne Thiéry",
+    "droits": "protégé",
+    "phrases": 23,
+    "validées": 0
+  },
+  {
+    "id": "bufflon-blanc-2",
+    "titre": "Le bufflon blanc (2)",
+    "auteur": "Fabienne Thiéry",
+    "droits": "protégé",
+    "phrases": 25,
+    "validées": 0
+  },
+  {
+    "id": "homme-pierres-1",
+    "titre": "L'homme qui levait les pierres (1)",
+    "auteur": "Jean-Claude Mourlevat",
+    "droits": "protégé",
+    "phrases": 20,
+    "validées": 0
+  },
+  {
+    "id": "homme-pierres-2",
+    "titre": "L'homme qui levait les pierres (2)",
+    "auteur": "Jean-Claude Mourlevat",
+    "droits": "protégé",
+    "phrases": 36,
+    "validées": 0
+  },
+  {
+    "id": "dix-soleils-1",
+    "titre": "Les dix soleils (1)",
+    "auteur": "Guillaume Olive",
+    "droits": "protégé",
+    "phrases": 14,
+    "validées": 0
+  },
+  {
+    "id": "dix-soleils-2",
+    "titre": "Les dix soleils (2)",
+    "auteur": "Guillaume Olive",
+    "droits": "protégé",
+    "phrases": 18,
+    "validées": 0
+  },
+  {
+    "id": "canard-1",
+    "titre": "Le vilain petit canard (1)",
+    "auteur": "Hans Christian Andersen (adapt. Pascale Bézu)",
+    "droits": "protégé",
+    "phrases": 23,
+    "validées": 0
+  },
+  {
+    "id": "canard-2",
+    "titre": "Le vilain petit canard (2)",
+    "auteur": "Hans Christian Andersen (adapt. Pascale Bézu)",
+    "droits": "protégé",
+    "phrases": 17,
+    "validées": 0
+  },
+  {
+    "id": "riquet-1",
+    "titre": "Riquet à la loupe (1)",
+    "auteur": "Jean-Pierre Kerloc'h",
+    "droits": "protégé",
+    "phrases": 24,
+    "validées": 0
+  },
+  {
+    "id": "riquet-2",
+    "titre": "Riquet à la loupe (2)",
+    "auteur": "Jean-Pierre Kerloc'h",
+    "droits": "protégé",
+    "phrases": 22,
+    "validées": 0
+  },
+  {
+    "id": "cyrano-1",
+    "titre": "Cyrano (1)",
+    "auteur": "Taï-Marc Le Thanh",
+    "droits": "protégé",
+    "phrases": 21,
+    "validées": 0
+  },
+  {
+    "id": "cyrano-2",
+    "titre": "Cyrano (2)",
+    "auteur": "Taï-Marc Le Thanh",
+    "droits": "protégé",
+    "phrases": 13,
+    "validées": 0
+  },
+  {
+    "id": "coyote-soleil",
+    "titre": "Coyote et le soleil",
+    "auteur": "Hélène Fouré-Selter",
+    "droits": "protégé",
+    "phrases": 19,
+    "validées": 0
+  },
+  {
+    "id": "six-aveugles",
+    "titre": "Les six aveugles et l'éléphant",
+    "auteur": "Alexandre Grela",
+    "droits": "protégé",
+    "phrases": 13,
+    "validées": 0
+  },
+  {
+    "id": "ortho-00",
+    "titre": "Cahier d'orthographe · 00 · à, là, où, voilà",
+    "auteur": "",
+    "droits": "autorisé",
+    "phrases": 68,
+    "validées": 0
+  },
+  {
+    "id": "ortho-01",
+    "titre": "Cahier d'orthographe · 01 · J'accorde le verbe avec le sujet",
+    "auteur": "",
+    "droits": "autorisé",
+    "phrases": 41,
+    "validées": 0
+  },
+  {
+    "id": "ortho-02",
+    "titre": "Cahier d'orthographe · 02 · Je distingue des mots qui se ressemblent",
+    "auteur": "",
+    "droits": "autorisé",
+    "phrases": 59,
+    "validées": 0
+  },
+  {
+    "id": "ortho-03",
+    "titre": "Cahier d'orthographe · 03 · J'écris les mots en -ail, -eil, -euil",
+    "auteur": "",
+    "droits": "autorisé",
+    "phrases": 47,
+    "validées": 0
+  },
+  {
+    "id": "ortho-04",
+    "titre": "Cahier d'orthographe · 04 · Je maîtrise les accords dans le groupe nominal",
+    "auteur": "",
+    "droits": "autorisé",
+    "phrases": 33,
+    "validées": 0
+  },
+  {
+    "id": "ortho-05",
+    "titre": "Cahier d'orthographe · 05 · Je comprends la présence d'un -e muet à la fin de certains mots",
+    "auteur": "",
+    "droits": "autorisé",
+    "phrases": 52,
+    "validées": 0
+  },
+  {
+    "id": "ortho-06",
+    "titre": "Cahier d'orthographe · 06 · Je choisis le participe passé ou l'infinitif",
+    "auteur": "",
+    "droits": "autorisé",
+    "phrases": 65,
+    "validées": 0
+  },
+  {
+    "id": "ortho-07",
+    "titre": "Cahier d'orthographe · 07 · Je maîtrise les finales verbales : problèmes d'accents et cas particuliers",
+    "auteur": "",
+    "droits": "autorisé",
+    "phrases": 46,
+    "validées": 0
+  },
+  {
+    "id": "ortho-08",
+    "titre": "Cahier d'orthographe · 08 · Choisir entre n et m avec /ɔ̃/",
+    "auteur": "",
+    "droits": "autorisé",
+    "phrases": 45,
+    "validées": 0
+  },
+  {
+    "id": "ortho-09",
+    "titre": "Cahier d'orthographe · 09 · Je maîtrise les pronoms et les déterminants qui commencent par s ou c",
+    "auteur": "",
+    "droits": "autorisé",
+    "phrases": 44,
+    "validées": 0
+  },
+  {
+    "id": "ortho-10",
+    "titre": "Cahier d'orthographe · 10 · Je maîtrise l'accord du participe passé",
+    "auteur": "",
+    "droits": "autorisé",
+    "phrases": 42,
+    "validées": 0
+  },
+  {
+    "id": "ortho-11",
+    "titre": "Cahier d'orthographe · 11 · Je maîtrise les pluriels particuliers",
+    "auteur": "",
+    "droits": "autorisé",
+    "phrases": 44,
+    "validées": 0
+  },
+  {
+    "id": "edl-00",
+    "titre": "Cahier d'étude de la langue · 00 · Phrases affirmatives et négatives",
+    "auteur": "",
+    "droits": "autorisé",
+    "phrases": 20,
+    "validées": 0
+  },
+  {
+    "id": "edl-02",
+    "titre": "Cahier d'étude de la langue · 02 · La phrase impérative",
+    "auteur": "",
+    "droits": "autorisé",
+    "phrases": 20,
+    "validées": 0
+  },
+  {
+    "id": "edl-03",
+    "titre": "Cahier d'étude de la langue · 03 · Les déterminants",
+    "auteur": "",
+    "droits": "autorisé",
+    "phrases": 21,
+    "validées": 0
+  },
+  {
+    "id": "edl-04",
+    "titre": "Cahier d'étude de la langue · 04 · Masculin et féminin",
+    "auteur": "",
+    "droits": "autorisé",
+    "phrases": 20,
+    "validées": 0
+  },
+  {
+    "id": "edl-05",
+    "titre": "Cahier d'étude de la langue · 05 · Les types de phrases",
+    "auteur": "",
+    "droits": "autorisé",
+    "phrases": 20,
+    "validées": 0
+  },
+  {
+    "id": "edl-06",
+    "titre": "Cahier d'étude de la langue · 06 · Phrases simples et complexes",
+    "auteur": "",
+    "droits": "autorisé",
+    "phrases": 30,
+    "validées": 0
+  },
+  {
+    "id": "edl-07",
+    "titre": "Cahier d'étude de la langue · 07 · L'attribut du sujet",
+    "auteur": "",
+    "droits": "autorisé",
+    "phrases": 40,
+    "validées": 0
+  },
+  {
+    "id": "edl-08",
+    "titre": "Cahier d'étude de la langue · 08 · La forme interrogative",
+    "auteur": "",
+    "droits": "autorisé",
+    "phrases": 20,
+    "validées": 0
+  },
+  {
+    "id": "edl-09",
+    "titre": "Cahier d'étude de la langue · 09 · Imparfait et passé composé",
+    "auteur": "",
+    "droits": "autorisé",
+    "phrases": 30,
+    "validées": 0
+  },
+  {
+    "id": "edl-10",
+    "titre": "Cahier d'étude de la langue · 10 · Groupe sujet et groupe verbal",
+    "auteur": "",
+    "droits": "autorisé",
+    "phrases": 40,
+    "validées": 0
+  },
+  {
+    "id": "edl-12",
+    "titre": "Cahier d'étude de la langue · 12 · -er, -é ou -ais, -ait, -aient",
+    "auteur": "",
+    "droits": "autorisé",
+    "phrases": 32,
+    "validées": 0
+  },
+  {
+    "id": "edl-13",
+    "titre": "Cahier d'étude de la langue · 13 · Épithète ou attribut",
+    "auteur": "",
+    "droits": "autorisé",
+    "phrases": 20,
+    "validées": 0
+  },
+  {
+    "id": "edl-14",
+    "titre": "Cahier d'étude de la langue · 14 · Imparfait et passé simple",
+    "auteur": "",
+    "droits": "autorisé",
+    "phrases": 38,
+    "validées": 0
+  },
+  {
+    "id": "edl-15",
+    "titre": "Cahier d'étude de la langue · 15 · Les adverbes",
+    "auteur": "",
+    "droits": "autorisé",
+    "phrases": 30,
+    "validées": 0
+  },
+  {
+    "id": "edl-16",
+    "titre": "Cahier d'étude de la langue · 16 · Le futur",
+    "auteur": "",
+    "droits": "autorisé",
+    "phrases": 30,
+    "validées": 0
+  },
+  {
+    "id": "edl-17",
+    "titre": "Cahier d'étude de la langue · 17 · GS, GV et compléments circonstanciels",
+    "auteur": "",
+    "droits": "autorisé",
+    "phrases": 30,
+    "validées": 0
+  },
+  {
+    "id": "edl-18",
+    "titre": "Cahier d'étude de la langue · 18 · Compléments du verbe, du nom, de phrase",
+    "auteur": "",
+    "droits": "autorisé",
+    "phrases": 30,
+    "validées": 0
+  },
+  {
+    "id": "edl-19",
+    "titre": "Cahier d'étude de la langue · 19 · Plus-que-parfait et passé composé",
+    "auteur": "",
+    "droits": "autorisé",
+    "phrases": 36,
+    "validées": 0
+  },
+  {
+    "id": "edl-20",
+    "titre": "Cahier d'étude de la langue · 20 · Les classes grammaticales",
+    "auteur": "",
+    "droits": "autorisé",
+    "phrases": 30,
+    "validées": 0
+  },
+  {
+    "id": "edl-21",
+    "titre": "Cahier d'étude de la langue · 21 · Les fonctions grammaticales",
+    "auteur": "",
+    "droits": "autorisé",
+    "phrases": 30,
+    "validées": 0
+  },
+  {
+    "id": "edl-22",
+    "titre": "Cahier d'étude de la langue · 22 · COI ou complément du nom",
+    "auteur": "",
+    "droits": "autorisé",
+    "phrases": 30,
+    "validées": 0
+  }
+]

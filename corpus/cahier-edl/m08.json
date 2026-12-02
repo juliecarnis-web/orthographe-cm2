@@ -1,0 +1,115 @@
+{
+ "id": "edl-08",
+ "titre": "Cahier d'étude de la langue · 08 · La forme interrogative",
+ "type": "manuel",
+ "auteur": "",
+ "oeuvre": "Dans mon cahier ! CM2 – Étude de la langue",
+ "editeur": "",
+ "annee": "",
+ "serie": "Notion 08",
+ "consigne": "Recopie les phrases en les transformant à la forme interrogative.",
+ "droits": "autorisé",
+ "validé": false,
+ "phrases": [
+  {
+   "phrase": "[Les pompiers]S inspectent{inspecter|3p} soigneusement le bâtiment avant d'autoriser le retour des habitants.",
+   "exercice": 80,
+   "validé": false
+  },
+  {
+   "phrase": "[Les élèves]S termineront{terminer|3p|fut} leur/DPO maquette avant la/DA présentation de vendredi.",
+   "exercice": 80,
+   "validé": false
+  },
+  {
+   "phrase": "[Les musiciens]S accordent{accorder|3p} leurs instruments quelques minutes avant le début du concert.",
+   "exercice": 81,
+   "validé": false
+  },
+  {
+   "phrase": "[Les bénévoles]S prépareront{préparer|3p|fut} les stands dès l'ouverture de la/DA fête du village.",
+   "exercice": 81,
+   "validé": false
+  },
+  {
+   "phrase": "[Les jardiniers]S plantent{planter|3p} les jeunes arbres près de l'étang communal.",
+   "exercice": 82,
+   "validé": false
+  },
+  {
+   "phrase": "[Les cyclistes]S franchiront{franchir|3p|fut} le col avant la/DA tombée de la/DA nuit.",
+   "exercice": 82,
+   "validé": false
+  },
+  {
+   "phrase": "[Le vétérinaire]S examine{examiner|3s} attentivement le cheval avant la/DA compétition.",
+   "exercice": 83,
+   "validé": false
+  },
+  {
+   "phrase": "[Les élèves]S rangent{ranger|3p} soigneusement leur/DPO matériel après chaque expérience.",
+   "exercice": 83,
+   "validé": false
+  },
+  {
+   "phrase": "[Les habitants]S décorent{décorer|3p} les rues pour la/DA fête du printemps.",
+   "exercice": 84,
+   "validé": false
+  },
+  {
+   "phrase": "[Le facteur]S distribuera{distribuer|3s|fut} les colis dans tout le quartier demain matin.",
+   "exercice": 84,
+   "validé": false
+  },
+  {
+   "phrase": "[Les chercheurs]S observent{observer|3p} les étoiles depuis l'observatoire installé sur la/DA montagne.",
+   "exercice": 85,
+   "validé": false
+  },
+  {
+   "phrase": "[Les pâtissiers]S réaliseront{réaliser|3p|fut} les desserts pour le banquet de samedi.",
+   "exercice": 85,
+   "validé": false
+  },
+  {
+   "phrase": "[Les élèves/NOY de la/DA chorale]S répètent{répéter|3p} chaque semaine dans la/DA salle polyvalente.",
+   "exercice": 86,
+   "validé": false
+  },
+  {
+   "phrase": "[Les kayakistes]S descendront{descendre|3p|fut} la/DA rivière sous la/DA surveillance de leur/DPO moniteur.",
+   "exercice": 86,
+   "validé": false
+  },
+  {
+   "phrase": "[Les bibliothécaires]S classent{classer|3p} les nouveaux ouvrages dans les rayonnages.",
+   "exercice": 87,
+   "validé": false
+  },
+  {
+   "phrase": "[Les pompiers]S interviendront{intervenir|3p|fut} rapidement en cas d'alerte.",
+   "exercice": 87,
+   "validé": false
+  },
+  {
+   "phrase": "[Les photographes]S installent{installer|3p} leur/DPO matériel au bord du lac avant le lever du soleil.",
+   "exercice": 88,
+   "validé": false
+  },
+  {
+   "phrase": "[Les artisans]S présenteront{présenter|3p|fut} leurs créations pendant le marché médiéval.",
+   "exercice": 88,
+   "validé": false
+  },
+  {
+   "phrase": "[Les soigneurs]S nourrissent{nourrir|3p} les animaux sauvages recueillis au centre de protection.",
+   "exercice": 89,
+   "validé": false
+  },
+  {
+   "phrase": "[Les navigateurs]S quitteront{quitter|3p|fut} le port au lever du jour si [la/DA mer]Sf reste{rester|3s} calme.",
+   "exercice": 89,
+   "validé": false
+  }
+ ]
+}

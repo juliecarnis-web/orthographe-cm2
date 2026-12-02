@@ -1,0 +1,195 @@
+{
+ "id": "edl-04",
+ "titre": "Cahier d'étude de la langue · 04 · Masculin et féminin",
+ "type": "manuel",
+ "auteur": "",
+ "oeuvre": "Dans mon cahier ! CM2 – Étude de la langue",
+ "editeur": "",
+ "annee": "",
+ "serie": "Notion 04",
+ "consigne": "Recopie les phrases. Souligne les noms, entoure les adjectifs, puis réécris chaque phrase en changeant le genre.",
+ "droits": "autorisé",
+ "validé": false,
+ "phrases": [
+  {
+   "phrase": "[Le/DA jeune/ADJ explorateur/N courageux/ADJ]S gravit{gravir|3s} un/DI sentier/N escarpé/ADJ malgré/PREP le/DA vent/N glacé/ADJ.",
+   "exercice": 40,
+   "vers": {
+    "type": "genre",
+    "phrase": "La jeune exploratrice courageuse gravit un sentier escarpé malgré le vent glacé."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Cette/DDE brillante/ADJ scientifique/N australienne/ADJ]Sf présente{présenter|3s} une/DI découverte/N exceptionnelle/ADJ devant/PREP toute/DIND l'/DA équipe/N.",
+   "exercice": 40,
+   "vers": {
+    "type": "genre",
+    "phrase": "Ce brillant scientifique australien présente une découverte exceptionnelle devant toute l'équipe."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Le/DA talentueux/ADJ musicien/N italien/ADJ]S interprète{interpréter|3s} un/DI magnifique/ADJ concerto/N devant/PREP un/DI public/N enthousiaste/ADJ.",
+   "exercice": 41,
+   "vers": {
+    "type": "genre",
+    "phrase": "La talentueuse musicienne italienne interprète un magnifique concerto devant un public enthousiaste."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Cette/DDE jeune/ADJ sportive/N déterminée/ADJ]Sf franchit{franchir|3s} une/DI impressionnante/ADJ haie/N sous/PREP un/DI soleil/N éclatant/ADJ.",
+   "exercice": 41,
+   "vers": {
+    "type": "genre",
+    "phrase": "Ce jeune sportif déterminé franchit une impressionnante haie sous un soleil éclatant."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Un/DI habile/ADJ boulanger/N]S prépare{préparer|3s} un/DI délicieux/ADJ gâteau/N dans/PREP son/DPO ancien/ADJ four/N.",
+   "exercice": 42,
+   "vers": {
+    "type": "genre",
+    "phrase": "Une habile boulangère prépare un délicieux gâteau dans son ancien four."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Cette/DDE courageuse/ADJ vétérinaire/N]Sf soigne{soigner|3s} une/DI lionne/N blessée/ADJ avec/PREP une/DI patience/N remarquable/ADJ.",
+   "exercice": 42,
+   "vers": {
+    "type": "genre",
+    "phrase": "Ce courageux vétérinaire soigne un lion blessé avec une patience remarquable."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Le/DA célèbre/ADJ écrivain/N canadien/ADJ]S publie{publier|3s} un/DI passionnant/ADJ roman/N historique/ADJ.",
+   "exercice": 43,
+   "vers": {
+    "type": "genre",
+    "phrase": "La célèbre écrivaine canadienne publie un passionnant roman historique."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Cette/DDE discrète/ADJ espionne/N anglaise/ADJ]Sf transmet{transmettre|3s} une/DI précieuse/ADJ information/N à/PREP son/DPO supérieur/N.",
+   "exercice": 43,
+   "vers": {
+    "type": "genre",
+    "phrase": "Ce discret espion anglais transmet une précieuse information à sa supérieure."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Ce/DDE brillant/ADJ astronome/N français/ADJ]S observe{observer|3s} un/DI étrange/ADJ phénomène/N céleste/ADJ avec/PREP un/DI puissant/ADJ télescope/N.",
+   "exercice": 44,
+   "vers": {
+    "type": "genre",
+    "phrase": "Cette brillante astronome française observe un étrange phénomène céleste avec un puissant télescope."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[La/DA jeune/ADJ danseuse/N espagnole/ADJ]Sf présente{présenter|3s} une/DI élégante/ADJ chorégraphie/N devant/PREP un/DI large/ADJ public/N.",
+   "exercice": 44,
+   "vers": {
+    "type": "genre",
+    "phrase": "Le jeune danseur espagnol présente une élégante chorégraphie devant un large public."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Un/DI alpiniste/N suisse/ADJ expérimenté/ADJ]S escalade{escalader|3s} une/DI impressionnante/ADJ paroi/N rocheuse/ADJ malgré/PREP un/DI vent/N glacial/ADJ.",
+   "exercice": 45,
+   "vers": {
+    "type": "genre",
+    "phrase": "Une alpiniste suisse expérimentée escalade une impressionnante paroi rocheuse malgré un vent glacial."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Cette/DDE talentueuse/ADJ illustratrice/N japonaise/ADJ]Sf dessine{dessiner|3s} un/DI magnifique/ADJ paysage/N enneigé/ADJ.",
+   "exercice": 45,
+   "vers": {
+    "type": "genre",
+    "phrase": "Ce talentueux illustrateur japonais dessine un magnifique paysage enneigé."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Le/DA nouvel/ADJ infirmier/N attentif/ADJ]S rassure{rassurer|3s} un/DI patient/N inquiet/ADJ avant/PREP une/DI délicate/ADJ intervention/N.",
+   "exercice": 46,
+   "vers": {
+    "type": "genre",
+    "phrase": "La nouvelle infirmière attentive rassure une patiente inquiète avant une délicate intervention."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Cette/DDE célèbre/ADJ exploratrice/N norvégienne/ADJ]Sf découvre{découvrir|3s} un/DI ancien/ADJ village/N abandonné/ADJ.",
+   "exercice": 46,
+   "vers": {
+    "type": "genre",
+    "phrase": "Ce célèbre explorateur norvégien découvre un ancien village abandonné."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Le/DA généreux/ADJ pâtissier/N]S prépare{préparer|3s} un/DI savoureux/ADJ dessert/N pour/PREP un/DI jeune/ADJ voisin/N malade/ADJ.",
+   "exercice": 47,
+   "vers": {
+    "type": "genre",
+    "phrase": "La généreuse pâtissière prépare un savoureux dessert pour une jeune voisine malade."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Cette/DDE brillante/ADJ chercheuse/N allemande/ADJ]Sf dirige{diriger|3s} un/DI ambitieux/ADJ projet/N scientifique/ADJ international/ADJ.",
+   "exercice": 47,
+   "vers": {
+    "type": "genre",
+    "phrase": "Ce brillant chercheur allemand dirige un ambitieux projet scientifique international."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Le/DA discret/ADJ comédien/N britannique/ADJ]S interprète{interpréter|3s} un/DI courageux/ADJ chevalier/N dans/PREP un/DI célèbre/ADJ film/N historique/ADJ.",
+   "exercice": 48,
+   "vers": {
+    "type": "genre",
+    "phrase": "La discrète comédienne britannique interprète un courageux chevalier dans un célèbre film historique."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Cette/DDE jeune/ADJ mécanicienne/N expérimentée/ADJ]Sf répare{réparer|3s} un/DI puissant/ADJ moteur/N avec/PREP une/DI grande/ADJ précision/N.",
+   "exercice": 48,
+   "vers": {
+    "type": "genre",
+    "phrase": "Ce jeune mécanicien expérimenté répare un puissant moteur avec une grande précision."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Le/DA patient/ADJ jardinier/N passionné/ADJ]S entretient{entretenir|3s} un/DI magnifique/ADJ rosier/N dans/PREP un/DI vaste/ADJ jardin/N botanique/ADJ.",
+   "exercice": 49,
+   "vers": {
+    "type": "genre",
+    "phrase": "La patiente jardinière passionnée entretient un magnifique rosier dans un vaste jardin botanique."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Cette/DDE habile/ADJ sculptrice/N grecque/ADJ]Sf façonne{façonner|3s} une/DI imposante/ADJ statue/N de/PREP marbre/N devant/PREP des/DI visiteurs/N admiratifs/ADJ.",
+   "exercice": 49,
+   "vers": {
+    "type": "genre",
+    "phrase": "Cet habile sculpteur grec façonne une imposante statue de marbre devant des visiteurs admiratifs."
+   },
+   "validé": false
+  }
+ ]
+}

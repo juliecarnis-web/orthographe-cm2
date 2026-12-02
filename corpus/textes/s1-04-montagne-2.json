@@ -1,0 +1,112 @@
+{
+ "id": "montagne-2",
+ "titre": "La montagne aux trois questions (2)",
+ "auteur": "Béatrice Tanaka",
+ "oeuvre": "La montagne aux trois questions",
+ "editeur": "Albin Michel jeunesse",
+ "annee": 1998,
+ "serie": "Série 1 · Livret A · n° 4",
+ "temps": "présent (fin au passé simple)",
+ "droits": "protégé",
+ "validé": false,
+ "phrases": [
+  {
+   "phrase": "[Il]S atteint{atteindre|3s} le/DA sommet.",
+   "validé": false
+  },
+  {
+   "phrase": "[Trois/DNU vieillards souriants]S semblent{sembler|3p} y monter la/DA garde.",
+   "validé": false
+  },
+  {
+   "phrase": "[L'/DA étudiant]S les/PRP salue{saluer|3s} d'une/DI révérence.",
+   "validé": false
+  },
+  {
+   "phrase": "– Parce qu'[elle]Sf avala{avaler|3s|ps} une/DI émeraude lorsqu'[elle]Sf était{être|3s|imp} jeune.",
+   "validé": false
+  },
+  {
+   "phrase": "[L'/DA étudiant]S s'incline{s'incliner|3s} pour le/PRP remercier et va{aller|3s} poser sa/DPO question, lorsqu'[il]S se rappelle{se rappeler|3s} de l'/DA ermite jardinier.",
+   "validé": false
+  },
+  {
+   "phrase": "[Ton/DPO ami]S se retira{se retirer|3s|ps} du/DA monde, pensant que, loin des/DA villes, [les/DA hommes]S sont{être|3p} plus près du/DA bonheur, que [c']S est{être|3s} en terre vierge que poussent{pousser|3p|@4} [les/DA plus belles fleurs]Sf.",
+   "validé": false
+  },
+  {
+   "phrase": "Mais [il]S ne sait{savoir|3s} pas qu'[il]S y a{avoir|3s|x} très/ADV longtemps/ADV [un/DI brigand]S enterra{enterrer|3s|ps} un/DI trésor dans sa/DPO clairière.",
+   "validé": false
+  },
+  {
+   "phrase": "[L'/DA or]S tue{tuer|3s} la/DA vie, aussi bien dans les/DA villes que dans les/DA jardins.",
+   "validé": false
+  },
+  {
+   "phrase": "[L'/DA étudiant]S s'incline{s'incliner|3s} à nouveau pour remercier.",
+   "validé": false
+  },
+  {
+   "phrase": "Réfléchis{réfléchir|2s|imper} bien avant de la/PRP poser, murmure{murmurer|3s} [le/DA troisième génie]S.",
+   "validé": false
+  },
+  {
+   "phrase": "Et [sa/DPO voix]Sf tremble{trembler|3s} juste un/DI tout petit peu.",
+   "validé": false
+  },
+  {
+   "phrase": "Et [tous trois]S disparaissent{disparaître|3p} dans les/DA nuages.",
+   "validé": false
+  },
+  {
+   "phrase": "[L'/DA étudiant]S frissonne{frissonner|3s}.",
+   "validé": false
+  },
+  {
+   "phrase": "[Il]S remarque{remarquer|3s} soudain/ADV combien [il]S fait{faire|3s|x} froid sur ce/DDE pic balayé par les/DA vents.",
+   "validé": false
+  },
+  {
+   "phrase": "Lentement/ADV, tristement/ADV, [il]S commence{commencer|3s} sa/DPO descente.",
+   "validé": false
+  },
+  {
+   "phrase": "Lorsqu'[il]S arrive{arriver|3s} au/DA bord du/DA torrent, [la/DA carpe]Sf l'/PRP attend{attendre|3s}.",
+   "validé": false
+  },
+  {
+   "phrase": "– Garde{garder|2s|imper}-la/PRP en souvenir de moi ; [elle]Sf te portera{porter|3s|fut} bonheur ! dit{dire|3s|@2}-[elle]Sf.",
+   "validé": false
+  },
+  {
+   "phrase": "[Il]S traverse{traverser|3s} [la/DA forêt]COD, descend{descendre|3s} [vers le/DA pied [de la/DA Montagne]CDN]CCL et, [à la/DA tombée [du/DA jour]CDN]CCT, arrive{arriver|3s} [à la/DA ferme [isolée]EPI [de son/DPO [premier]EPI hôte]CDN]CCL.",
+   "validé": false,
+   "fonctions": true
+  },
+  {
+   "phrase": "[Des/DI herbes]Sf poussent{pousser|3p} sur le/DA seuil et dans les/DA fissures des/DA murs.",
+   "validé": false
+  },
+  {
+   "phrase": "[Dans la/DA cour]CCL, [une/DI [jeune]EPI fille/NOY vêtue d'une/DI robe [de soie]CDN [fanée]EPI]Sf distribue{distribuer|3s} [du/DPA grain]COD [aux/DA poulets]COI.",
+   "validé": false,
+   "fonctions": true
+  },
+  {
+   "phrase": "[Il]S presse{presser|3s} le/DA pas et ferme{fermer|3s} le/DA portillon.",
+   "validé": false
+  },
+  {
+   "phrase": "– Soyez{être|2p|imper} le/DA bienvenu, seigneur... [Nous]S vous attendions{attendre|1p|imp}, dit{dire|3s|@2}-[elle]Sf lentement/ADV.",
+   "validé": false
+  },
+  {
+   "phrase": "Et puis [le/DA père]S dansa{danser|3s|ps} de joie en entendant sa/DPO fille parler, et la/PRP donna{donner|3s|ps} en mariage à l'/DA étudiant enfin/ADV heureux.",
+   "validé": false
+  },
+  {
+   "phrase": "Même pas lorsqu'[il]S devint{devenir|3s|ps} Premier ministre !",
+   "validé": false
+  }
+ ]
+}

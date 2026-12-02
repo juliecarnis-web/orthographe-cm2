@@ -1,0 +1,165 @@
+{
+ "id": "edl-22",
+ "titre": "Cahier d'étude de la langue · 22 · COI ou complément du nom",
+ "type": "manuel",
+ "auteur": "",
+ "oeuvre": "Dans mon cahier ! CM2 – Étude de la langue",
+ "editeur": "",
+ "annee": "",
+ "serie": "Notion 22",
+ "consigne": "Indique si le groupe en gras est un complément du nom (CdN) ou un complément d'objet indirect (COI).",
+ "droits": "autorisé",
+ "validé": false,
+ "phrases": [
+  {
+   "phrase": "[Je]S parle{parler|1s} [à mon voisin]COI.",
+   "exercice": 220,
+   "validé": false
+  },
+  {
+   "phrase": "[Le sac/NOY [de mon voisin]CDN]S est{être|3s} [très lourd]ATT.",
+   "exercice": 220,
+   "validé": false
+  },
+  {
+   "phrase": "[Nous]S pensons{penser|1p} [à nos vacances]COI.",
+   "exercice": 220,
+   "validé": false
+  },
+  {
+   "phrase": "[Nous]S répondons{répondre|1p} [à notre professeur]COI.",
+   "exercice": 221,
+   "validé": false
+  },
+  {
+   "phrase": "[La/DA toiture/NOY [de cette vieille grange]CDN]Sf doit{devoir|3s} être réparée.",
+   "exercice": 221,
+   "validé": false
+  },
+  {
+   "phrase": "[Les élèves]S obéissent{obéir|3p} [à la/DA maîtresse]COI.",
+   "exercice": 221,
+   "validé": false
+  },
+  {
+   "phrase": "[Les branches/NOY [de ce vieux chêne]CDN]Sf abritent{abriter|3p} [des oiseaux]COD.",
+   "exercice": 222,
+   "validé": false
+  },
+  {
+   "phrase": "[Hugo]S pense{penser|3s} [à son exposé]COI.",
+   "exercice": 222,
+   "validé": false
+  },
+  {
+   "phrase": "[Le moteur/NOY [de cette voiture]CDN]S fonctionne{fonctionner|3s} parfaitement.",
+   "exercice": 222,
+   "validé": false
+  },
+  {
+   "phrase": "[Vous]S téléphonez{téléphoner|2p} [à votre grand-mère]COI chaque dimanche.",
+   "exercice": 223,
+   "validé": false
+  },
+  {
+   "phrase": "[Les voyageurs]S se souviennent{se souvenir|3p} [de cette magnifique randonnée]COI.",
+   "exercice": 223,
+   "validé": false
+  },
+  {
+   "phrase": "[Les fenêtres/NOY [de la/DA bibliothèque]CDN]Sf sont{être|3p} [très hautes]ATT.",
+   "exercice": 223,
+   "validé": false
+  },
+  {
+   "phrase": "[Le parfum/NOY [des roses]CDN]S embaume{embaumer|3s} [le jardin]COD.",
+   "exercice": 224,
+   "validé": false
+  },
+  {
+   "phrase": "[Les enfants]S rêvent{rêver|3p} [de leurs prochaines vacances]COI.",
+   "exercice": 224,
+   "validé": false
+  },
+  {
+   "phrase": "[Le sommet/NOY [de cette montagne]CDN]S est{être|3s} encore [enneigé]ATT.",
+   "exercice": 224,
+   "validé": false
+  },
+  {
+   "phrase": "[Cette bicyclette]Sf appartient{appartenir|3s} [à mon cousin]COI.",
+   "exercice": 225,
+   "validé": false
+  },
+  {
+   "phrase": "[Le musée/NOY [de la/DA ville]CDN]S accueille{accueillir|3s} [une nouvelle exposition]COD.",
+   "exercice": 225,
+   "validé": false
+  },
+  {
+   "phrase": "[Nous]S profitons{profiter|1p} [du beau temps]COI pour nous promener.",
+   "exercice": 225,
+   "validé": false
+  },
+  {
+   "phrase": "[Les pages/NOY [de ce livre]CDN]Sf sont{être|3p} [très anciennes]ATT.",
+   "exercice": 226,
+   "validé": false
+  },
+  {
+   "phrase": "[Les élèves]S s'intéressent{s'intéresser|3p} [aux planètes]COI depuis plusieurs semaines.",
+   "exercice": 226,
+   "validé": false
+  },
+  {
+   "phrase": "[Les couleurs/NOY [de l'arc-en-ciel]CDN]Sf émerveillent{émerveiller|3p} toujours [les enfants]COD.",
+   "exercice": 226,
+   "validé": false
+  },
+  {
+   "phrase": "[Je]S me souviens{se souvenir|1s} [de cette journée]COI avec émotion.",
+   "exercice": 227,
+   "validé": false
+  },
+  {
+   "phrase": "[La/DA porte [de la/DA classe]CDN]Sf est{rester|3s|pc|aux} restée/PPA ouverte.",
+   "exercice": 227,
+   "validé": false
+  },
+  {
+   "phrase": "[Les spectateurs]S applaudissent{applaudir|3p} puis répondent{répondre|3p} [à l'animateur]COI.",
+   "exercice": 227,
+   "validé": false
+  },
+  {
+   "phrase": "[Les ruines/NOY [du vieux château]CDN]Sf attirent{attirer|3p} [de nombreux visiteurs]COD.",
+   "exercice": 228,
+   "validé": false
+  },
+  {
+   "phrase": "[Vous]S ressemblez{ressembler|2p} [à votre père]COI.",
+   "exercice": 228,
+   "validé": false
+  },
+  {
+   "phrase": "[Le bruit/NOY [de la/DA cascade]CDN]S couvre{couvrir|3s} [toutes les autres voix]COD.",
+   "exercice": 228,
+   "validé": false
+  },
+  {
+   "phrase": "[Les scientifiques]S réfléchissent{réfléchir|3p} [à une nouvelle solution]COI.",
+   "exercice": 229,
+   "validé": false
+  },
+  {
+   "phrase": "[Le jardin/NOY [de mes grands-parents]CDN]S est{être|3s} [magnifique]ATT au printemps.",
+   "exercice": 229,
+   "validé": false
+  },
+  {
+   "phrase": "[Nous]S parlons{parler|1p} [de notre projet]COI depuis plusieurs jours.",
+   "exercice": 229,
+   "validé": false
+  }
+ ]
+}

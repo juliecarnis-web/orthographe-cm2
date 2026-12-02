@@ -1,0 +1,182 @@
+{
+ "id": "montagne-1",
+ "titre": "La montagne aux trois questions (1)",
+ "auteur": "Béatrice Tanaka",
+ "oeuvre": "La montagne aux trois questions",
+ "editeur": "Albin Michel jeunesse",
+ "annee": 1998,
+ "serie": "Série 1 · Livret A · n° 3",
+ "temps": "présent (début à l'imparfait et au passé simple)",
+ "droits": "protégé",
+ "validé": false,
+ "phrases": [
+  {
+   "phrase": "Rien qu'en regardant sa/DPO figure, [on]S devinait{deviner|3s|imp} pourquoi : [il]S était{être|3s|imp} laid.",
+   "validé": false
+  },
+  {
+   "phrase": "Avait{avoir|3s|imp}-[il]S le/DA nez rouge ?",
+   "validé": false
+  },
+  {
+   "phrase": "[Personne]S ne le/PRP sait{savoir|3s} aujourd'hui/ADV.",
+   "validé": false
+  },
+  {
+   "phrase": "Et lorsqu'[il]S se présenta{se présenter|3s|ps} aux/DA concours d'État, [l'/DA huissier]S lui interdit{interdire|3s|ps} de franchir la/DA porte.",
+   "validé": false
+  },
+  {
+   "phrase": "– [Les/DA gens]S en perdront{perdre|3p|fut} tout/DIND respect pour les/DA mandarins !",
+   "validé": false
+  },
+  {
+   "phrase": "« [C']S est{être|3s} trop/ADV injuste ! pense{penser|3s|@2} [l'/DA étudiant]S en s'en allant, tête basse.",
+   "validé": false
+  },
+  {
+   "phrase": "Et/CCO puis/ADV [il]S se/PRP rappelle{se rappeler|3s} une/DI berceuse/N que/PRR lui/PRP chantait{chanter|3s|imp|@2} [sa/DPO mère/N]Sf, lorsqu'/CSU [il]S était{être|3s|imp} tout/ADV petit/ADJ.",
+   "validé": false,
+   "vers": {
+    "type": "genre",
+    "phrase": "Et puis elle se rappelle une berceuse que lui chantait son père, lorsqu'elle était toute petite."
+   }
+  },
+  {
+   "phrase": "« [Je]S dois{devoir|1s} trouver cette/DDE montagne.",
+   "validé": false
+  },
+  {
+   "phrase": "[Je]S l'/PRP escaladerai{escalader|1s|fut} et demanderai{demander|1s|fut} aux/DA génies pourquoi [j']S ai{avoir|1s|x} été affligé d'une/DI figure aussi disgracieuse ! » se dit{se dire|3s|@3} [l'/DA étudiant]S.",
+   "validé": false
+  },
+  {
+   "phrase": "Et [il]S part{partir|3s} vers l'/DA ouest.",
+   "validé": false
+  },
+  {
+   "phrase": "[Il]S marche{marcher|3s|sub} longtemps/ADV.",
+   "validé": false
+  },
+  {
+   "phrase": "Au/DA début, [il]S dort{dormir|3s} dans les/DA champs.",
+   "validé": false
+  },
+  {
+   "phrase": "[Il]S craint{craindre|3s} les/DA moqueries [qui]Sf l'/PRP accueilleraient{accueillir|3p|cond|rel} dans les/DA auberges.",
+   "validé": false
+  },
+  {
+   "phrase": "[La/DA route]Sf devient{devenir|3s} un/DI sentier [étroit]EPI [qui]S commence{commencer|3s|rel} à grimper.",
+   "validé": false
+  },
+  {
+   "phrase": "Et [les/DA orages]S sont{être|3p} de plus en plus fréquents, de plus en plus violents.",
+   "validé": false
+  },
+  {
+   "phrase": "Un/DI soir, [un/DI orage terrible]S se déchaîne{se déchaîner|3s}.",
+   "validé": false
+  },
+  {
+   "phrase": "[Le/DA tonnerre]S gronde{gronder|3s}, [les/DA éclairs]S déchirent{déchirer|3p} le/DA ciel.",
+   "validé": false
+  },
+  {
+   "phrase": "[L'/DA étudiant/N]S est{être|3s} trempé/ADJ jusqu'/PREP à/PREP l'/DA os/N.",
+   "validé": false,
+   "vers": {
+    "type": "genre",
+    "phrase": "L'étudiante est trempée jusqu'à l'os."
+   }
+  },
+  {
+   "phrase": "En voyant une/DI ferme isolée, [il]S prend{prendre|3s} son/DPO courage à deux/DNU mains et frappe{frapper|3s} à la/DA porte.",
+   "validé": false
+  },
+  {
+   "phrase": "[Un/DI vieil/ADJ homme/NOY aux/DA yeux/N tristes/ADJ]S lui/PRP ouvre{ouvrir|3s}.",
+   "validé": false,
+   "vers": {
+    "type": "genre",
+    "phrase": "Une vieille femme aux yeux tristes lui ouvre."
+   }
+  },
+  {
+   "phrase": "[Il]S l'/PRP accueille{accueillir|3s}, le/PRP nourrit{nourrir|3s}, l'/PRP invite{inviter|3s} à se réchauffer auprès du/DA foyer, comme si [l'/DA étudiant]S était{être|3s|imp} un/DI visiteur de marque.",
+   "validé": false
+  },
+  {
+   "phrase": "[Le/DA vieillard/N]S soupire{soupirer|3s}.",
+   "validé": false,
+   "vers": {
+    "type": "genre",
+    "phrase": "La vieille soupire."
+   }
+  },
+  {
+   "phrase": "– Excusez{excuser|2p|imper} la/DA curiosité d'un/DI vieil homme… mais que faites{faire|2p}-[vous]S, un/DI étudiant, dans ce/DDE pays perdu, si loin des/DA écoles ?",
+   "validé": false
+  },
+  {
+   "phrase": "– [Je]S vous apporterai{apporter|1s|fut} la/DA réponse à mon/DPO retour ! promet{promettre|3s|@2} [l'/DA étudiant]S en continuant son/DPO voyage.",
+   "validé": false
+  },
+  {
+   "phrase": "[Le/DA sentier]S passe{passer|3s} [à travers une/DI forêt [sombre]EPI et [épaisse]EPI]CCL.",
+   "validé": false
+  },
+  {
+   "phrase": "[Des/DI oiseaux étranges]S sifflent{siffler|3p}.",
+   "validé": false
+  },
+  {
+   "phrase": "[Des/DI singes]S se balancent{se balancer|3p} en ricanant d'une/DI liane à l'/DA? autre.",
+   "validé": false
+  },
+  {
+   "phrase": "Encouragé par l'/DA accueil amical de la/DA veille, [il]S frappe{frapper|3s} à la/DA porte.",
+   "validé": false
+  },
+  {
+   "phrase": "Entre{entrer|2s|imper}, entre{entrer|2s|imper} donc !",
+   "validé": false
+  },
+  {
+   "phrase": "[Le/DA sentier]S a{disparaître|3s|pc|aux} disparu/PPA.",
+   "validé": false
+  },
+  {
+   "phrase": "[L'/DA étudiant/N]S sursaute{sursauter|3s}.",
+   "validé": false,
+   "vers": {
+    "type": "genre",
+    "phrase": "L'étudiante sursaute."
+   }
+  },
+  {
+   "phrase": "[Il]S regarde{regarder|3s} tout autour de lui mais ne voit{voir|3s} personne.",
+   "validé": false
+  },
+  {
+   "phrase": "– Alors, monte{monter|2s|imper} sur mon/DPO dos ! dit{dire|3s} [la/DA carpe]Sf.",
+   "validé": false
+  },
+  {
+   "phrase": "– [Je]S demanderai{demander|1s|fut} la/DA raison, [je]S le/PRP promets{promettre|1s} ! dit{dire|3s|@3} [l'/DA étudiant]S en sautant à terre.",
+   "validé": false
+  },
+  {
+   "phrase": "[Le/DA jeune/ADJ homme/N]S disparaît{disparaître|3s} dans/PREP le/DA brouillard/N.",
+   "validé": false,
+   "vers": {
+    "type": "genre",
+    "phrase": "La jeune femme disparaît dans le brouillard."
+   }
+  },
+  {
+   "phrase": "[Il]S escalade{escalader|3s} [des/DI parois [lisses]EPI]COD, monte{monter|3s} de plus en plus haut, [à travers pierrailles et nuages]CCL.",
+   "validé": false
+  }
+ ]
+}

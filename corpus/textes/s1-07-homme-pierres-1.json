@@ -1,0 +1,99 @@
+{
+  "id": "homme-pierres-1",
+  "titre": "L'homme qui levait les pierres (1)",
+  "auteur": "Jean-Claude Mourlevat",
+  "oeuvre": "L'homme qui levait les pierres",
+  "editeur": "Thierry Magnier",
+  "annee": 2004,
+  "serie": "Série 1 · Livret A · n° 7",
+  "temps": "imparfait (dialogues au présent)",
+  "droits": "protégé",
+  "validé": false,
+  "phrases": [
+    {
+      "phrase": "[Les/DA gens]S venaient{venir|3p|imp|=viennent} de très/ADV loin pour le/PRP voir.",
+      "validé": false
+    },
+    {
+      "phrase": "[Dès le/DA matin]CCT, [des/DI familles [entières]EPI]Sf s'installaient{s'installer|3p|imp|=installent} [sur les/DA gradins [de bois]CDN]CCL, leur/DPO casse-croûte à la/DA main.",
+      "validé": false
+    },
+    {
+      "phrase": "[Elles]Sf y passaient{passer|3p|imp|=passent} la/DA journée à attendre.",
+      "validé": false
+    },
+    {
+      "phrase": "[Pour les/PRP faire patienter]CC, [on]S leur/PRP chantait{chanter|3s|imp|=chante}, [en chœur et dans la/DA langue [du/DA pays]CDN]CCM, [la/DA chanson [de Ruper]CDN]COD.",
+      "validé": false
+    },
+    {
+      "phrase": "[Il]S arrivait{arriver|3s|imp|=arrive} toujours/ADV en fin d'après-midi, dans une/DI vieille voiture poussiéreuse et cabossée, conduite par l'/DA aîné de ses/DPO trois/DNU fils.",
+      "validé": false,
+      "adverbe": {
+        "mot": "toujours",
+        "complète": "arrivait"
+      }
+    },
+    {
+      "phrase": "[Les/DA deux/DNU autres]S se tenaient{se tenir|3p|imp|=tiennent} assis sur les/DA ridelles de la/DA remorque attelée derrière.",
+      "validé": false
+    },
+    {
+      "phrase": "[Elle]Sf était{être|3s|imp|=est} parfaitement/ADV ronde et logée dans une/DI marmite [de fonte]CDN.",
+      "validé": false
+    },
+    {
+      "phrase": "[L'/DA [énorme]EPI pierre]Sf roulait{rouler|3s|imp|=roule}, tombait{tomber|3s|imp|=tombe} [de la/DA remorque]CCL et s'enfonçait{s'enfoncer|3s|imp|=enfonce} [dans la/DA terre]CCL [avec un/DI bruit [sourd]EPI et [profond]EPI]CCM.",
+      "validé": false,
+      "fonctions": true
+    },
+    {
+      "phrase": "[Ruper Oaza]S descendait{descendre|3s|imp|=descend} alors de la/DA voiture.",
+      "validé": false
+    },
+    {
+      "phrase": "[Il]S était{être|3s|imp|=est} immense et velu.",
+      "validé": false
+    },
+    {
+      "phrase": "[Il]S ne regardait{regarder|3s|imp|=regarde} personne.",
+      "validé": false
+    },
+    {
+      "phrase": "[Il]S la/PRP maintenait{maintenir|3s|imp|=maintient} un/DI? peu contre sa/DPO poitrine, la/PRP faisait{faire|3s|imp|=fait} passer sur son/DPO épaule droite et rouler sur sa/DPO nuque.",
+      "validé": false
+    },
+    {
+      "phrase": "[Les/DA spectateurs]S se levaient{se lever|3p|imp|=lèvent} lentement/ADV, sans applaudir, en signe de grand respect.",
+      "validé": false
+    },
+    {
+      "phrase": "[Ruper]S les/PRP remerciait{remercier|3s|imp|=remercie} d'un/DI hochement de tête presque/ADV triste et regagnait{regagner|3s|imp|=regagne} la/DA voiture.",
+      "validé": false
+    },
+    {
+      "phrase": "[Peio]S avait{avoir|3s|imp|=a} douze/DNU ans et vivait{vivre|3s|imp|=vit} seul avec sa/DPO mère.",
+      "validé": false
+    },
+    {
+      "phrase": "Chaque/DIND dimanche, assis à la/DA première rangée des/DA gradins, [il]S écarquillait{écarquiller|3s|imp|=écarquille} les/DA yeux.",
+      "validé": false
+    },
+    {
+      "phrase": "– Que veux{vouloir|2s}-[tu]S ? demanda{demander|3s|ps|=demande|@2} [le/DA géant]S d'une/DI voix étonnamment/ADV douce.",
+      "validé": false
+    },
+    {
+      "phrase": "– [Je]S te prends{prendre|1s}, Peio.",
+      "validé": false
+    },
+    {
+      "phrase": "– Voilà, [je]S suis{être|1s} prêt.",
+      "validé": false
+    },
+    {
+      "phrase": "– Et maintenant/ADV, [tu]S me donnes{donner|2s} ma/DPO première leçon ?",
+      "validé": false
+    }
+  ]
+}

@@ -1,0 +1,449 @@
+{
+ "id": "ortho-05",
+ "titre": "Cahier d'orthographe · 05 · Je comprends la présence d'un -e muet à la fin de certains mots",
+ "type": "manuel",
+ "auteur": "",
+ "oeuvre": "Dans mon cahier ! CM2 – Orthographe",
+ "editeur": "",
+ "annee": "",
+ "serie": "Notion 05",
+ "consigne": "Complète les mots. Puis indique pourquoi ils se terminent par un -e muet : nom féminin ; verbe conjugué ; participe passé.",
+ "droits": "autorisé",
+ "validé": false,
+ "phrases": [
+  {
+   "phrase": "Mamie fait de la/DA gelée de groseille absolument délicieuse.",
+   "exercice": 50,
+   "cibles": [
+    "gelée:NF"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le facteur trie le courrier avant de le distribuer.",
+   "exercice": 50,
+   "cibles": [
+    "trie:V:trier"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Pour fixer cette planche, tape sur le clou avec le marteau.",
+   "exercice": 50,
+   "cibles": [
+    "planche:NF"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Chaque printemps, je fais la/DA revue des vêtements de mon armoire.",
+   "exercice": 51,
+   "cibles": [
+    "revue:NF"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Depuis deux jours, la/DA neige cloue au sol tous les avions dans les aéroports.",
+   "exercice": 51,
+   "cibles": [
+    "cloue:V:clouer"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Il a gelé fort la/DA nuit dernière : les arbres sont couverts de givre.",
+   "exercice": 51,
+   "cibles": [
+    "gelé:NONE:geler"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "La/DA porte est restée ouverte toute la/DA nuit.",
+   "exercice": 52,
+   "cibles": [
+    "restée:PP:rester"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Nous allons préparer le repas avant l'arrivée des invités.",
+   "exercice": 52,
+   "cibles": [
+    "préparer:NONE:préparer",
+    "arrivée:NF"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Ce soir, nous allons manger une fondue savoyarde.",
+   "exercice": 52,
+   "cibles": [
+    "fondue:NF"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "La/DA maîtresse écrit une dictée pour les élèves.",
+   "exercice": 53,
+   "cibles": [
+    "dictée:NF"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Avant de partir, il a fermé toutes les fenêtres.",
+   "exercice": 53,
+   "cibles": [
+    "fermé:NONE:fermer"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les campeurs ont monté leur/DPO tente avant la/DA nuit.",
+   "exercice": 53,
+   "cibles": [
+    "monté:NONE:monter"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "La/DA fermière prépare une délicieuse purée de pommes de terre.",
+   "exercice": 54,
+   "cibles": [
+    "purée:NF"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Nous avons planté des tomates dans le jardin.",
+   "exercice": 54,
+   "cibles": [
+    "planté:NONE:planter"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les lettres ont toutes été distribuées ce matin.",
+   "exercice": 54,
+   "cibles": [
+    "distribuées:PP:distribuer"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le père de Joachim est pilote dans l'armée de l'air.",
+   "exercice": 55,
+   "cibles": [
+    "armée:NF"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "La/DA marée remonte chaque fin d'après-midi.",
+   "exercice": 55,
+   "cibles": [
+    "marée:NF"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "La/DA jetée protège le port des tempêtes.",
+   "exercice": 55,
+   "cibles": [
+    "jetée:NF"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Je vois mal au tableau : il faut que j'aille faire vérifier ma vue.",
+   "exercice": 56,
+   "cibles": [
+    "vue:NF"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Après six mois de chômage, Jeanne est devenue employée.",
+   "exercice": 56,
+   "cibles": [
+    "devenue:PP:devenir",
+    "employée:NF"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Aujourd'hui, sur les Champs-Élysées, c'est l'arrivée du Tour de France.",
+   "exercice": 56,
+   "cibles": [
+    "arrivée:NF"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "La/DA fumée s'échappe de la/DA cheminée.",
+   "exercice": 57,
+   "cibles": [
+    "fumée:NF",
+    "cheminée:NF"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Nous allons visiter le château cet après-midi.",
+   "exercice": 57,
+   "cibles": [
+    "visiter:NONE:visiter"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les élèves ont rangé leur/DPO classe avant de partir.",
+   "exercice": 57,
+   "cibles": [
+    "rangé:NONE:ranger"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Une pensée lui traverse soudain l'esprit.",
+   "exercice": 58,
+   "cibles": [
+    "pensée:NF"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Tu dois aider ton petit frère.",
+   "exercice": 58,
+   "cibles": [
+    "aider:NONE:aider"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le jardinier a planté un nouvel arbre.",
+   "exercice": 58,
+   "cibles": [
+    "planté:NONE:planter"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "La/DA montée jusqu'au refuge est difficile.",
+   "exercice": 59,
+   "cibles": [
+    "montée:NF"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Il faudra changer les pneus avant l'hiver.",
+   "exercice": 59,
+   "cibles": [
+    "changer:NONE:changer"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les pompiers ont éteint l'incendie.",
+   "exercice": 59,
+   "cibles": [
+    "éteint:NONE:éteindre"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le chien aboie quand le facteur arrive.",
+   "ajout": true,
+   "cibles": [
+    "aboie:V:aboyer"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Ma sœur remercie sa voisine pour le cadeau.",
+   "ajout": true,
+   "cibles": [
+    "remercie:V:remercier"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Lucas salue la/DA maîtresse en entrant dans la/DA classe.",
+   "ajout": true,
+   "cibles": [
+    "salue:V:saluer"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le bébé joue avec une toupie.",
+   "ajout": true,
+   "cibles": [
+    "joue:V:jouer",
+    "toupie:NF"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le directeur distribue les médailles à la/DA fin de la/DA journée.",
+   "ajout": true,
+   "cibles": [
+    "distribue:V:distribuer",
+    "journée:NF"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le vent secoue les branches de la/DA haie.",
+   "ajout": true,
+   "cibles": [
+    "secoue:V:secouer",
+    "haie:NF"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Sur le manège, Léo rit et crie de joie.",
+   "ajout": true,
+   "cibles": [
+    "rit:NONE:rire",
+    "crie:V:crier",
+    "joie:NF"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "La/DA pluie tombe sur la/DA prairie depuis le matin.",
+   "ajout": true,
+   "cibles": [
+    "pluie:NF",
+    "prairie:NF"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Nous avons visité le musée de la/DA ville.",
+   "ajout": true,
+   "cibles": [
+    "musée:NMEE"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le blé pousse dans le pré.",
+   "ajout": true,
+   "cibles": [
+    "blé:NM",
+    "pré:NM"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "L'amitié et la/DA liberté sont précieuses.",
+   "ajout": true,
+   "cibles": [
+    "amitié:NFTE",
+    "liberté:NFTE"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les invitées sont arrivées en retard.",
+   "ajout": true,
+   "cibles": [
+    "arrivées:PP:arriver"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "La/DA voiture est garée devant la/DA maison.",
+   "ajout": true,
+   "cibles": [
+    "garée:PP:garer"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Ma tante est partie en voyage hier.",
+   "ajout": true,
+   "cibles": [
+    "partie:PP:partir"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Mon ami a trouvé un abri sous le pont.",
+   "ajout": true,
+   "cibles": [
+    "ami:NM",
+    "abri:NM",
+    "trouvé:NONE:trouver"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "La/DA moitié de la/DA classe est malade.",
+   "ajout": true,
+   "cibles": [
+    "moitié:NFTE"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Cette statue se trouve au bout de l'avenue.",
+   "ajout": true,
+   "cibles": [
+    "statue:NF",
+    "avenue:NF"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Il oublie souvent ses affaires à l'école.",
+   "ajout": true,
+   "cibles": [
+    "oublie:V:oublier"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "La/DA beauté de cette vallée émerveille les visiteurs.",
+   "ajout": true,
+   "cibles": [
+    "beauté:NFTE",
+    "vallée:NF"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le roi a reçu un cri d'alarme.",
+   "ajout": true,
+   "cibles": [
+    "roi:NM",
+    "cri:NM"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Elle étudie sa leçon de géographie.",
+   "ajout": true,
+   "cibles": [
+    "étudie:V:étudier",
+    "géographie:NF"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Ma grand-mère est venue me chercher à la/DA sortie de l'école.",
+   "ajout": true,
+   "cibles": [
+    "venue:PP:venir",
+    "sortie:NF"
+   ],
+   "validé": false
+  }
+ ]
+}

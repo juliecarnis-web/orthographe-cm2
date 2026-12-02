@@ -1,0 +1,528 @@
+{
+ "id": "ortho-04",
+ "titre": "Cahier d'orthographe · 04 · Je maîtrise les accords dans le groupe nominal",
+ "type": "manuel",
+ "auteur": "",
+ "oeuvre": "Dans mon cahier ! CM2 – Orthographe",
+ "editeur": "",
+ "annee": "",
+ "serie": "Notion 04",
+ "consigne": "Réécris les phrases en déplaçant les adjectifs en gras pour rétablir leur sens. Modifie, si besoin, l'accord entre le nom et l'adjectif.",
+ "droits": "autorisé",
+ "validé": false,
+ "phrases": [
+  {
+   "phrase": "Le chat rayé poursuit une souris grise.",
+   "exercice": 40,
+   "accords": [
+    [
+     "rayé",
+     "chat"
+    ],
+    [
+     "grise",
+     "souris"
+    ]
+   ],
+   "melange": "Le chat grise poursuit une souris rayé.",
+   "validé": false
+  },
+  {
+   "phrase": "La/DA fillette blonde ramasse une poupée cassée.",
+   "exercice": 40,
+   "accords": [
+    [
+     "blonde",
+     "fillette"
+    ],
+    [
+     "cassée",
+     "poupée"
+    ]
+   ],
+   "melange": "La fillette cassée ramasse une poupée blonde.",
+   "validé": false
+  },
+  {
+   "phrase": "Le jardinier taille des haies fleuries avec son sécateur vert.",
+   "exercice": 41,
+   "accords": [
+    [
+     "fleuries",
+     "haies"
+    ],
+    [
+     "vert",
+     "sécateur"
+    ]
+   ],
+   "melange": "Le jardinier taille des haies vertes avec son sécateur fleuri.",
+   "validé": false
+  },
+  {
+   "phrase": "Nous admirons un papillon délicat posé sur une fleur colorée.",
+   "exercice": 41,
+   "accords": [
+    [
+     "délicat",
+     "papillon"
+    ],
+    [
+     "colorée",
+     "fleur"
+    ]
+   ],
+   "melange": "Nous admirons un papillon colorée posé sur une fleur délicate.",
+   "validé": false
+  },
+  {
+   "phrase": "Les pêcheurs patients observent des poissons argentés.",
+   "exercice": 42,
+   "accords": [
+    [
+     "patients",
+     "pêcheurs"
+    ],
+    [
+     "argentés",
+     "poissons"
+    ]
+   ],
+   "melange": "Les pêcheurs argentés observent des poissons patients.",
+   "validé": false
+  },
+  {
+   "phrase": "Le cuisinier prépare des tomates mûres pour une soupe fumante.",
+   "exercice": 42,
+   "accords": [
+    [
+     "mûres",
+     "tomates"
+    ],
+    [
+     "fumante",
+     "soupe"
+    ]
+   ],
+   "melange": "Le cuisinier prépare des tomates fumantes pour une soupe mûres.",
+   "validé": false
+  },
+  {
+   "phrase": "Une chouette immobile surveille un lapin blanc.",
+   "exercice": 43,
+   "accords": [
+    [
+     "immobile",
+     "chouette"
+    ],
+    [
+     "blanc",
+     "lapin"
+    ]
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les randonneurs fatigués gravissent une montagne escarpée.",
+   "exercice": 44,
+   "accords": [
+    [
+     "fatigués",
+     "randonneurs"
+    ],
+    [
+     "escarpée",
+     "montagne"
+    ]
+   ],
+   "melange": "Les randonneurs escarpés gravissent une montagne fatiguée.",
+   "validé": false
+  },
+  {
+   "phrase": "Les musiciens talentueux jouent avec des instruments anciens.",
+   "exercice": 45,
+   "accords": [
+    [
+     "talentueux",
+     "musiciens"
+    ],
+    [
+     "anciens",
+     "instruments"
+    ]
+   ],
+   "melange": "Les musiciens anciens jouent avec des instruments talentueux.",
+   "validé": false
+  },
+  {
+   "phrase": "La/DA maîtresse accroche des affiches colorées sur un panneau neuf.",
+   "exercice": 45,
+   "accords": [
+    [
+     "colorées",
+     "affiches"
+    ],
+    [
+     "neuf",
+     "panneau"
+    ]
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les pompiers courageux traversent une fumée épaisse.",
+   "exercice": 46,
+   "accords": [
+    [
+     "courageux",
+     "pompiers"
+    ],
+    [
+     "épaisse",
+     "fumée"
+    ]
+   ],
+   "melange": "Les pompiers épais traversent une fumée courageuse.",
+   "validé": false
+  },
+  {
+   "phrase": "Une princesse mystérieuse découvre un château ancien.",
+   "exercice": 46,
+   "accords": [
+    [
+     "mystérieuse",
+     "princesse"
+    ],
+    [
+     "ancien",
+     "château"
+    ]
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les explorateurs intrépides franchissent une rivière dangereuse.",
+   "exercice": 47,
+   "accords": [
+    [
+     "intrépides",
+     "explorateurs"
+    ],
+    [
+     "dangereuse",
+     "rivière"
+    ]
+   ],
+   "melange": "Les explorateurs dangereux franchissent une rivière intrépide.",
+   "validé": false
+  },
+  {
+   "phrase": "Le scientifique observe des étoiles lointaines avec un télescope puissant.",
+   "exercice": 47,
+   "accords": [
+    [
+     "lointaines",
+     "étoiles"
+    ],
+    [
+     "puissant",
+     "télescope"
+    ]
+   ],
+   "melange": "Le scientifique observe des étoiles puissantes avec un télescope lointain.",
+   "validé": false
+  },
+  {
+   "phrase": "Les enfants joyeux cueillent des fleurs parfumées.",
+   "exercice": 48,
+   "accords": [
+    [
+     "joyeux",
+     "enfants"
+    ],
+    [
+     "parfumées",
+     "fleurs"
+    ]
+   ],
+   "melange": "Les enfants parfumés cueillent des fleurs joyeuses.",
+   "validé": false
+  },
+  {
+   "phrase": "La/DA vétérinaire soigne des chiens blessés dans une clinique blanche.",
+   "exercice": 48,
+   "accords": [
+    [
+     "blessés",
+     "chiens"
+    ],
+    [
+     "blanche",
+     "clinique"
+    ]
+   ],
+   "melange": "La vétérinaire soigne des chiens blancs dans une clinique blessée.",
+   "validé": false
+  },
+  {
+   "phrase": "Les astronomes passionnés observent des planètes brillantes grâce à une lunette géante.",
+   "exercice": 49,
+   "accords": [
+    [
+     "passionnés",
+     "astronomes"
+    ],
+    [
+     "brillantes",
+     "planètes"
+    ]
+   ],
+   "melange": "Les astronomes brillants observent des planètes passionnées grâce à une lunette géante.",
+   "validé": false
+  },
+  {
+   "phrase": "Les archéologues découvrent des statues antiques sous des couches de terre épaisses.",
+   "exercice": 49,
+   "accords": [
+    [
+     "antiques",
+     "statues"
+    ]
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Une vieille dame promène son petit chien noir.",
+   "ajout": true,
+   "accords": [
+    [
+     "vieille",
+     "dame"
+    ],
+    [
+     "petit",
+     "chien"
+    ],
+    [
+     "noir",
+     "chien"
+    ]
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "De beaux nuages blancs glissent dans le ciel bleu.",
+   "ajout": true,
+   "accords": [
+    [
+     "beaux",
+     "nuages"
+    ],
+    [
+     "blancs",
+     "nuages"
+    ],
+    [
+     "bleu",
+     "ciel"
+    ]
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Ma grand-mère prépare une tarte délicieuse avec des pommes douces.",
+   "ajout": true,
+   "accords": [
+    [
+     "délicieuse",
+     "tarte"
+    ],
+    [
+     "douces",
+     "pommes"
+    ]
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le nouvel élève porte une longue écharpe rousse.",
+   "ajout": true,
+   "accords": [
+    [
+     "nouvel",
+     "élève"
+    ],
+    [
+     "longue",
+     "écharpe"
+    ],
+    [
+     "rousse",
+     "écharpe"
+    ]
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les feuilles sèches craquent sous nos pas.",
+   "ajout": true,
+   "accords": [
+    [
+     "sèches",
+     "feuilles"
+    ]
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Nous avons acheté des chaussures neuves et un manteau chaud.",
+   "ajout": true,
+   "accords": [
+    [
+     "neuves",
+     "chaussures"
+    ],
+    [
+     "chaud",
+     "manteau"
+    ]
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Cette fille gentille aide ses camarades inquiets.",
+   "ajout": true,
+   "accords": [
+    [
+     "gentille",
+     "fille"
+    ],
+    [
+     "inquiets",
+     "camarades"
+    ]
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Un bel arbre pousse au milieu de la/DA prairie fleurie.",
+   "ajout": true,
+   "accords": [
+    [
+     "bel",
+     "arbre"
+    ],
+    [
+     "fleurie",
+     "prairie"
+    ]
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les sportives courageuses terminent la/DA dernière course.",
+   "ajout": true,
+   "accords": [
+    [
+     "courageuses",
+     "sportives"
+    ],
+    [
+     "dernière",
+     "course"
+    ]
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les vieux murs du château abritent des chouettes blanches.",
+   "ajout": true,
+   "accords": [
+    [
+     "vieux",
+     "murs"
+    ],
+    [
+     "blanches",
+     "chouettes"
+    ]
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "J'ai lu une histoire mystérieuse dans un livre ancien.",
+   "ajout": true,
+   "accords": [
+    [
+     "mystérieuse",
+     "histoire"
+    ],
+    [
+     "ancien",
+     "livre"
+    ]
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "La/DA mer calme reflète un soleil brillant.",
+   "ajout": true,
+   "accords": [
+    [
+     "calme",
+     "mer"
+    ],
+    [
+     "brillant",
+     "soleil"
+    ]
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les petites filles portent des robes légères.",
+   "ajout": true,
+   "accords": [
+    [
+     "petites",
+     "filles"
+    ],
+    [
+     "légères",
+     "robes"
+    ]
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Un chat curieux observe une souris peureuse.",
+   "ajout": true,
+   "accords": [
+    [
+     "curieux",
+     "chat"
+    ],
+    [
+     "peureuse",
+     "souris"
+    ]
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Nous traversons une forêt sombre par un chemin étroit.",
+   "ajout": true,
+   "accords": [
+    [
+     "sombre",
+     "forêt"
+    ],
+    [
+     "étroit",
+     "chemin"
+    ]
+   ],
+   "validé": false
+  }
+ ]
+}

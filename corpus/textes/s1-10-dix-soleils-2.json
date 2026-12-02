@@ -1,0 +1,101 @@
+{
+ "id": "dix-soleils-2",
+ "titre": "Les dix soleils (2)",
+ "auteur": "Guillaume Olive",
+ "oeuvre": "La déesse Niwa (contes chinois)",
+ "editeur": "Syros",
+ "annee": 2002,
+ "serie": "Série 1 · Livret B · n° 10",
+ "temps": "passé simple et imparfait",
+ "droits": "protégé",
+ "validé": false,
+ "phrases": [
+  {
+   "phrase": "[Sous l'/DA effet [des/DA rayons [décuplés]EPI [des/DA soleils]CDN]CDN]CC, [les/DA plantes]Sf moururent{mourir|3p|ps}, [les/DA fleurs]Sf se fanèrent{se faner|3p|ps} et [les/DA fleuves]S tarirent{tarir|3p|ps}.",
+   "validé": false,
+   "fonctions": true
+  },
+  {
+   "phrase": "[Les/DA humains]S étouffèrent{étouffer|3p|ps} et ne purent{pouvoir|3p|ps} supporter la/DA terrible fournaise émise par dix/DNU soleils à la/DA fois ; [ils]S s'abritèrent{s'abriter|3p|ps} à l'/DA intérieur des/DA grottes, tandis que [la/DA terre]Sf se craquelait{se craqueler|3s|imp}.",
+   "validé": false
+  },
+  {
+   "phrase": "[Les/DA soleils]S continuaient{continuer|3p|imp} à folâtrer dans le/DA ciel, et pendant ce/DDE temps [l'/DA humanité tout entière]Sf était{être|3s|imp} menacée par la/DA sécheresse.",
+   "validé": false
+  },
+  {
+   "phrase": "[L'/DA Empereur]S donna{donner|3s|ps} [à Yi]COI [un/DI arc [rouge]EPI [magnifique]EPI et un/DI carquois [de flèches [magiques]EPI toutes blanches]CDN]COD, et [il]S lui répéta{répéter|3s|ps} [à maintes reprises]CCT :",
+   "validé": false
+  },
+  {
+   "phrase": "Après avoir reçu les/DA ordres de l'/DA Empereur, [Yi et son/DPO épouse]S se mirent{se mettre|3p|ps} aussitôt/ADV en route.",
+   "validé": false,
+   "adverbe": {
+    "mot": "aussitôt",
+    "complète": "mirent"
+   }
+  },
+  {
+   "phrase": "[Yi]S tira{tirer|3s|ps} [lentement/ADV]CCM [une/DI flèche [blanche]EPI]COD [de son/DPO carquois]CCL, la/PRP plaça{placer|3s|ps} [sur son/DPO [grand]EPI arc [rouge]EPI]CCL et visa{viser|3s|ps} [l'/DA? un des/DA soleils]COD.",
+   "validé": false,
+   "adverbe": {
+    "mot": "lentement",
+    "complète": "tira"
+   }
+  },
+  {
+   "phrase": "À cet/DDE instant, [le/DA ciel]S s'embrasa{s'embraser|3s|ps} et [une/DI boule/NOY de feu]Sf tomba{tomber|3s|ps}.",
+   "validé": false
+  },
+  {
+   "phrase": "[Au/DA cours [de sa/DPO chute]CDN]CCT, [elle]Sf se transforma{se transformer|3s|ps} en un/DI [immense]EPI corbeau [doré]EPI [à trois/DNU pattes]CDN.",
+   "validé": false
+  },
+  {
+   "phrase": "[Il]S fit{faire|3s|ps|x} moins chaud.",
+   "validé": false
+  },
+  {
+   "phrase": "[Ils]S acclamèrent{acclamer|3p|ps} Yi pour son/DPO adresse et l'/PRP encouragèrent{encourager|3p|ps} à abattre les/DA autres soleils :",
+   "validé": false
+  },
+  {
+   "phrase": "– Bravo ! Sauve{sauver|2s|imper}-nous du/DA malheur et ne les/PRP laisse{laisser|2s|imper} pas s'échapper !",
+   "validé": false
+  },
+  {
+   "phrase": "[Yi]S banda{bander|3s|ps} son/DPO arc et visa{viser|3s|ps} une/DI nouvelle fois.",
+   "validé": false
+  },
+  {
+   "phrase": "[À cet/DDE instant]CCT, [les/DA neuf/DNU soleils restants]S comprirent{comprendre|3p|ps} [la/DA situation]COD et prirent{prendre|3p|ps} [la/DA fuite]COD [de part et d'autre du/DA firmament]CCL.",
+   "validé": false,
+   "fonctions": true
+  },
+  {
+   "phrase": "[Les/DA flèches]Sf s'envolèrent{s'envoler|3p|ps} [les/DA unes après les/DA autres]CCM [de la/DA corde [de l'/DA arc]CDN]CCL.",
+   "validé": false,
+   "fonctions": true
+  },
+  {
+   "phrase": "Finalement/ADV, [Yi]S atteignit{atteindre|3s|ps} neuf/DNU soleils.",
+   "validé": false
+  },
+  {
+   "phrase": "[L'/DA astre rescapé]S s'enfuit{s'enfuir|3s|ps} pour trouver refuge à Tanggu, où [il]S resta{rester|3s|ps} caché pendant trois/DNU jours durant lesquels [une/DI pluie bienfaisante]Sf rafraîchit{rafraîchir|3s|ps} la/DA Terre.",
+   "validé": false
+  },
+  {
+   "phrase": "[Il]S reprit{reprendre|3s|ps} ensuite/ADV place dans le/DA char céleste et, depuis cette/DDE époque, chaque/DIND matin au/DA premier chant du/DA coq de jade, [il]S se lève{se lever|3s} pour éclairer la/DA Terre.",
+   "validé": false,
+   "adverbe": {
+    "mot": "ensuite",
+    "complète": "reprit"
+   }
+  },
+  {
+   "phrase": "Peu à peu, [la/DA vie]Sf reprit{reprendre|3s|ps} place [sur Terre]CCL, [l'/DA herbe [verte]EPI]Sf repoussa{repousser|3s|ps} [dans les/DA champs]CCL, [les/DA fleurs]Sf s'épanouirent{s'épanouir|3p|ps} de nouveau [sur les/DA rives [des/DA ruisseaux]CDN]CCL, et [les/DA hommes]S retrouvèrent{retrouver|3p|ps} [une/DI vie [heureuse]EPI]COD.",
+   "validé": false
+  }
+ ]
+}

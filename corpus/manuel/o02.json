@@ -1,0 +1,310 @@
+{
+ "id": "ortho-02",
+ "titre": "Cahier d'orthographe · 02 · Je distingue des mots qui se ressemblent",
+ "type": "manuel",
+ "auteur": "",
+ "oeuvre": "Dans mon cahier ! CM2 – Orthographe",
+ "editeur": "",
+ "annee": "",
+ "serie": "Notion 02",
+ "consigne": "Recopie le texte en choisissant le mot qui convient.",
+ "droits": "autorisé",
+ "validé": false,
+ "phrases": [
+  {
+   "phrase": "Ce matin, Paul a oublié son cartable.",
+   "exercice": 20,
+   "validé": false
+  },
+  {
+   "phrase": "Il est arrivé en retard.",
+   "exercice": 20,
+   "validé": false
+  },
+  {
+   "phrase": "Heureusement, ses camarades ont retrouvé son cahier et son livre près du portail.",
+   "exercice": 20,
+   "validé": false
+  },
+  {
+   "phrase": "Emma prépare un gâteau ou une tarte.",
+   "exercice": 21,
+   "validé": false
+  },
+  {
+   "phrase": "Finalement, elle choisit la/DA tarte, mais elle ajoute aussi quelques fraises.",
+   "exercice": 21,
+   "validé": false
+  },
+  {
+   "phrase": "Tous les invités sont ravis et la/PRP félicitent.",
+   "exercice": 21,
+   "validé": false
+  },
+  {
+   "phrase": "Les élèves ont terminé leur/DPO travail et rangé leurs affaires.",
+   "exercice": 22,
+   "validé": false
+  },
+  {
+   "phrase": "La/DA maîtresse a distribué les cahiers, mais certains élèves veulent encore corriger une réponse.",
+   "exercice": 22,
+   "validé": false
+  },
+  {
+   "phrase": "Quel magnifique paysage !",
+   "exercice": 23,
+   "validé": false
+  },
+  {
+   "phrase": "Les randonneurs admirent leurs montagnes préférées.",
+   "exercice": 23,
+   "validé": false
+  },
+  {
+   "phrase": "Quels souvenirs garderont-ils de cette journée et de cette randonnée ?",
+   "exercice": 23,
+   "validé": false
+  },
+  {
+   "phrase": "Les musiciens accordent leurs instruments avant le concert.",
+   "exercice": 24,
+   "validé": false
+  },
+  {
+   "phrase": "Quelle émotion lorsque le chef d'orchestre est arrivé !",
+   "exercice": 24,
+   "validé": false
+  },
+  {
+   "phrase": "Les spectateurs ont applaudi dès les premières notes.",
+   "exercice": 24,
+   "validé": false
+  },
+  {
+   "phrase": "Lucas a retrouvé son ballon, mais ses chaussures sont encore couvertes de boue.",
+   "exercice": 25,
+   "validé": false
+  },
+  {
+   "phrase": "Ses amis ont beaucoup ri et sont rentrés très tard.",
+   "exercice": 25,
+   "validé": false
+  },
+  {
+   "phrase": "Les explorateurs observent leurs cartes avant de repartir.",
+   "exercice": 26,
+   "validé": false
+  },
+  {
+   "phrase": "Quels chemins choisiront-ils ?",
+   "exercice": 26,
+   "validé": false
+  },
+  {
+   "phrase": "Personne n'a encore trouvé le meilleur passage, mais chacun garde confiance et reste très attentif.",
+   "exercice": 26,
+   "validé": false
+  },
+  {
+   "phrase": "Les scientifiques ont installé leur/DPO matériel près du volcan.",
+   "exercice": 27,
+   "validé": false
+  },
+  {
+   "phrase": "Quelle surprise lorsqu'ils ont aperçu une nouvelle fissure !",
+   "exercice": 27,
+   "validé": false
+  },
+  {
+   "phrase": "Quelles mesures prendront-ils et quand partiront-ils ?",
+   "exercice": 27,
+   "validé": false
+  },
+  {
+   "phrase": "Le capitaine a consulté la/DA carte et est resté très calme.",
+   "exercice": 28,
+   "validé": false
+  },
+  {
+   "phrase": "Quelles décisions prendra-t-il ?",
+   "exercice": 28,
+   "validé": false
+  },
+  {
+   "phrase": "Les marins rangent leurs cordages, mais certains surveillent encore les nuages.",
+   "exercice": 28,
+   "validé": false
+  },
+  {
+   "phrase": "Les astronomes ont observé une pluie d'étoiles filantes.",
+   "exercice": 29,
+   "validé": false
+  },
+  {
+   "phrase": "Quel spectacle extraordinaire !",
+   "exercice": 29,
+   "validé": false
+  },
+  {
+   "phrase": "Ils notent soigneusement leurs observations et comparent ensuite les résultats.",
+   "exercice": 29,
+   "validé": false
+  },
+  {
+   "phrase": "Quelles découvertes feront-ils demain ? Où iront-ils poursuivre leurs recherches ?",
+   "exercice": 29,
+   "validé": false
+  },
+  {
+   "phrase": "Mes cousins sont arrivés hier soir.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Son chien et son chat sont inséparables.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "On a gagné le match !",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Les enfants ont construit une cabane dans le jardin.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "On entend les oiseaux qui chantent.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Tu es en retard, mais tu es enfin là !",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Mes parents leur/PRP ont offert un livre.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "La/DA maîtresse leur/PRP explique la/DA règle du jeu.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Les élèves rangent leurs cahiers dans le placard.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Le ciel est gris et le vent est froid.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Mon oncle est pilote et ma tante est médecin.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Où sont mes lunettes ? Je les avais posées sur la/DA table.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Elle a pris son parapluie, mais il ne pleut pas.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Ils ont faim, mais le repas n'est pas prêt.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Quelle belle journée !",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Quels livres as-tu choisis ?",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Quelles chansons préfères-tu ?",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Quel est ton plat préféré ?",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Les voisins sont partis en vacances : on leur/PRP garde leur/DPO chat.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Tu es sûr que c'est son cahier ?",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Ce sont mes crayons, mais tu peux les emprunter.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "On ne sait pas où ils sont allés.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Les deux sœurs ont le même manteau et la/DA même écharpe.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Mon frère est grand, mais il a peur du noir.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Mes amis m'ont prêté leurs vélos pour la/DA promenade.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Mon grand-père est né dans un petit village et il y vit toujours.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Les pompiers sont arrivés très vite et ont éteint le feu.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "On ira au parc si tu es d'accord.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Les enfants ont retrouvé leur/DPO chien, mais leur/DPO chat est encore perdu.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Quel bruit ! Les ouvriers ont commencé les travaux.",
+   "ajout": true,
+   "validé": false
+  }
+ ]
+}

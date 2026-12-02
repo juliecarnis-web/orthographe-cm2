@@ -1,0 +1,120 @@
+{
+ "id": "edl-03",
+ "titre": "Cahier d'étude de la langue · 03 · Les déterminants",
+ "type": "manuel",
+ "auteur": "",
+ "oeuvre": "Dans mon cahier ! CM2 – Étude de la langue",
+ "editeur": "",
+ "annee": "",
+ "serie": "Notion 03",
+ "consigne": "Ajoute les déterminants qui manquent dans le texte, indique leur catégorie entre parenthèses.",
+ "droits": "autorisé",
+ "validé": false,
+ "phrases": [
+  {
+   "phrase": "En ouvrant la/DA vieille malle du/DA grenier, [Lina]Sf découvrit{découvrir|3s|ps} un/DI étrange carnet.",
+   "exercice": 30,
+   "validé": false
+  },
+  {
+   "phrase": "Sur la/DA première page, [un/DI mystérieux message]S annonçait{annoncer|3s|imp} : « Suis{suivre|2s|imper} ce/DDE chemin jusqu'à la/DA grande horloge. »",
+   "exercice": 30,
+   "validé": false
+  },
+  {
+   "phrase": "Sans hésiter, [elle]Sf glissa{glisser|3s|ps} le/DA carnet dans sa/DPO poche.",
+   "exercice": 30,
+   "validé": false
+  },
+  {
+   "phrase": "En traversant la/DA forêt, [Hugo]S aperçut{apercevoir|3s|ps} un/DI petit renard près d'un/DI ancien chêne.",
+   "exercice": 31,
+   "validé": false
+  },
+  {
+   "phrase": "Sans faire de/DI bruit, [il]S sortit{sortir|3s|ps} son/DPO appareil photo de son/DPO sac pour immortaliser la/DA scène.",
+   "exercice": 31,
+   "validé": false
+  },
+  {
+   "phrase": "Avant le/DA lever du/DA soleil, [les/DA pêcheurs]S installèrent{installer|3p|ps} leurs/DPO filets sur la/DA rive du/DA lac.",
+   "exercice": 32,
+   "validé": false
+  },
+  {
+   "phrase": "Quelques/DIND minutes plus tard, [les/DA premiers poissons]S frétillaient{frétiller|3p|imp} déjà dans leur/DPO embarcation.",
+   "exercice": 32,
+   "validé": false
+  },
+  {
+   "phrase": "En entrant dans la/DA bibliothèque, [Emma]Sf choisit{choisir|3s|ps} un/DI documentaire sur les/DA volcans.",
+   "exercice": 33,
+   "validé": false
+  },
+  {
+   "phrase": "[Elle]Sf lut{lire|3s|ps} les/DA premiers chapitres avec attention puis rangea{ranger|3s|ps} l'/DA ouvrage dans son/DPO cartable avant de rentrer chez elle.",
+   "exercice": 33,
+   "validé": false
+  },
+  {
+   "phrase": "Pendant la/DA visite du/DA château, [le/DA guide]S raconta{raconter|3s|ps} une/DI incroyable légende.",
+   "exercice": 34,
+   "validé": false
+  },
+  {
+   "phrase": "À la/DA fin du/DA parcours, [il]S invita{inviter|3s|ps} les/DA visiteurs à découvrir une/DI salle secrète située sous la/DA vieille tour.",
+   "exercice": 34,
+   "validé": false
+  },
+  {
+   "phrase": "Pour préparer l'/DA expérience, [les/DA élèves]S versèrent{verser|3p|ps} de/DPA l'/DPA eau dans un/DI grand bécher.",
+   "exercice": 35,
+   "validé": false
+  },
+  {
+   "phrase": "Ensuite, [ils]S ajoutèrent{ajouter|3p|ps} une/DI pincée de sel avant de mélanger la/DA solution avec précaution.",
+   "exercice": 35,
+   "validé": false
+  },
+  {
+   "phrase": "Au/DA fond de la/DA grotte, [Lina]Sf remarqua{remarquer|3s|ps} un/DI étrange dessin gravé sur la/DA paroi.",
+   "exercice": 36,
+   "validé": false
+  },
+  {
+   "phrase": "[Elle]Sf prit{prendre|3s|ps} sa/DPO lampe de poche et observa{observer|3s|ps} les/DA détails avec beaucoup d'attention.",
+   "exercice": 36,
+   "validé": false
+  },
+  {
+   "phrase": "Durant la/DA randonnée, [les/DA enfants]S franchirent{franchir|3p|ps} un/DI pont suspendu [qui]S dominait{dominer|3s|imp|rel} la/DA rivière.",
+   "exercice": 37,
+   "validé": false
+  },
+  {
+   "phrase": "Arrivés au/DA sommet, [ils]S admirèrent{admirer|3p|ps} un/DI magnifique panorama tout en partageant leur/DPO pique-nique.",
+   "exercice": 37,
+   "validé": false
+  },
+  {
+   "phrase": "En feuilletant un/DI vieil album, [Paul]S retrouva{retrouver|3s|ps} une/DI photographie de ses/DPO grands-parents.",
+   "exercice": 38,
+   "validé": false
+  },
+  {
+   "phrase": "[Il]S montra{montrer|3s|ps} ce/DDE souvenir à sa/DPO sœur, [qui]Sf reconnut{reconnaître|3s|ps|rel} immédiatement la/DA maison familiale.",
+   "exercice": 38,
+   "validé": false
+  },
+  {
+   "phrase": "Avant de commencer le/DA tournoi, [l'/DA arbitre]S rappela{rappeler|3s|ps} les/DA règles du/DA jeu aux/DA participants.",
+   "exercice": 39,
+   "validé": false
+  },
+  {
+   "phrase": "[Chacun]S prit{prendre|3s|ps} sa/DPO place en silence tandis que [les/DA équipes]Sf attendaient{attendre|3p|imp} le/DA signal du/DA départ.",
+   "exercice": 39,
+   "validé": false
+  }
+ ]
+}

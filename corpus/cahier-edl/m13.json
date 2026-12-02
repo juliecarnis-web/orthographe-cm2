@@ -1,0 +1,115 @@
+{
+ "id": "edl-13",
+ "titre": "Cahier d'étude de la langue · 13 · Épithète ou attribut",
+ "type": "manuel",
+ "auteur": "",
+ "oeuvre": "Dans mon cahier ! CM2 – Étude de la langue",
+ "editeur": "",
+ "annee": "",
+ "serie": "Notion 13",
+ "consigne": "Complète le nom avec un adjectif épithète, puis écris une phrase où l'adjectif est attribut du sujet.",
+ "droits": "autorisé",
+ "validé": false,
+ "phrases": [
+  {
+   "phrase": "[L'[ancien]EPI pont]S traverse{traverser|3s} la/DA rivière.",
+   "exercice": 130,
+   "validé": false
+  },
+  {
+   "phrase": "[Le pont]S est{être|3s} [solide]ATT.",
+   "exercice": 130,
+   "validé": false
+  },
+  {
+   "phrase": "[L'[étroit]EPI chemin]S traverse{traverser|3s} la/DA forêt.",
+   "exercice": 131,
+   "validé": false
+  },
+  {
+   "phrase": "[Le chemin]S est{être|3s} [escarpé]ATT.",
+   "exercice": 131,
+   "validé": false
+  },
+  {
+   "phrase": "[La/DA [vieille]EPI maison]Sf domine{dominer|3s} la/DA vallée.",
+   "exercice": 132,
+   "validé": false
+  },
+  {
+   "phrase": "[La/DA maison]Sf est{être|3s} [isolée]ATT.",
+   "exercice": 132,
+   "validé": false
+  },
+  {
+   "phrase": "[Le chien [fidèle]EPI]S accompagne{accompagner|3s} son maître.",
+   "exercice": 133,
+   "validé": false
+  },
+  {
+   "phrase": "[Le chien]S est{être|3s} [courageux]ATT.",
+   "exercice": 133,
+   "validé": false
+  },
+  {
+   "phrase": "[Le jardin [fleuri]EPI]S attire{attirer|3s} de nombreux visiteurs.",
+   "exercice": 134,
+   "validé": false
+  },
+  {
+   "phrase": "[Le jardin]S est{être|3s} [magnifique]ATT.",
+   "exercice": 134,
+   "validé": false
+  },
+  {
+   "phrase": "[Le [puissant]EPI bateau]S quitte{quitter|3s} lentement le port.",
+   "exercice": 135,
+   "validé": false
+  },
+  {
+   "phrase": "[Le bateau]S est{être|3s} [rapide]ATT.",
+   "exercice": 135,
+   "validé": false
+  },
+  {
+   "phrase": "[Le livre [mystérieux]EPI]S passionne{passionner|3s} les lecteurs.",
+   "exercice": 136,
+   "validé": false
+  },
+  {
+   "phrase": "[Le livre]S est{être|3s} [captivant]ATT.",
+   "exercice": 136,
+   "validé": false
+  },
+  {
+   "phrase": "[Le château [médiéval]EPI]S domine{dominer|3s} la/DA colline.",
+   "exercice": 137,
+   "validé": false
+  },
+  {
+   "phrase": "[Le château]S est{être|3s} [majestueux]ATT.",
+   "exercice": 137,
+   "validé": false
+  },
+  {
+   "phrase": "[La/DA rivière [sinueuse]EPI]Sf serpente{serpenter|3s} dans la/DA vallée.",
+   "exercice": 138,
+   "validé": false
+  },
+  {
+   "phrase": "[La/DA rivière]Sf est{être|3s} [limpide]ATT.",
+   "exercice": 138,
+   "validé": false
+  },
+  {
+   "phrase": "[Le sportif [déterminé]EPI]S franchit{franchir|3s} la/DA ligne d'arrivée.",
+   "exercice": 139,
+   "validé": false
+  },
+  {
+   "phrase": "[Le sportif]S est{être|3s} [victorieux]ATT.",
+   "exercice": 139,
+   "validé": false
+  }
+ ]
+}

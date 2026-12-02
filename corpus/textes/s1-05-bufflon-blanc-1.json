@@ -1,0 +1,127 @@
+{
+ "id": "bufflon-blanc-1",
+ "titre": "Le bufflon blanc (1)",
+ "auteur": "Fabienne Thiéry",
+ "oeuvre": "Le bufflon blanc",
+ "editeur": "Rue du monde",
+ "annee": 2008,
+ "serie": "Série 1 · Livret A · n° 5",
+ "temps": "présent",
+ "droits": "protégé",
+ "validé": false,
+ "phrases": [
+  {
+   "phrase": "[Dans cette/DDE [petite]EPI ferme au/DA bord [de la/DA rivière [des/DA Perles]CDN]CDN]CCL, [au/DA pied [du/DA mont Nanling]CDN]CCL, [on]S élève{élever|3s|sub} [des/DI buffles [noirs]EPI]COD.",
+   "validé": false,
+   "fonctions": true
+  },
+  {
+   "phrase": "Pourtant, [une/DI nuit [de [pleine]EPI lune]CDN]CCT, sous le/DA regard [effaré]EPI [des/DA habitants [du/DA village]CDN]CDN, [une/DI bufflonne/NOY [noire]EPI [de la/DA ferme [de Li]CDN]CDN]Sf met{mettre|3s} bas à un/DI bufflon [blanc]EPI.",
+   "validé": false
+  },
+  {
+   "phrase": "Museau, tête, corps, pattes, jusqu'au/DA bout [de sa/DPO queue]CDN, [l'/DA animal]S est{être|3s} [entièrement/ADV blanc/ADJ]ATT !",
+   "validé": false,
+   "adverbe": {
+    "mot": "entièrement",
+    "complète": "blanc"
+   }
+  },
+  {
+   "phrase": "[Le/DA [même/ADJ]EPI jour/N]CCT, [le/DA fermier/N [très/ADV inquiet/ADJ]EPI]S décide{décider|3s} d'/PREP aller/INF consulter/INF le/DA sage/N [qui/PRR]S vit{vivre|3s|rel} [près/PREP? du/DA Pic/NP [des/DA Cigognes/NP]CDN]CCL, [au/DA milieu/N [des/DA brumes/N]CDN]CCL.",
+   "validé": false,
+   "vers": {
+    "type": "genre",
+    "phrase": "Le même jour, la fermière très inquiète décide d'aller consulter le sage qui vit près du Pic des Cigognes, au milieu des brumes."
+   },
+   "adverbe": {
+    "mot": "très",
+    "complète": "inquiet"
+   }
+  },
+  {
+   "phrase": "[On]S raconte{raconter|3s} qu'[il]S sait{savoir|3s} voir les/DA étoiles en plein jour et le/DA soleil au/DA cœur de la/DA nuit.",
+   "validé": false
+  },
+  {
+   "phrase": "[Li]S marche{marcher|3s|sub} toute/DIND? une/DI journée et toute/DIND? une/DI nuit avant d'atteindre sa/DPO grotte.",
+   "validé": false
+  },
+  {
+   "phrase": "[Le/DA [vieux]EPI sage]S garde{garder|3s|sub} le/DA silence [un/DI [long]EPI moment]CCT.",
+   "validé": false
+  },
+  {
+   "phrase": "[Il]S laisse{laisser|3s} les/DA paroles de Li passer comme le/DA vent dans les/DA branches du/DA pin.",
+   "validé": false
+  },
+  {
+   "phrase": "[Il]S regarde{regarder|3s} au/DA loin et voit{voir|3s} d'[étranges]EPI nuages [gris]EPI s'amonceler sur l'/DA horizon.",
+   "validé": false
+  },
+  {
+   "phrase": "Puis, [il]S sourit{sourire|3s} et s'écrie{s'écrier|3s} :",
+   "validé": false
+  },
+  {
+   "phrase": "[Il]S remercie{remercier|3s} longuement/ADV le/DA [vieux]EPI sage puis s'empresse{s'empresser|3s} de reprendre sa/DPO route.",
+   "validé": false
+  },
+  {
+   "phrase": "[Le/DA lendemain matin]CCT, de retour à la/DA ferme, [Li]S annonce{annoncer|3s|sub} [à tout/DIND? le/DA village]COI que [le/DA bufflon [blanc]EPI]S est{être|3s} [un/DI [bon]EPI présage]ATT.",
+   "validé": false
+  },
+  {
+   "phrase": "Mais voilà que tout à coup [il]S se sent{se sentir|3s} faible, tellement/ADV faible, qu'[il]S ne peut{pouvoir|3s} plus rester debout.",
+   "validé": false
+  },
+  {
+   "phrase": "[Il]S s'allonge{s'allonger|3s} sur sa/DPO natte.",
+   "validé": false
+  },
+  {
+   "phrase": "[Sa/DPO femme, ses/DPO fils, sa/DPO fille, ses/DPO voisins]S l'/PRP interrogent{interroger|3p} : [ils]S veulent{vouloir|3p} comprendre ce/PRO [qui]S lui est{arriver|3s|aux} arrivé/PPA.",
+   "validé": false
+  },
+  {
+   "phrase": "Mais [Li]S ne leur/PRP répond{répondre|3s} pas.",
+   "validé": false
+  },
+  {
+   "phrase": "Sans/PREP plus/ADV attendre/INF, [Lu/NP]S, le/DA fils/N aîné/ADJ de/PREP Li/NP, se/PRP met{se mettre|3s} en/PREP marche/N [en/PREP direction/N [du/DA Pic/NP [des/DA Cigognes/NP]CDN]CDN]CCL.",
+   "validé": false,
+   "vers": {
+    "type": "genre",
+    "phrase": "Sans plus attendre, Lu, la fille aînée de Li, se met en marche en direction du Pic des Cigognes."
+   }
+  },
+  {
+   "phrase": "[Le/DA sage]S reste{rester|3s} immobile.",
+   "validé": false
+  },
+  {
+   "phrase": "[Il]S regarde{regarder|3s} l'/DA inquiétante brume [qui]S envahit{envahir|3s|rel} désormais/ADV le/DA Pic des/DA Cigognes, mais [il]S entend{entendre|3s} aussi le/DA rire de la/DA cascade [qui]S dévale{dévaler|3s|rel} la/DA pente.",
+   "validé": false,
+   "adverbe": {
+    "mot": "désormais",
+    "complète": "envahit"
+   }
+  },
+  {
+   "phrase": "De retour à la/DA ferme, [au/DA [petit]EPI matin]CCT, [Lu]S s'allonge{s'allonger|3s} [dans l'/DA herbe [fraîche]EPI [du/DA jardin]CDN]CCL.",
+   "validé": false
+  },
+  {
+   "phrase": "Très/ADV vite/ADV, [le/DA village]S s'éveille{s'éveiller|3s}.",
+   "validé": false
+  },
+  {
+   "phrase": "[Son/DPO père, sa/DPO mère, les/DA voisins]S accourent{accourir|3p} pour connaître la/DA parole du/DA sage.",
+   "validé": false
+  },
+  {
+   "phrase": "[Ils]S réveillent{réveiller|3p|sub} Lu en le/DA secouant.",
+   "validé": false
+  }
+ ]
+}

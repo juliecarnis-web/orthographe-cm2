@@ -1,0 +1,96 @@
+{
+  "id": "coyote-soleil",
+  "titre": "Coyote et le soleil",
+  "auteur": "Hélène Fouré-Selter",
+  "oeuvre": "Contes et légendes des Indiens Peaux-Rouges",
+  "editeur": "Nathan",
+  "annee": 1966,
+  "serie": "Série 1 · Livret B · n° 17",
+  "temps": "imparfait et passé simple",
+  "droits": "protégé",
+  "validé": false,
+  "phrases": [
+    {
+      "phrase": "[Le/DA soleil]S n'y brillait{briller|3s|imp} jamais/ADV, et, parce qu'[il]S n'y avait{avoir|3s|x} pas de/DI? soleil, [on]S n'y trouvait{trouver|3s|imp} ni fleurs, ni fruits, ni chanson, ni gaieté : [tout]S y était{être|3s|imp} triste, morne et lent.",
+      "validé": false
+    },
+    {
+      "phrase": "[Il]S s'appelait{s'appeler|3s|imp} Coyote.",
+      "validé": false
+    },
+    {
+      "phrase": "Entraîné par la/DA chasse, [il]S s'aventura{s'aventurer|3s|ps} un/DI jour loin, très/ADV loin, et arriva{arriver|3s|ps} dans une/DI région [qui]Sf lui sembla{sembler|3s|ps|rel} merveilleuse.",
+      "validé": false
+    },
+    {
+      "phrase": "[Là]CCL, [le/DA soleil]S éclairait{éclairer|3s|imp} [la/DA Terre]COD [pendant le/DA jour]CCT, [la/DA lune]Sf brillait{briller|3s|imp} [pendant la/DA nuit]CCT.",
+      "validé": false,
+      "fonctions": true
+    },
+    {
+      "phrase": "[Ceux-ci]S chantaient{chanter|3p|imp} [dès l'/DA aube jusqu'au/DA crépuscule]CCT, et [les/DA enfants et les/DA femmes]S chantaient{chanter|3p|imp} aussi.",
+      "validé": false,
+      "fonctions": true
+    },
+    {
+      "phrase": "[Il]S reprit{reprendre|3s|ps} donc le/DA même chemin, traversa{traverser|3s|ps} les/DA montagnes, les/DA forêts, la/DA grande prairie.",
+      "validé": false
+    },
+    {
+      "phrase": "[Tout cela]S était{être|3s|imp} réel.",
+      "validé": false
+    },
+    {
+      "phrase": "[On]S le/PRP croyait{croire|3s|imp} un/DI? peu fou et [on]S commençait{commencer|3s|imp} à le/PRP tourner en ridicule.",
+      "validé": false
+    },
+    {
+      "phrase": "[Coyote]S, lui, ne pouvait{pouvoir|3s|imp} oublier.",
+      "validé": false
+    },
+    {
+      "phrase": "Pour la/DA troisième fois, [il]S quitta{quitter|3s|ps} ses/DPO montagnes.",
+      "validé": false
+    },
+    {
+      "phrase": "[La/DA squaw]Sf se baissa{se baisser|3s|ps}, ramassa{ramasser|3s|ps} la/DA branche et l'/PRP emporta{emporter|3s|ps}.",
+      "validé": false
+    },
+    {
+      "phrase": "[Tout]S était{être|3s|imp} tranquille.",
+      "validé": false
+    },
+    {
+      "phrase": "Bientôt/ADV [le/DA chef]S, fatigué par une/DI journée de chasse, s'endormit{s'endormir|3s|ps}.",
+      "validé": false
+    },
+    {
+      "phrase": "[Sa/DPO femme/N]Sf rentra{rentrer|3s|ps}, se/PRP coucha{se coucher|3s|ps} [à/PREP côté/N? de/PREP lui/PRP]CCL et/CCO s'/PRP endormit{s'endormir|3s|ps} à/PREP son/DPO tour/N.",
+      "validé": false,
+      "vers": {
+        "type": "genre",
+        "phrase": "Son mari rentra, se coucha à côté d'elle et s'endormit à son tour."
+      }
+    },
+    {
+      "phrase": "Mais [Coyote]S courait{courir|3s|imp} si vite/ADV que l'/DA [on]S finit{finir|3s|ps} par perdre sa/DPO trace.",
+      "validé": false
+    },
+    {
+      "phrase": "Revenu dans ses/DPO montagnes, [il]S montra{montrer|3s|ps} [le/DA soleil]COD [à ses/DPO amis et au/DA chef [de la/DA tribu]CDN]COI.",
+      "validé": false
+    },
+    {
+      "phrase": "— [Nous]S allons{aller|1p} le/PRP faire marcher haut dans le/DA ciel, afin que [toute/DIND? la/DA Terre]Sf puisse{pouvoir|3s|x} en profiter.",
+      "validé": false
+    },
+    {
+      "phrase": "Et [Coyote]S monta{monter|3s|ps} sur la/DA plus haute des/DA montagnes.",
+      "validé": false
+    },
+    {
+      "phrase": "[Il]S lança{lancer|3s|ps} [le/DA soleil]COD au-dessus des/DA nuages et lui ordonna{ordonner|3s|ps} de traverser le/DA ciel de l'/DA Est à l'/DA Ouest pendant le/DA jour.",
+      "validé": false
+    }
+  ]
+}

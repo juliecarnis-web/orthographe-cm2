@@ -1,0 +1,547 @@
+{
+ "id": "ortho-06",
+ "titre": "Cahier d'orthographe · 06 · Je choisis le participe passé ou l'infinitif",
+ "type": "manuel",
+ "auteur": "",
+ "oeuvre": "Dans mon cahier ! CM2 – Orthographe",
+ "editeur": "",
+ "annee": "",
+ "serie": "Notion 06",
+ "consigne": "Réécris en ajoutant la terminaison qui convient.",
+ "droits": "autorisé",
+ "validé": false,
+ "phrases": [
+  {
+   "phrase": "Papa nous laisse grimper dans le grand chêne.",
+   "exercice": 60,
+   "cibles": [
+    "grimper:INF:laisse"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "J'ai cassé mon crayon.",
+   "exercice": 60,
+   "cibles": [
+    "cassé:PP:ai"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Tu veux dessiner un château.",
+   "exercice": 60,
+   "cibles": [
+    "dessiner:INF:veux"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le ballon a éclaté.",
+   "exercice": 60,
+   "cibles": [
+    "éclaté:PP:a"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Nous allons chanter.",
+   "exercice": 60,
+   "cibles": [
+    "chanter:INF:allons"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Je vais retrouver mes lunettes.",
+   "exercice": 61,
+   "cibles": [
+    "retrouver:INF:vais"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le chien est rentré dans sa niche.",
+   "exercice": 61,
+   "cibles": [
+    "rentré:PPE:est"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Il faut fermer la/DA porte.",
+   "exercice": 61,
+   "cibles": [
+    "fermer:INF:faut"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Nous avons gagné le match.",
+   "exercice": 61,
+   "cibles": [
+    "gagné:PP:avons"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Vous aimez bricoler.",
+   "exercice": 61,
+   "cibles": [
+    "bricoler:INF:aimez"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les élèves ont copié la/DA leçon.",
+   "exercice": 62,
+   "cibles": [
+    "copié:PP:ont"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Tu peux traverser la/DA rue maintenant.",
+   "exercice": 62,
+   "cibles": [
+    "traverser:INF:peux"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "La/DA voiture est garée devant la/DA maison.",
+   "exercice": 62,
+   "cibles": [
+    "garée:PPE:est"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Nous allons préparer le repas.",
+   "exercice": 62,
+   "cibles": [
+    "préparer:INF:allons"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "J'ai oublié mon cahier.",
+   "exercice": 62,
+   "cibles": [
+    "oublié:PP:ai"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les pompiers sont arrivés rapidement.",
+   "exercice": 63,
+   "cibles": [
+    "arrivés:PPE:sont"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Il faut penser à arroser les fleurs.",
+   "exercice": 63,
+   "cibles": [
+    "penser:INF:faut",
+    "arroser:INF:à"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Nous avons terminé notre travail.",
+   "exercice": 63,
+   "cibles": [
+    "terminé:PP:avons"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Tu viens chercher ton frère.",
+   "exercice": 63,
+   "cibles": [
+    "chercher:INF:viens"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les oiseaux sont retournés dans leur/DPO nid.",
+   "exercice": 63,
+   "cibles": [
+    "retournés:PPE:sont"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Avant de quitter la/DA classe, range ta table.",
+   "exercice": 64,
+   "cibles": [
+    "quitter:INF:de"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "J'ai retrouvé mes clés.",
+   "exercice": 64,
+   "cibles": [
+    "retrouvé:PP:ai"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Nous allons visiter le musée.",
+   "exercice": 64,
+   "cibles": [
+    "visiter:INF:allons"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le gâteau est brûlé.",
+   "exercice": 64,
+   "cibles": [
+    "brûlé:PPE:est"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Vous devez respecter les consignes.",
+   "exercice": 64,
+   "cibles": [
+    "respecter:INF:devez"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les élèves ont décidé de continuer leurs recherches.",
+   "exercice": 65,
+   "cibles": [
+    "décidé:PP:ont",
+    "continuer:INF:de"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Il faut économiser l'eau.",
+   "exercice": 65,
+   "cibles": [
+    "économiser:INF:faut"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le chat est resté sous le canapé.",
+   "exercice": 65,
+   "cibles": [
+    "resté:PPE:est"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Nous allons observer les étoiles.",
+   "exercice": 65,
+   "cibles": [
+    "observer:INF:allons"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "J'ai commencé mon exposé.",
+   "exercice": 65,
+   "cibles": [
+    "commencé:PP:ai"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les randonneurs sont rentrés avant la/DA nuit.",
+   "exercice": 66,
+   "cibles": [
+    "rentrés:PPE:sont"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Tu peux essayer encore.",
+   "exercice": 66,
+   "cibles": [
+    "essayer:INF:peux"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Nous avons oublié notre pique-nique.",
+   "exercice": 66,
+   "cibles": [
+    "oublié:PP:avons"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Il faut traverser le pont avec prudence.",
+   "exercice": 66,
+   "cibles": [
+    "traverser:INF:faut"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les portes sont restées ouvertes.",
+   "exercice": 66,
+   "cibles": [
+    "restées:PPE:sont"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les scientifiques ont commencé leurs expériences.",
+   "exercice": 67,
+   "cibles": [
+    "commencé:PP:ont"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Nous allons installer le matériel.",
+   "exercice": 67,
+   "cibles": [
+    "installer:INF:allons"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les fleurs sont fanées à cause de la/DA chaleur.",
+   "exercice": 67,
+   "cibles": [
+    "fanées:PPE:sont"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Il faut vérifier chaque réponse.",
+   "exercice": 67,
+   "cibles": [
+    "vérifier:INF:faut"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "J'ai aidé mon voisin.",
+   "exercice": 67,
+   "cibles": [
+    "aidé:PP:ai"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les marins sont retournés au port.",
+   "exercice": 68,
+   "cibles": [
+    "retournés:PPE:sont"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Tu viens chercher ton sac.",
+   "exercice": 68,
+   "cibles": [
+    "chercher:INF:viens"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Nous avons observé plusieurs oiseaux.",
+   "exercice": 68,
+   "cibles": [
+    "observé:PP:avons"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Il faudra préparer le spectacle.",
+   "exercice": 68,
+   "cibles": [
+    "préparer:INF:faudra"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les élèves ont terminé leur/DPO évaluation.",
+   "exercice": 68,
+   "cibles": [
+    "terminé:PP:ont"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les chercheurs ont décidé de poursuivre leurs travaux.",
+   "exercice": 69,
+   "cibles": [
+    "décidé:PP:ont"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les alpinistes sont arrivés au sommet.",
+   "exercice": 69,
+   "cibles": [
+    "arrivés:PPE:sont"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Nous allons comparer les résultats.",
+   "exercice": 69,
+   "cibles": [
+    "comparer:INF:allons"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Il faut sauvegarder tous les documents.",
+   "exercice": 69,
+   "cibles": [
+    "sauvegarder:INF:faut"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les élèves ont présenté leur/DPO exposé.",
+   "exercice": 69,
+   "cibles": [
+    "présenté:PP:ont"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Pour gagner la/DA course, Léa s'est entraînée tous les jours.",
+   "ajout": true,
+   "cibles": [
+    "gagner:INF:Pour",
+    "entraînée:PPE:est"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Sans hésiter, il a sauté dans l'eau.",
+   "ajout": true,
+   "cibles": [
+    "hésiter:INF:Sans",
+    "sauté:PP:a"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Elle a commencé à dessiner un cheval.",
+   "ajout": true,
+   "cibles": [
+    "commencé:PP:a",
+    "dessiner:INF:à"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Mes cousines sont arrivées hier soir.",
+   "ajout": true,
+   "cibles": [
+    "arrivées:PPE:sont"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Nous avons regardé les enfants jouer dans la/DA cour.",
+   "ajout": true,
+   "cibles": [
+    "regardé:PP:avons",
+    "jouer:INF:avons regardé"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le maître a demandé aux élèves de ranger leurs affaires.",
+   "ajout": true,
+   "cibles": [
+    "demandé:PP:a",
+    "ranger:INF:de"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Ma petite sœur est tombée en courant.",
+   "ajout": true,
+   "cibles": [
+    "tombée:PPE:est"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "J'aime écouter de la/DA musique.",
+   "ajout": true,
+   "cibles": [
+    "écouter:INF:aime"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Il a oublié de fermer la/DA fenêtre.",
+   "ajout": true,
+   "cibles": [
+    "oublié:PP:a",
+    "fermer:INF:de"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Il est allé chercher du pain.",
+   "ajout": true,
+   "cibles": [
+    "allé:PPE:est",
+    "chercher:INF:est allé"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les invités sont restés pour danser.",
+   "ajout": true,
+   "cibles": [
+    "restés:PPE:sont",
+    "danser:INF:pour"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Ma tante a acheté des fleurs pour décorer la/DA table.",
+   "ajout": true,
+   "cibles": [
+    "acheté:PP:a",
+    "décorer:INF:pour"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les vacances sont terminées : il faut rentrer.",
+   "ajout": true,
+   "cibles": [
+    "terminées:PPE:sont",
+    "rentrer:INF:faut"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Nous devons ranger la/DA classe avant de partir.",
+   "ajout": true,
+   "cibles": [
+    "ranger:INF:devons"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les feuilles sont tombées pendant la/DA nuit.",
+   "ajout": true,
+   "cibles": [
+    "tombées:PPE:sont"
+   ],
+   "validé": false
+  }
+ ]
+}

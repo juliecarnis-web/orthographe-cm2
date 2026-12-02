@@ -1,0 +1,115 @@
+{
+ "id": "edl-00",
+ "titre": "Cahier d'étude de la langue · 00 · Phrases affirmatives et négatives",
+ "type": "manuel",
+ "auteur": "",
+ "oeuvre": "Dans mon cahier ! CM2 – Étude de la langue",
+ "editeur": "",
+ "annee": "",
+ "serie": "Notion 00",
+ "consigne": "Lis ces phrases, indique leur forme (affirmative / négative), puis transpose-les dans l'autre forme.",
+ "droits": "autorisé",
+ "validé": false,
+ "phrases": [
+  {
+   "phrase": "Après plusieurs semaines d'entraînement, [les jeunes nageurs]S remportent{remporter|3p} enfin une victoire importante lors de la/DA compétition départementale.",
+   "exercice": 0,
+   "validé": false
+  },
+  {
+   "phrase": "Malgré les explications du guide, [les visiteurs]S ne remarquent{remarquer|3p} pas les petits détails gravés sur les pierres du monument ancien.",
+   "exercice": 0,
+   "validé": false
+  },
+  {
+   "phrase": "Depuis plusieurs semaines, [les élèves]S préparent{préparer|3p} soigneusement leur/DPO spectacle de fin d'année et [ils]S répètent{répéter|3p} chaque scène avec beaucoup d'application.",
+   "exercice": 1,
+   "validé": false
+  },
+  {
+   "phrase": "Malgré les nombreuses explications du professeur, [certains élèves]S ne comprennent{comprendre|3p} pas encore la/DA consigne et [ils]S ne commencent{commencer|3p} pas leur/DPO travail.",
+   "exercice": 1,
+   "validé": false
+  },
+  {
+   "phrase": "[Le gardien]S ouvre{ouvrir|3s} les portes du château dès le lever du soleil, puis [les premiers visiteurs]S découvrent{découvrir|3p} les anciennes salles du monument.",
+   "exercice": 2,
+   "validé": false
+  },
+  {
+   "phrase": "[Les randonneurs]S ne suivent{suivre|3p} pas le sentier balisé et [ils]S ne retrouvent{retrouver|3p} pas facilement leur/DPO point de départ.",
+   "exercice": 2,
+   "validé": false
+  },
+  {
+   "phrase": "[Les scientifiques]S observent{observer|3p} les étoiles avec un puissant télescope et [ils]S notent{noter|3p} leurs découvertes dans un carnet.",
+   "exercice": 3,
+   "validé": false
+  },
+  {
+   "phrase": "Malgré le vent violent, [les marins]S ne renoncent{renoncer|3p} pas à leur/DPO expédition, mais [ils]S ne s'éloignent{s'éloigner|3p} jamais des côtes.",
+   "exercice": 3,
+   "validé": false
+  },
+  {
+   "phrase": "Chaque mercredi, [la/DA bibliothécaire]Sf accueille{accueillir|3s} les enfants avec le sourire et [elle]Sf leur/PRP conseille{conseiller|3s} des romans adaptés à leur/DPO âge.",
+   "exercice": 4,
+   "validé": false
+  },
+  {
+   "phrase": "[Les visiteurs]S ne photographient{photographier|3p} pas les œuvres du musée et [ils]S ne franchissent{franchir|3p} jamais les barrières de sécurité.",
+   "exercice": 4,
+   "validé": false
+  },
+  {
+   "phrase": "[Les bénévoles]S ramassent{ramasser|3p} les déchets sur la/DA plage, puis [ils]S trient{trier|3p} soigneusement les matériaux recyclables.",
+   "exercice": 5,
+   "validé": false
+  },
+  {
+   "phrase": "[Les automobilistes]S ne respectent{respecter|3p} pas toujours les limitations de vitesse et [ils]S ne ralentissent{ralentir|3p} pas à l'approche des passages piétons.",
+   "exercice": 5,
+   "validé": false
+  },
+  {
+   "phrase": "Pendant la/DA visite, [le guide]S raconte{raconter|3s} l'histoire du monument et [il]S répond{répondre|3s} avec précision aux questions des touristes.",
+   "exercice": 6,
+   "validé": false
+  },
+  {
+   "phrase": "[Les élèves]S n'oublient{oublier|3p} jamais leur/DPO matériel de géométrie et [ils]S ne rendent{rendre|3p} pas leurs exercices en retard.",
+   "exercice": 6,
+   "validé": false
+  },
+  {
+   "phrase": "[Les jeunes musiciens]S accordent{accorder|3p} leurs instruments avant le concert, puis [ils]S interprètent{interpréter|3p} les morceaux avec beaucoup d'assurance.",
+   "exercice": 7,
+   "validé": false
+  },
+  {
+   "phrase": "[Les pompiers]S ne quittent{quitter|3p} pas immédiatement les lieux et [ils]S ne baissent{baisser|3p} jamais leur/DPO vigilance tant que [le danger]S existe{exister|3s}.",
+   "exercice": 7,
+   "validé": false
+  },
+  {
+   "phrase": "[Les archéologues]S dégagent{dégager|3p} délicatement les vestiges anciens et [ils]S découvrent{découvrir|3p} peu à peu les fondations d'un ancien temple.",
+   "exercice": 8,
+   "validé": false
+  },
+  {
+   "phrase": "[Les élèves]S ne bavardent{bavarder|3p} plus pendant l'évaluation et [ils]S ne regardent{regarder|3p} jamais le travail de leurs voisins.",
+   "exercice": 8,
+   "validé": false
+  },
+  {
+   "phrase": "[Les habitants]S décorent{décorer|3p} les rues du village avant la/DA fête, puis [ils]S installent{installer|3p} les derniers stands sur la/DA place principale.",
+   "exercice": 9,
+   "validé": false
+  },
+  {
+   "phrase": "Malgré les nuages menaçants, [les organisateurs]S n'annulent{annuler|3p} pas la/DA compétition et [ils]S ne modifient{modifier|3p} pas le programme prévu.",
+   "exercice": 9,
+   "validé": false
+  }
+ ]
+}

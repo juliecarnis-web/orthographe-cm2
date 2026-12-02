@@ -1,0 +1,263 @@
+{
+ "id": "ortho-11",
+ "titre": "Cahier d'orthographe · 11 · Je maîtrise les pluriels particuliers",
+ "type": "manuel",
+ "auteur": "",
+ "oeuvre": "Dans mon cahier ! CM2 – Orthographe",
+ "editeur": "",
+ "annee": "",
+ "serie": "Notion 11",
+ "consigne": "Dans ton cahier, transpose ces phrases au pluriel.",
+ "droits": "autorisé",
+ "validé": false,
+ "phrases": [
+  {
+   "phrase": "Les chevaux franchissent facilement les obstacles.",
+   "exercice": 110,
+   "pluriel": "Le cheval franchit facilement l'obstacle.",
+   "validé": false
+  },
+  {
+   "phrase": "Des bateaux quittent les ports au lever du soleil.",
+   "exercice": 110,
+   "pluriel": "Un bateau quitte le port au lever du soleil.",
+   "validé": false
+  },
+  {
+   "phrase": "Ces jeux amusent toutes les classes.",
+   "exercice": 110,
+   "pluriel": "Ce jeu amuse toute la/DA classe.",
+   "validé": false
+  },
+  {
+   "phrase": "Les animaux vivent dans ces réserves naturelles.",
+   "exercice": 111,
+   "pluriel": "L'animal vit dans cette réserve naturelle.",
+   "validé": false
+  },
+  {
+   "phrase": "Les châteaux dominent toutes les vallées.",
+   "exercice": 111,
+   "pluriel": "Le château domine toute la/DA vallée.",
+   "validé": false
+  },
+  {
+   "phrase": "Les feux réchauffent rapidement les pièces.",
+   "exercice": 111,
+   "pluriel": "Le feu réchauffe rapidement la/DA pièce.",
+   "validé": false
+  },
+  {
+   "phrase": "Les journaux annoncent de bonnes nouvelles.",
+   "exercice": 112,
+   "pluriel": "Le journal annonce une bonne nouvelle.",
+   "validé": false
+  },
+  {
+   "phrase": "Les rideaux cachent les fenêtres.",
+   "exercice": 112,
+   "pluriel": "Le rideau cache la/DA fenêtre.",
+   "validé": false
+  },
+  {
+   "phrase": "Les bijoux brillent sous les lumières.",
+   "exercice": 112,
+   "pluriel": "Le bijou brille sous la/DA lumière.",
+   "validé": false
+  },
+  {
+   "phrase": "Les canaux traversent les villages.",
+   "exercice": 113,
+   "pluriel": "Le canal traverse le village.",
+   "validé": false
+  },
+  {
+   "phrase": "Les cadeaux attendent leurs destinataires sous les sapins.",
+   "exercice": 113,
+   "pluriel": "Le cadeau attend son destinataire sous le sapin.",
+   "validé": false
+  },
+  {
+   "phrase": "Les genoux des sportifs sont protégés par des genouillères.",
+   "exercice": 113,
+   "pluriel": "Le genou du sportif est protégé par une genouillère.",
+   "validé": false
+  },
+  {
+   "phrase": "Les tuyaux traversent les jardins.",
+   "exercice": 114,
+   "pluriel": "Le tuyau traverse le jardin.",
+   "validé": false
+  },
+  {
+   "phrase": "Les noyaux tombent sur le sol.",
+   "exercice": 114,
+   "pluriel": "Le noyau tombe sur le sol.",
+   "validé": false
+  },
+  {
+   "phrase": "Les choux poussent dans les potagers.",
+   "exercice": 114,
+   "pluriel": "Le chou pousse dans le potager.",
+   "validé": false
+  },
+  {
+   "phrase": "Les bals attirent beaucoup de monde.",
+   "exercice": 115,
+   "pluriel": "Le bal attire beaucoup de monde.",
+   "validé": false
+  },
+  {
+   "phrase": "Les carnavals animent toutes les villes.",
+   "exercice": 115,
+   "pluriel": "Le carnaval anime toute la/DA ville.",
+   "validé": false
+  },
+  {
+   "phrase": "Les festivals commencent ce soir.",
+   "exercice": 115,
+   "pluriel": "Le festival commence ce soir.",
+   "validé": false
+  },
+  {
+   "phrase": "Les chevaux noirs franchissent facilement les rivières.",
+   "exercice": 116,
+   "pluriel": "Le cheval noir franchit facilement la/DA rivière.",
+   "validé": false
+  },
+  {
+   "phrase": "Les bateaux de pêche rentrent aux ports.",
+   "exercice": 116,
+   "pluriel": "Le bateau de pêche rentre au port.",
+   "validé": false
+  },
+  {
+   "phrase": "Les jeux de cartes amusent les enfants.",
+   "exercice": 116,
+   "pluriel": "Le jeu de cartes amuse les enfants.",
+   "validé": false
+  },
+  {
+   "phrase": "Les animaux sauvages traversent discrètement les forêts.",
+   "exercice": 117,
+   "pluriel": "L'animal sauvage traverse discrètement la/DA forêt.",
+   "validé": false
+  },
+  {
+   "phrase": "Les châteaux médiévaux dominent encore les villages.",
+   "exercice": 117,
+   "pluriel": "Le château médiéval domine encore le village.",
+   "validé": false
+  },
+  {
+   "phrase": "Les bijoux anciens appartiennent aux musées.",
+   "exercice": 117,
+   "pluriel": "Le bijou ancien appartient au musée.",
+   "validé": false
+  },
+  {
+   "phrase": "Les chevaux des centres équestres sautent les obstacles avec aisance.",
+   "exercice": 118,
+   "pluriel": "Le cheval du centre équestre saute les obstacles avec aisance.",
+   "validé": false
+  },
+  {
+   "phrase": "Les journaux locaux racontent des faits divers étonnants.",
+   "exercice": 118,
+   "pluriel": "Le journal local raconte un fait divers étonnant.",
+   "validé": false
+  },
+  {
+   "phrase": "Les feux de cheminée réchauffent toutes les maisons.",
+   "exercice": 118,
+   "pluriel": "Le feu de cheminée réchauffe toute la/DA maison.",
+   "validé": false
+  },
+  {
+   "phrase": "Les châteaux forts protègent encore les vieilles cités.",
+   "exercice": 119,
+   "pluriel": "Le château fort protège encore la/DA vieille cité.",
+   "validé": false
+  },
+  {
+   "phrase": "Les hiboux chassent la/DA nuit.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Mon petit frère ramasse des cailloux sur la/DA plage.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Le jardinier rebouche les trous de la/DA pelouse.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Le garagiste a changé les quatre pneus de la/DA voiture.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Les travaux de la/DA route sont enfin terminés.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Les vitraux de la/DA cathédrale brillent au soleil.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Mes neveux adorent les jeux de société.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Le chat ouvre grand les yeux dans le noir.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Les marins vérifient les gouvernails des bateaux.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Les landaus des bébés sont alignés devant la/DA crèche.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Les kangourous et les chacals vivent loin d'ici.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Au marché, j'ai acheté des choux et des poireaux.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Je me suis égratigné les genoux en tombant.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Ce récit donne beaucoup de détails sur les animaux de la/DA ferme.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Les clous et les verrous sont rangés dans l'atelier.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Les oiseaux construisent leurs nids dans les roseaux.",
+   "ajout": true,
+   "validé": false
+  }
+ ]
+}

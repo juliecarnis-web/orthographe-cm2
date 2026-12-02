@@ -1,0 +1,355 @@
+{
+ "id": "ortho-00",
+ "titre": "Cahier d'orthographe · 00 · à, là, où, voilà",
+ "type": "manuel",
+ "auteur": "",
+ "oeuvre": "Dans mon cahier ! CM2 – Orthographe",
+ "editeur": "",
+ "annee": "",
+ "serie": "Notion 00",
+ "consigne": "Recopie les phrases en choisissant le bon mot.",
+ "droits": "autorisé",
+ "validé": false,
+ "phrases": [
+  {
+   "phrase": "Léa a oublié son manteau à l'école.",
+   "exercice": 0,
+   "validé": false
+  },
+  {
+   "phrase": "Veux-tu du jus ou de l'eau ? Ou préfères-tu du lait ?",
+   "exercice": 0,
+   "validé": false
+  },
+  {
+   "phrase": "Regarde, voilà le chat qui dort sur la/DA chaise.",
+   "exercice": 0,
+   "validé": false
+  },
+  {
+   "phrase": "Hugo a posé son sac à l'entrée.",
+   "exercice": 1,
+   "validé": false
+  },
+  {
+   "phrase": "Prends-tu le train ou le bus pour rentrer ?",
+   "exercice": 1,
+   "validé": false
+  },
+  {
+   "phrase": "Voilà ton cahier ! Pose-le sur mon bureau.",
+   "exercice": 1,
+   "validé": false
+  },
+  {
+   "phrase": "Emma a répondu à la/DA maîtresse.",
+   "exercice": 2,
+   "validé": false
+  },
+  {
+   "phrase": "Préfères-tu jouer dehors ou rester à la/DA maison ?",
+   "exercice": 2,
+   "validé": false
+  },
+  {
+   "phrase": "Voilà une belle fleur ! Sens{sentir|2s|imper}-la/PRP doucement.",
+   "exercice": 2,
+   "validé": false
+  },
+  {
+   "phrase": "La/DA maîtresse a expliqué la/DA leçon à toute la/DA classe.",
+   "exercice": 3,
+   "validé": false
+  },
+  {
+   "phrase": "Iras-tu au cinéma ou au théâtre ?",
+   "exercice": 3,
+   "validé": false
+  },
+  {
+   "phrase": "Voilà une place libre ! Prends{prendre|2s|imper}-la/PRP vite.",
+   "exercice": 3,
+   "validé": false
+  },
+  {
+   "phrase": "Papa a acheté du pain à la/DA boulangerie.",
+   "exercice": 4,
+   "validé": false
+  },
+  {
+   "phrase": "Cherches-tu ton manteau ou ton bonnet ?",
+   "exercice": 4,
+   "validé": false
+  },
+  {
+   "phrase": "Voilà ta clé ! Range{ranger|2s|imper}-la/PRP dans le tiroir.",
+   "exercice": 4,
+   "validé": false
+  },
+  {
+   "phrase": "Mon frère a appris à nager cet été.",
+   "exercice": 5,
+   "validé": false
+  },
+  {
+   "phrase": "Viens-tu avec nous ou restes-tu ici ?",
+   "exercice": 5,
+   "validé": false
+  },
+  {
+   "phrase": "Voilà le ballon ! Lance-le à ton camarade.",
+   "exercice": 5,
+   "validé": false
+  },
+  {
+   "phrase": "Le facteur a distribué le courrier à huit heures.",
+   "exercice": 6,
+   "validé": false
+  },
+  {
+   "phrase": "Veux-tu une pomme ou une poire ?",
+   "exercice": 6,
+   "validé": false
+  },
+  {
+   "phrase": "Voilà la/DA voiture rouge ! Regarde{regarder|2s|imper}-la/PRP passer.",
+   "exercice": 6,
+   "validé": false
+  },
+  {
+   "phrase": "Mon chien a couru à toute vitesse.",
+   "exercice": 7,
+   "validé": false
+  },
+  {
+   "phrase": "Cherches-tu ton écharpe ou ton bonnet ?",
+   "exercice": 7,
+   "validé": false
+  },
+  {
+   "phrase": "Voilà le livre que tu voulais ! Range-le dans ton cartable.",
+   "exercice": 7,
+   "validé": false
+  },
+  {
+   "phrase": "Camille a participé à la/DA course de l'école.",
+   "exercice": 8,
+   "validé": false
+  },
+  {
+   "phrase": "Partons-nous aujourd'hui ou demain matin ?",
+   "exercice": 8,
+   "validé": false
+  },
+  {
+   "phrase": "Voilà la/DA réponse ! Écris{écrire|2s|imper}-la/PRP sur ta feuille.",
+   "exercice": 8,
+   "validé": false
+  },
+  {
+   "phrase": "Lucas a téléphoné à son grand-père.",
+   "exercice": 9,
+   "validé": false
+  },
+  {
+   "phrase": "Souhaites-tu du fromage ou du dessert ?",
+   "exercice": 9,
+   "validé": false
+  },
+  {
+   "phrase": "Voilà une bonne idée ! Note{noter|2s|imper}-la/PRP dans ton cahier.",
+   "exercice": 9,
+   "validé": false
+  },
+  {
+   "phrase": "Pose ton cartable là, près de la/DA porte.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Le chat dort là, sur le canapé.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Où as-tu rangé tes chaussures ?",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "La/DA ville où habite ma tante est au bord de la/DA mer.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Te souviens-tu du jour où nous avons vu la/DA mer ?",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Je ne sais pas où il a caché la/DA clé.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Mon frère a perdu sa casquette : papa l'a retrouvée dans le jardin.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Cette lettre, Léa l'a écrite à sa grand-mère.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Le gâteau ? Tom l'a mangé à quatre heures.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "La/DA maîtresse l'a félicité pour son exposé.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Ma sœur la/PRP regarde jouer dans la/DA cour.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Cette chanson, je la/PRP chante tous les matins.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Là où tu vas, il fera froid.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Voilà enfin l'arrivée !",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Voilà mes amis qui arrivent.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Tu viens à la/DA piscine ou au cinéma ?",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Je suis allé à Paris, où j'ai visité la/DA tour Eiffel.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Range tes jouets là où tu les as trouvés.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Nina a rendez-vous à la/DA bibliothèque à cinq heures.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Il a neigé toute la/DA nuit : voilà la/DA cour toute blanche !",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Mets la/DA nappe sur la/DA table, puis pose les verres là.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Le chien l'a suivi jusqu'à la/DA maison.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Où vas-tu passer tes vacances : à la/DA mer ou à la/DA montagne ?",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Elle a pris son vélo pour aller à l'école.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Le facteur est passé ce matin : il a laissé une lettre là, devant la/DA porte.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Ce tableau ? Le peintre l'a terminé hier.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "La/DA porte était fermée : Paul l'a ouverte doucement.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Choisis : une crêpe ou une gaufre ?",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Voilà le chemin par où nous sommes passés.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Au moment où la/DA cloche a sonné, les élèves sont sortis.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Lina a trouvé une plume : elle la/PRP garde dans sa trousse.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Ma tante habite là, dans la/DA maison bleue.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Tu peux t'asseoir là, à côté de moi.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Quand il a vu la/DA neige, Théo a crié de joie.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Où est la/DA gare, s'il vous plaît ?",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Ce livre, ma cousine l'a lu trois fois.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Voici ma maison, et voilà celle de mon cousin.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Tu préfères le vert ou le bleu ?",
+   "ajout": true,
+   "validé": false
+  }
+ ]
+}

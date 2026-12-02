@@ -1,0 +1,383 @@
+{
+ "id": "ortho-07",
+ "titre": "Cahier d'orthographe · 07 · Je maîtrise les finales verbales : problèmes d'accents et cas particuliers",
+ "type": "manuel",
+ "auteur": "",
+ "oeuvre": "Dans mon cahier ! CM2 – Orthographe",
+ "editeur": "",
+ "annee": "",
+ "serie": "Notion 07",
+ "consigne": "Recopie et complète les formes verbales avec e, é ou è.",
+ "droits": "autorisé",
+ "validé": false,
+ "phrases": [
+  {
+   "phrase": "J'achète une console de jeu.",
+   "exercice": 70,
+   "cibles": [
+    "achète:PR:acheter"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Je vais acheter un appartement.",
+   "exercice": 70,
+   "cibles": [
+    "acheter:INF:acheter"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Il a acheté un sandwich.",
+   "exercice": 70,
+   "cibles": [
+    "acheté:PP:acheter"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "La/DA lionne protège ses petits.",
+   "exercice": 71,
+   "cibles": [
+    "protège:PR:protéger"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Cette grange va nous protéger de la/DA pluie.",
+   "exercice": 71,
+   "cibles": [
+    "protéger:INF:protéger"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "L'écharpe a protégé mon cou du froid.",
+   "exercice": 71,
+   "cibles": [
+    "protégé:PP:protéger"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le guide accompagne les randonneurs jusqu'au refuge.",
+   "exercice": 72,
+   "cibles": [
+    "accompagne:PR:accompagner"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Nous allons accompagner les élèves au musée.",
+   "exercice": 72,
+   "cibles": [
+    "accompagner:INF:accompagner"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les parents ont accompagné leur/DPO enfant à l'école.",
+   "exercice": 72,
+   "cibles": [
+    "accompagné:PP:accompagner"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Papa s'est inquiété de mon retard.",
+   "exercice": 73,
+   "cibles": [
+    "inquiété:PP:inquiéter"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Ne t'inquiète pas, tout ira bien !",
+   "exercice": 73,
+   "cibles": [
+    "inquiète:IMP:inquiéter"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Avec cette histoire, ils vont s'inquiéter.",
+   "exercice": 73,
+   "cibles": [
+    "inquiéter:INF:inquiéter"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "J'espère qu'il viendra !",
+   "exercice": 74,
+   "cibles": [
+    "espère:PR:espérer"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Arrête d'espérer, passe à l'action !",
+   "exercice": 74,
+   "cibles": [
+    "espérer:INF:espérer"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Mathilde a espéré longtemps son retour.",
+   "exercice": 74,
+   "cibles": [
+    "espéré:PP:espérer"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le perroquet répète toujours la/DA même chose.",
+   "exercice": 75,
+   "cibles": [
+    "répète:PR:répéter"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Nous allons répéter notre pièce de théâtre.",
+   "exercice": 75,
+   "cibles": [
+    "répéter:INF:répéter"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "J'ai répété ma pièce toute la/DA nuit !",
+   "exercice": 75,
+   "cibles": [
+    "répété:PP:répéter"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "L'eau gèle à zéro degré.",
+   "exercice": 76,
+   "cibles": [
+    "gèle:PR:geler"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "La/DA nuit dernière, l'étang a gelé.",
+   "exercice": 76,
+   "cibles": [
+    "gelé:PP:geler"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Il va geler encore très fort demain.",
+   "exercice": 76,
+   "cibles": [
+    "geler:INF:geler"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "J'écoute l'eau de pluie ruisseler sur le toit.",
+   "exercice": 77,
+   "cibles": [
+    "ruisseler:INF:ruisseler"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Une larme ruisselle sur sa joue.",
+   "exercice": 77,
+   "cibles": [
+    "ruisselle:PR:ruisseler"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "La/DA source va ruisseler à nouveau à l'automne.",
+   "exercice": 77,
+   "cibles": [
+    "ruisseler:INF:ruisseler"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "La/DA maîtresse prépare les affiches pour la/DA classe.",
+   "exercice": 78,
+   "cibles": [
+    "prépare:PR:préparer"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Nous allons préparer la/DA sortie de fin d'année.",
+   "exercice": 78,
+   "cibles": [
+    "préparer:INF:préparer"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les élèves ont préparé leur/DPO exposé.",
+   "exercice": 78,
+   "cibles": [
+    "préparé:PP:préparer"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le papillon volette devant mes yeux.",
+   "exercice": 79,
+   "cibles": [
+    "volette:PR:voleter"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les oiseaux ont voleté au-dessus de leur/DPO nid.",
+   "exercice": 79,
+   "cibles": [
+    "voleté:PP:voleter"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Un vent léger fait voleter les rideaux de ma chambre.",
+   "exercice": 79,
+   "cibles": [
+    "voleter:INF:voleter"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Ma sœur appelle le chat pour le repas.",
+   "ajout": true,
+   "cibles": [
+    "appelle:PR:appeler"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Il faut appeler les pompiers.",
+   "ajout": true,
+   "cibles": [
+    "appeler:INF:appeler"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le vent soulève les feuilles mortes.",
+   "ajout": true,
+   "cibles": [
+    "soulève:PR:soulever"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Tu jettes les épluchures au compost.",
+   "ajout": true,
+   "cibles": [
+    "jettes:PR:jeter"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Je préfère le chocolat à la/DA vanille.",
+   "ajout": true,
+   "cibles": [
+    "préfère:PR:préférer"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Léo lève la/DA main pour répondre.",
+   "ajout": true,
+   "cibles": [
+    "lève:PR:lever"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le soleil sèche le linge.",
+   "ajout": true,
+   "cibles": [
+    "sèche:PR:sécher"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Elle a complété son tableau.",
+   "ajout": true,
+   "cibles": [
+    "complété:PP:compléter"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les étoiles étincellent dans le ciel.",
+   "ajout": true,
+   "cibles": [
+    "étincellent:PR:étinceler"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Mon frère promène le chien tous les soirs.",
+   "ajout": true,
+   "cibles": [
+    "promène:PR:promener"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Il faut peser la/DA farine.",
+   "ajout": true,
+   "cibles": [
+    "peser:INF:peser"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Elle a célébré son anniversaire avec ses amis.",
+   "ajout": true,
+   "cibles": [
+    "célébré:PP:célébrer"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Mon père emmène ma sœur à la/DA piscine.",
+   "ajout": true,
+   "cibles": [
+    "emmène:PR:emmener"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Nous avons jeté les vieux papiers.",
+   "ajout": true,
+   "cibles": [
+    "jeté:PP:jeter"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Tu dois compléter la/DA fiche.",
+   "ajout": true,
+   "cibles": [
+    "compléter:INF:compléter"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le chat feuillette le livre avec sa patte !",
+   "ajout": true,
+   "cibles": [
+    "feuillette:PR:feuilleter"
+   ],
+   "validé": false
+  }
+ ]
+}

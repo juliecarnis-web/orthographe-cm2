@@ -1,0 +1,296 @@
+{
+ "id": "ortho-01",
+ "titre": "Cahier d'orthographe · 01 · J'accorde le verbe avec le sujet",
+ "type": "manuel",
+ "auteur": "",
+ "oeuvre": "Dans mon cahier ! CM2 – Orthographe",
+ "editeur": "",
+ "annee": "",
+ "serie": "Notion 01",
+ "consigne": "Réécris la phrase en remplaçant le groupe sujet par celui proposé. Modifie, si besoin, la terminaison du verbe. Souligne le groupe sujet en bleu, le verbe en rouge.",
+ "droits": "autorisé",
+ "validé": false,
+ "phrases": [
+  {
+   "phrase": "[Le bouquet/NOY de fleurs]S embellit{embellir|3s} la/DA salle de classe.",
+   "exercice": 10,
+   "vers": {
+    "type": "sujet",
+    "phrase": "[Les fleurs/NOY]Sf embellissent{embellir|3p} la/DA salle de classe."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Le groupe/NOY d'élèves]S prépare{préparer|3s} une exposition.",
+   "exercice": 10,
+   "vers": {
+    "type": "sujet",
+    "phrase": "[Les élèves/NOY]S préparent{préparer|3p} une exposition."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Les enfants/NOY du village]S jouent{jouer|3p} sur la/DA place.",
+   "exercice": 11,
+   "vers": {
+    "type": "sujet",
+    "phrase": "[Le village/NOY]S joue{jouer|3s} sur la/DA place."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Le troupeau/NOY de moutons]S avance{avancer|3s} lentement dans la/DA prairie.",
+   "exercice": 11,
+   "vers": {
+    "type": "sujet",
+    "phrase": "[Les moutons/NOY]S avancent{avancer|3p} lentement dans la/DA prairie."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Le banc/NOY des remplaçants]S encourage{encourager|3s} son équipe.",
+   "exercice": 12,
+   "vers": {
+    "type": "sujet",
+    "phrase": "[Les remplaçants/NOY]S encouragent{encourager|3p} leur/DPO équipe."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Les branches/NOY de cet arbre]Sf résistent{résister|3p} au vent.",
+   "exercice": 12,
+   "vers": {
+    "type": "sujet",
+    "phrase": "[Cet arbre/NOY]S résiste{résister|3s} au vent."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Cette collection/NOY de livres]Sf occupe{occuper|3s} toute une étagère.",
+   "exercice": 13,
+   "vers": {
+    "type": "sujet",
+    "phrase": "[Les livres/NOY]S occupent{occuper|3p} toute une étagère."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Les rues/NOY de cette ville]Sf attirent{attirer|3p} de nombreux touristes.",
+   "exercice": 13,
+   "vers": {
+    "type": "sujet",
+    "phrase": "[Cette ville/NOY]Sf attire{attirer|3s} de nombreux touristes."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Le groupe/NOY de randonneurs]S franchit{franchir|3s} le col avant la/DA nuit.",
+   "exercice": 14,
+   "vers": {
+    "type": "sujet",
+    "phrase": "[Les randonneurs/NOY]S franchissent{franchir|3p} le col avant la/DA nuit."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Les maisons/NOY de ce quartier]Sf possèdent{posséder|3p} un jardin.",
+   "exercice": 14,
+   "vers": {
+    "type": "sujet",
+    "phrase": "[Ce quartier/NOY]S possède{posséder|3s} un jardin."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Les joueurs/NOY de cette équipe]S remportent{remporter|3p} régulièrement des victoires.",
+   "exercice": 15,
+   "vers": {
+    "type": "sujet",
+    "phrase": "[Cette équipe/NOY]Sf remporte{remporter|3s} régulièrement des victoires."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Le couple/NOY de scientifiques]S étudie{étudier|3s} les fonds marins.",
+   "exercice": 16,
+   "vers": {
+    "type": "sujet",
+    "phrase": "[Les scientifiques/NOY]S étudient{étudier|3p} les fonds marins."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Les planètes/NOY de ce système]Sf tournent{tourner|3p} autour de leur/DPO étoile.",
+   "exercice": 16,
+   "vers": {
+    "type": "sujet",
+    "phrase": "[Ce système/NOY]S tourne{tourner|3s} autour de son étoile."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[La/DA délégation/NOY de sportifs]Sf représente{représenter|3s} la/DA France lors de cette compétition.",
+   "exercice": 17,
+   "vers": {
+    "type": "sujet",
+    "phrase": "[Les sportifs/NOY]S représentent{représenter|3p} la/DA France lors de cette compétition."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Les ouvrages/NOY de cette bibliothèque]S racontent{raconter|3p} l'histoire de notre région.",
+   "exercice": 17,
+   "vers": {
+    "type": "sujet",
+    "phrase": "[Cette bibliothèque/NOY]Sf raconte{raconter|3s} l'histoire de notre région."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[La/DA meute/NOY de loups]Sf poursuit{poursuivre|3s} un cerf dans la/DA forêt.",
+   "exercice": 18,
+   "vers": {
+    "type": "sujet",
+    "phrase": "[Les loups/NOY]S poursuivent{poursuivre|3p} un cerf dans la/DA forêt."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Les fleurs/NOY de ce jardin]Sf parfument{parfumer|3p} toute la/DA cour.",
+   "exercice": 18,
+   "vers": {
+    "type": "sujet",
+    "phrase": "[Ce jardin/NOY]S parfume{parfumer|3s} toute la/DA cour."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Le jury/NOY de ce concours]S choisit{choisir|3s} le vainqueur.",
+   "exercice": 19,
+   "vers": {
+    "type": "sujet",
+    "phrase": "[Les membres/NOY du jury]S choisissent{choisir|3p} le vainqueur."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "[Les étoiles/NOY de cette galaxie]Sf brillent{briller|3p} toute la/DA nuit.",
+   "exercice": 19,
+   "vers": {
+    "type": "sujet",
+    "phrase": "[Cette galaxie/NOY]Sf brille{briller|3s} toute la/DA nuit."
+   },
+   "validé": false
+  },
+  {
+   "phrase": "Dans la/DA cour jouent{jouer|3p} [les enfants/NOY de la/DA classe]S.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "[Léa et son frère]S partent{partir|3p} en vacances demain.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "[Ma sœur et moi]Sf préparons{préparer|1p} le goûter.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "[Toi et ton cousin]S rangez{ranger|2p} la/DA chambre.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "[Le chien/NOY de mes voisins]S aboie{aboyer|3s} toute la/DA nuit.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "[Les feuilles/NOY du vieux chêne]Sf tombent{tomber|3p} en automne.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "[Le chant/NOY des oiseaux]S réveille{réveiller|3s} toute la/DA maison.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "[Les cris/NOY de la/DA foule]S résonnent{résonner|3p} dans le stade.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "[Chacun des élèves]S présente{présenter|3s} son exposé.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "[Le directeur et la/DA maîtresse]S accueillent{accueillir|3p} les parents.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Tous les matins, [le boulanger]S nous vend{vendre|3s} du pain frais.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "[Mes grands-parents]S nous racontaient{raconter|3p|imp} souvent des histoires.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Demain, [les élèves/NOY de CM2]S visiteront{visiter|3p|fut} le musée.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Autrefois, [les habitants/NOY du village]S cultivaient{cultiver|3p|imp} du blé.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "[Le vent et la/DA pluie]S frappent{frapper|3p} les vitres.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "Au loin brillent{briller|3p} [les lumières/NOY de la/DA ville]Sf.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "[Le facteur]S leur/PRP apporte{apporter|3s} une lettre chaque matin.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "[La/DA boîte/NOY de crayons]Sf reste{rester|3s} sur l'étagère.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "[Les enfants]S la/PRP regardent{regarder|3p} avec admiration.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "[Le groupe/NOY de musiciens]S jouait{jouer|3s|imp} sur la/DA place chaque dimanche.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "[Les élèves]S préparent{préparer|3p} une exposition pendant que [la/DA maîtresse]Sf installe{installer|3s} les panneaux.",
+   "ajout": true,
+   "validé": false
+  },
+  {
+   "phrase": "[Les élèves]S préparent{préparer|3p} et présentent{présenter|3p} leur/DPO exposition.",
+   "ajout": true,
+   "validé": false
+  }
+ ]
+}

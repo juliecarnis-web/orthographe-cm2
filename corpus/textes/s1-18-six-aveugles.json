@@ -1,0 +1,67 @@
+{
+ "id": "six-aveugles",
+ "titre": "Les six aveugles et l'éléphant",
+ "auteur": "Alexandre Grela",
+ "oeuvre": "Les six aveugles et l'éléphant",
+ "editeur": "Callicéphale",
+ "annee": 2020,
+ "serie": "Série 1 · Livret B · n° 18",
+ "temps": "passé simple et imparfait",
+ "droits": "protégé",
+ "validé": false,
+ "phrases": [
+  {
+   "phrase": "Dans un/DI village proche de Bénarès, [l'/DA arrivée/NOY d'un/DI éléphant]Sf suscita{susciter|3s|ps} l'/DA intérêt.",
+   "validé": false
+  },
+  {
+   "phrase": "[Les/DA habitants/NOY du/DA village]S avaient{avoir|3p|imp} peu d'occasions de voir ces/DDE pachydermes de près.",
+   "validé": false
+  },
+  {
+   "phrase": "[Ils]S étaient{être|3p|imp} en admiration.",
+   "validé": false
+  },
+  {
+   "phrase": "[Ils]S en discutèrent{discuter|3p|ps} entre eux et prirent{prendre|3p|ps} une/DI décision :",
+   "validé": false
+  },
+  {
+   "phrase": "[Les/DA six/DNU aveugles]S se rendirent{se rendre|3p|ps} [auprès de l'/DA éléphant]CCL et [chacun d'eux]S s'en approcha{s'approcher|3s|ps} [pour le/PRP sentir et le/PRP toucher]CC.",
+   "validé": false
+  },
+  {
+   "phrase": "[Le/DA premier]S effleura{effleurer|3s|ps} une/DI défense.",
+   "validé": false
+  },
+  {
+   "phrase": "[Le/DA troisième]S se dirigea{se diriger|3s|ps} [vers l'/DA animal]CCL, et prit{prendre|3s|ps} [entre ses/DPO mains]CCL [la/DA trompe [ondulante]EPI]COD :",
+   "validé": false,
+   "fonctions": true
+  },
+  {
+   "phrase": "— Pour moi, [l'/DA éléphant]S est{être|3s} comme un/DI serpent.",
+   "validé": false
+  },
+  {
+   "phrase": "[Le/DA cinquième]S tendit{tendre|3s|ps} une/DI main [impatiente]EPI et palpa{palper|3s|ps} le/DA genou.",
+   "validé": false
+  },
+  {
+   "phrase": "Alors, [les/DA six/DNU aveugles]S discutèrent{discuter|3p|ps} longtemps/ADV et passionnément/ADV.",
+   "validé": false
+  },
+  {
+   "phrase": "[Un/DI sage]S [qui]S passait{passer|3s|imp|rel} par là les/PRP entendit{entendre|3s|ps|@1} se disputer.",
+   "validé": false
+  },
+  {
+   "phrase": "— [Nous]S ne pouvons{pouvoir|1p} pas nous mettre d'accord pour dire à quoi ressemble{ressembler|3s|@2} [un/DI éléphant]S.",
+   "validé": false
+  },
+  {
+   "phrase": "Et [chacun d'eux]S lui dit{dire|3s|ps} ce/PRO qu'[il]S pensait{penser|3s|imp} à ce/DDE sujet.",
+   "validé": false
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "id": "canard-1",
+ "titre": "Le vilain petit canard (1)",
+ "auteur": "Hans Christian Andersen (adapt. Pascale Bézu)",
+ "oeuvre": "Le vilain petit canard",
+ "editeur": "adaptation de Pascale Bézu",
+ "annee": 1842,
+ "serie": "Série 1 · Livret B · n° 11",
+ "temps": "passé simple et imparfait",
+ "droits": "protégé",
+ "validé": false,
+ "phrases": [
+  {
+   "phrase": "En plein soleil se dressait{se dresser|3s|imp} [un/DI château/NOY entouré d'une/DI large rivière]S.",
+   "validé": false
+  },
+  {
+   "phrase": "[Elle]Sf s'y appliquait{s'appliquer|3s|imp} depuis longtemps/ADV et ne recevait{recevoir|3s|imp} que de rares visites.",
+   "validé": false
+  },
+  {
+   "phrase": "[Les/DA autres canards]S préféraient{préférer|3p|imp} nager plutôt que de venir s'installer près d'elle pour bavarder.",
+   "validé": false
+  },
+  {
+   "phrase": "[Les/DA œufs]S s'ouvrirent{s'ouvrir|3p|ps} l'/DA? un après l'/DA? autre.",
+   "validé": false
+  },
+  {
+   "phrase": "– Coin, coin ! cria{crier|3s|ps} [la/DA mère]Sf et [ils]S accoururent{accourir|3p|ps} près d'elle aussi vite/ADV que possible.",
+   "validé": false
+  },
+  {
+   "phrase": "[Ils]S regardaient{regarder|3p|imp} partout/ADV autour d'eux et [la/DA mère]Sf les/PRP laissait{laisser|3s|imp} faire, [la/DA verdure]Sf était{être|3s|imp} bonne pour leurs/DPO yeux.",
+   "validé": false,
+   "adverbe": {
+    "mot": "partout",
+    "complète": "regardaient"
+   }
+  },
+  {
+   "phrase": "– Comme [le/DA monde]S est{être|3s} grand ! disaient{dire|3p|imp|@2} [les/DA petits]S.",
+   "validé": false
+  },
+  {
+   "phrase": "Voyons{voir|1p|imper}, êtes{être|2p}-[vous]S au/DA complet ? fit{faire|3s|ps|@2}-[elle]Sf en se redressant sur ses/DPO pattes.",
+   "validé": false
+  },
+  {
+   "phrase": "– Mais non ! [Vous]S n'êtes{être|2p} pas tous là !",
+   "validé": false
+  },
+  {
+   "phrase": "Et [elle]Sf se remit{se remettre|3s|ps} à couver.",
+   "validé": false
+  },
+  {
+   "phrase": "Enfin/ADV, [le/DA gros œuf]S s'ouvrit{s'ouvrir|3s|ps}.",
+   "validé": false
+  },
+  {
+   "phrase": "[La/DA cane]Sf le/PRP regarda{regarder|3s|ps} : [il]S était{être|3s|imp} [grand et laid]ATT.",
+   "validé": false
+  },
+  {
+   "phrase": "[Il]S ne ressemble{ressembler|3s} à aucun/DIND autre !",
+   "validé": false
+  },
+  {
+   "phrase": "[Le/DA soleil]S brillait{briller|3s|imp}.",
+   "validé": false
+  },
+  {
+   "phrase": "Et [tous/DIND? les/DA canetons]S sautèrent{sauter|3p|ps} l'/DA? un après l'/DA? autre.",
+   "validé": false
+  },
+  {
+   "phrase": "[Ils]S remuaient{remuer|3p|imp} d'eux-mêmes leurs/DPO pattes.",
+   "validé": false
+  },
+  {
+   "phrase": "Allez/INT, venez{venir|2p|imper} avec moi, [je]S vais{aller|1s} vous conduire dans le/DA monde et vous présenter dans la/DA cour aux/DA canards.",
+   "validé": false
+  },
+  {
+   "phrase": "Serrez{se serrer|2p|imper}-vous bien près de moi, que [personne]S ne vous marche{marcher|3s|x} dessus, et prenez{prendre|2p|imper} garde au/DA chat !",
+   "validé": false
+  },
+  {
+   "phrase": "[Ils]S entrèrent{entrer|3p|ps} dans la/DA cour aux/DA canards.",
+   "validé": false
+  },
+  {
+   "phrase": "[Le/DA canard]S se jeta{se jeter|3s|ps} sur le/DA malheureux et lui mordit{mordre|3s|ps} la/DA nuque.",
+   "validé": false
+  },
+  {
+   "phrase": "– Laisse{laisser|2s|imper}-le/PRP, fit{faire|3s|ps} [la/DA mère]Sf, [il]S ne fait{faire|3s} de mal à personne !",
+   "validé": false
+  },
+  {
+   "phrase": "[Le/DA pauvre/ADJ canard/N]S ne/ADV savait{savoir|3s|imp} où/ADV aller/INF.",
+   "validé": false,
+   "vers": {
+    "type": "genre",
+    "phrase": "La pauvre cane ne savait où aller."
+   }
+  },
+  {
+   "phrase": "[Les/DA canards]S le/PRP mordaient{mordre|3p|imp}, [les/DA poulets]S lui donnaient{donner|3p|imp} des/DI coups de pied, et [la/DA servante]Sf [qui]Sf apportait{apporter|3s|imp|rel} à manger à la/DA basse-cour lui refusait{refuser|3s|imp|@3} la/DA nourriture.",
+   "validé": false
+  }
+ ]
+}

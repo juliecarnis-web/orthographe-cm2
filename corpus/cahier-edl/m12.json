@@ -1,0 +1,175 @@
+{
+ "id": "edl-12",
+ "titre": "Cahier d'étude de la langue · 12 · -er, -é ou -ais, -ait, -aient",
+ "type": "manuel",
+ "auteur": "",
+ "oeuvre": "Dans mon cahier ! CM2 – Étude de la langue",
+ "editeur": "",
+ "annee": "",
+ "serie": "Notion 12",
+ "consigne": "Recopie ces phrases, puis complète leurs terminaisons.",
+ "droits": "autorisé",
+ "validé": false,
+ "phrases": [
+  {
+   "phrase": "Pour le goûter, autrefois, [je]S croquais{croquer|1s|imp} toujours un fruit.",
+   "exercice": 120,
+   "validé": false
+  },
+  {
+   "phrase": "[Cette pomme bien rouge]Sf donne{donner|3s} envie de croquer/INF dedans.",
+   "exercice": 120,
+   "validé": false
+  },
+  {
+   "phrase": "Le jour de la/DA galette des rois, [Mattéo]S a{croquer|3s|pc|aux} croqué/PPA dans la/DA fève.",
+   "exercice": 120,
+   "validé": false
+  },
+  {
+   "phrase": "Dans le manège, [les enfants les plus habiles]S attrapaient{attraper|3p|imp} toujours le pompon.",
+   "exercice": 121,
+   "validé": false
+  },
+  {
+   "phrase": "[Babette]Sf a{attraper|3s|pc|aux} attrapé/PPA la/DA balle au bond.",
+   "exercice": 121,
+   "validé": false
+  },
+  {
+   "phrase": "[L'alpiniste]S n'arrive{arriver|3s} pas à attraper/INF la/DA corde qu'[on]S lui lance{lancer|3s}.",
+   "exercice": 121,
+   "validé": false
+  },
+  {
+   "phrase": "[Cécile]Sf a{oublier|3s|pc|aux} oublié/PPA sa brosse à dents chez nous, [elle]Sf viendra{venir|3s|fut} la/PRP récupérer/INF demain.",
+   "exercice": 122,
+   "validé": false
+  },
+  {
+   "phrase": "[Fanny]Sf ne savait{savoir|3s|imp} plus quoi penser/INF.",
+   "exercice": 122,
+   "validé": false
+  },
+  {
+   "phrase": "[J']S essaie{essayer|1s} de réparer/INF la/DA machine à laver/INF.",
+   "exercice": 122,
+   "validé": false
+  },
+  {
+   "phrase": "Peux{pouvoir|2s}-[tu]S m'aider/INF ?",
+   "exercice": 122,
+   "validé": false
+  },
+  {
+   "phrase": "Avant de quitter/INF la/DA maison, [maman]Sf a{vérifier|3s|pc|aux} vérifié/PPA que [toutes les fenêtres]Sf étaient{être|3p|imp} bien fermées/PPA.",
+   "exercice": 123,
+   "validé": false
+  },
+  {
+   "phrase": "Pendant les vacances, [nous]S passions{passer|1p|imp} beaucoup de temps à jouer/INF dans la/DA rivière.",
+   "exercice": 123,
+   "validé": false
+  },
+  {
+   "phrase": "[Le vétérinaire]S a{examiner|3s|pc|aux} examiné/PPA le chien avant de donner/INF quelques conseils à son maître.",
+   "exercice": 123,
+   "validé": false
+  },
+  {
+   "phrase": "En voyant l'orage arriver/INF, [les campeurs]S ont{commencer|3p|pc|aux} commencé/PPA à ranger/INF leur/DPO matériel.",
+   "exercice": 124,
+   "validé": false
+  },
+  {
+   "phrase": "Quand [j']S étais{être|1s|imp} petit, [j']S aimais{aimer|1s|imp} observer/INF les étoiles avec mon père.",
+   "exercice": 124,
+   "validé": false
+  },
+  {
+   "phrase": "[Le professeur]S a{demander|3s|pc|aux} demandé/PPA de souligner/INF les verbes avant de corriger/INF les phrases.",
+   "exercice": 124,
+   "validé": false
+  },
+  {
+   "phrase": "L'an dernier, [ma petite sœur]Sf n'arrivait{arriver|3s|imp} pas à nouer/INF ses lacets.",
+   "exercice": 125,
+   "validé": false
+  },
+  {
+   "phrase": "[Les malfaiteurs]S ont{essayer|3p|pc|aux} essayé/PPA d'entrer/INF dans l'appartement.",
+   "exercice": 125,
+   "validé": false
+  },
+  {
+   "phrase": "Comme [j']S oubliais{oublier|1s|imp} souvent mes clés, [j']S entrais{entrer|1s|imp} chez moi par le balcon.",
+   "exercice": 125,
+   "validé": false
+  },
+  {
+   "phrase": "[Ils]S continuaient{continuer|3p|imp} à espérer/INF cette victoire.",
+   "exercice": 126,
+   "validé": false
+  },
+  {
+   "phrase": "[Le boa]S a{avaler|3s|pc|aux} avalé/PPA un ocelot [qui]S dormait{dormir|3s|imp|rel} dans la/DA jungle.",
+   "exercice": 126,
+   "validé": false
+  },
+  {
+   "phrase": "Comme [Tom]S n'arrivait{arriver|3s|imp} pas à s'endormir, [j']S ai{laisser|1s|pc|aux} laissé/PPA sa porte entrouverte.",
+   "exercice": 126,
+   "validé": false
+  },
+  {
+   "phrase": "[Le portail]S était{être|3s|imp} déjà fermé/PPA, pourtant [le gardien]S attendait{attendre|3s|imp} encore quelques visiteurs.",
+   "exercice": 127,
+   "validé": false
+  },
+  {
+   "phrase": "Avant de sortir, [il]S ne faut{falloir|3s} jamais oublier/INF de fermer/INF.",
+   "exercice": 127,
+   "validé": false
+  },
+  {
+   "phrase": "[Léa]Sf a{ramasser|3s|pc|aux} ramassé/PPA tous les coquillages qu'[elle]Sf trouvait{trouver|3s|imp} sur la/DA plage.",
+   "exercice": 127,
+   "validé": false
+  },
+  {
+   "phrase": "Hier, [nous]S avons{visiter|1p|pc|aux} visité/PPA un vieux château avant de rentrer/INF à la/DA maison.",
+   "exercice": 128,
+   "validé": false
+  },
+  {
+   "phrase": "Tous les soirs, [mon grand-père]S racontait{raconter|3s|imp} une histoire pendant que [papi]S nous préparait{préparer|3s|imp} le repas.",
+   "exercice": 128,
+   "validé": false
+  },
+  {
+   "phrase": "[Tu]S peux{pouvoir|2s} fermer/INF la/DA fenêtre ?",
+   "exercice": 128,
+   "validé": false
+  },
+  {
+   "phrase": "[J']S ai{oublier|1s|pc|aux} oublié/PPA mon pull dans la/DA voiture.",
+   "exercice": 128,
+   "validé": false
+  },
+  {
+   "phrase": "[Le train]S était{arriver|3s|pqp|aux} déjà arrivé/PPA, mais [personne]S ne pensait{penser|3s|imp} à regarder/INF le quai.",
+   "exercice": 129,
+   "validé": false
+  },
+  {
+   "phrase": "Pour traverser/INF la/DA rivière, [les randonneurs]S devaient{devoir|3p|imp} emprunter/INF une vieille passerelle.",
+   "exercice": 129,
+   "validé": false
+  },
+  {
+   "phrase": "[Camille]Sf a{dessiner|3s|pc|aux} dessiné/PPA un magnifique paysage qu'[elle]Sf observait{observer|3s|imp} depuis la/DA colline.",
+   "exercice": 129,
+   "validé": false
+  }
+ ]
+}

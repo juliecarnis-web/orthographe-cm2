@@ -1,0 +1,401 @@
+{
+ "id": "ortho-08",
+ "titre": "Cahier d'orthographe · 08 · Choisir entre n et m avec /ɔ̃/",
+ "type": "manuel",
+ "auteur": "",
+ "oeuvre": "Dans mon cahier ! CM2 – Orthographe",
+ "editeur": "",
+ "annee": "",
+ "serie": "Notion 08",
+ "consigne": "Recopie ces phrases, puis complète avec la bonne lettre n ou m.",
+ "droits": "autorisé",
+ "validé": false,
+ "phrases": [
+  {
+   "phrase": "Le conteur a fait tomber sa montre dans l'herbe.",
+   "exercice": 80,
+   "cibles": [
+    "conteur",
+    "tomber"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Il est impossible d'emporter autant de cartons tout seul.",
+   "exercice": 80,
+   "cibles": [
+    "emporter"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Ce combat a commencé dans une petite chambre.",
+   "exercice": 80,
+   "cibles": [
+    "combat",
+    "chambre"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Nous comptons les points avant la/DA fin du match.",
+   "exercice": 81,
+   "cibles": [
+    "comptons"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le camping est installé près d'un grand emplacement.",
+   "exercice": 81,
+   "cibles": [
+    "camping",
+    "emplacement"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le timbre de la/DA porte est cassé.",
+   "exercice": 81,
+   "cibles": [
+    "timbre"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les employés travaillent dans une grande entreprise.",
+   "exercice": 82,
+   "cibles": [
+    "employés"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Il faut ramasser toutes les feuilles avant demain.",
+   "exercice": 82,
+   "cibles": [
+    "ramasser:2:NONNASAL"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Ce bonbon est tombé sous le banc.",
+   "exercice": 82,
+   "cibles": [
+    "bonbon"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le campeur a installé sa tente près de la/DA rivière.",
+   "exercice": 83,
+   "cibles": [
+    "campeur",
+    "tente"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Nous allons emporter une lampe pour la/DA randonnée.",
+   "exercice": 83,
+   "cibles": [
+    "emporter",
+    "lampe"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le vent souffle fort depuis ce matin.",
+   "exercice": 83,
+   "cibles": [
+    "vent",
+    "matin:4:FIN"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le champion a remporté une nouvelle victoire.",
+   "exercice": 84,
+   "cibles": [
+    "champion",
+    "remporté"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le pompier utilise une longue échelle.",
+   "exercice": 84,
+   "cibles": [
+    "pompier",
+    "longue"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les enfants ramassent des champignons.",
+   "exercice": 84,
+   "cibles": [
+    "enfants",
+    "ramassent:2:NONNASAL",
+    "champignons"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Ce bonbon est tombé sous le banc.",
+   "exercice": 85,
+   "cibles": [
+    "bonbon",
+    "tombé",
+    "banc"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Il faut emballer les cadeaux avec soin.",
+   "exercice": 85,
+   "cibles": [
+    "emballer"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le moniteur explique comment utiliser le matériel.",
+   "exercice": 85,
+   "cibles": [
+    "moniteur:2:NONNASAL",
+    "comment:2:NONNASAL"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les oiseaux construisent leur/DPO nid dans les branches.",
+   "exercice": 86,
+   "cibles": [
+    "branches"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Nous comptons partir demain matin.",
+   "exercice": 86,
+   "cibles": [
+    "comptons",
+    "demain:5:FIN"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Il est impossible d'oublier cette histoire.",
+   "exercice": 86,
+   "cibles": [
+    "impossible"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le tambour résonne dans toute la/DA salle.",
+   "exercice": 87,
+   "cibles": [
+    "tambour",
+    "résonne:4:NONNASAL"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les employés arrivent toujours à l'heure.",
+   "exercice": 87,
+   "cibles": [
+    "employés"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le jardinier plante des rosiers au printemps.",
+   "exercice": 87,
+   "cibles": [
+    "jardinier:5:NONNASAL",
+    "plante"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le combattant avance avec courage.",
+   "exercice": 88,
+   "cibles": [
+    "combattant"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Nous emprunterons ce sentier pour rentrer.",
+   "exercice": 88,
+   "cibles": [
+    "emprunterons",
+    "sentier"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "La/DA chambre donne sur le jardin.",
+   "exercice": 88,
+   "cibles": [
+    "chambre",
+    "donne:2:NONNASAL"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le conteur raconte une histoire à ses enfants.",
+   "exercice": 89,
+   "cibles": [
+    "enfants"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Il faut ramasser les feuilles avant la/DA pluie.",
+   "exercice": 89,
+   "cibles": [
+    "ramasser:2:NONNASAL"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le camping accueille de nombreuses familles chaque été.",
+   "exercice": 89,
+   "cibles": [
+    "camping"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Maman emmène mon petit frère à l'école.",
+   "ajout": true,
+   "cibles": [
+    "emmène"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le menton de mon grand-père pique.",
+   "ajout": true,
+   "cibles": [
+    "menton"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Un éléphant immense traverse la/DA savane.",
+   "ajout": true,
+   "cibles": [
+    "éléphant"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Les pompiers éteignent l'incendie.",
+   "ajout": true,
+   "cibles": [
+    "pompiers",
+    "incendie"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Ce manteau est trop grand pour moi.",
+   "ajout": true,
+   "cibles": [
+    "manteau",
+    "grand"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Nous remplissons la/DA cruche d'eau fraîche.",
+   "ajout": true,
+   "cibles": [
+    "remplissons"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le temps est sombre ce matin.",
+   "ajout": true,
+   "cibles": [
+    "temps",
+    "sombre"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "J'ai rangé mon pantalon dans l'armoire.",
+   "ajout": true,
+   "cibles": [
+    "rangé",
+    "pantalon"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le lapin bondit dans les champs.",
+   "ajout": true,
+   "cibles": [
+    "bondit",
+    "champs"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Il a emmené son chien chez le vétérinaire.",
+   "ajout": true,
+   "cibles": [
+    "emmené"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Quel nombre as-tu choisi ?",
+   "ajout": true,
+   "cibles": [
+    "nombre"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "La/DA flamme de la/DA lampe tremble.",
+   "ajout": true,
+   "cibles": [
+    "lampe",
+    "tremble"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Le dompteur entre dans la/DA cage du lion.",
+   "ajout": true,
+   "cibles": [
+    "dompteur",
+    "entre"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "Nous chantons ensemble à la/DA fête de l'école.",
+   "ajout": true,
+   "cibles": [
+    "chantons"
+   ],
+   "validé": false
+  },
+  {
+   "phrase": "J'ai acheté un timbre et une enveloppe.",
+   "ajout": true,
+   "cibles": [
+    "timbre",
+    "enveloppe"
+   ],
+   "validé": false
+  }
+ ]
+}

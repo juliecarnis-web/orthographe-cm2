@@ -1,0 +1,98 @@
+{
+ "id": "cyrano-1",
+ "titre": "Cyrano (1)",
+ "auteur": "Taï-Marc Le Thanh",
+ "oeuvre": "Cyrano",
+ "editeur": "Hachette Livre / Gautier-Languereau",
+ "annee": 2005,
+ "droits": "protégé",
+ "validé": false,
+ "serie": "Série 1 · Livret B · n° 15",
+ "temps": "imparfait et passé simple",
+ "phrases": [
+  {
+   "phrase": "[Cyrano]S avait{avoir|3s|imp} un/DI gros nez.",
+   "validé": false
+  },
+  {
+   "phrase": "Quand [il]S fumait{fumer|3s|imp}, [le/DA poil/NOY de ses/DPO narines]S était{être|3s|imp} toujours/ADV roussi, et quand [la/DA pluie]Sf tombait{tomber|3s|imp}, [sa/DPO moustache]Sf n'était{être|3s|imp} jamais/ADV mouillée.",
+   "validé": false
+  },
+  {
+   "phrase": "[Les/DA filles]Sf étaient{être|3p|imp} [jolies]ATT, mais ne se lavaient{se laver|3p|imp} presque/ADV jamais/ADV.",
+   "validé": false
+  },
+  {
+   "phrase": "[Les/DA garçons]S ne souriaient{sourire|3p|imp} pas, car à vingt/DNU ans, [ils]S n'avaient{avoir|3p|imp} déjà/ADV presque/ADV plus de/DI? dents.",
+   "validé": false
+  },
+  {
+   "phrase": "Quand [on]S a{avoir|3s} un/DI gros nez, [tout/DIND? le/DA monde]S se moque{se moquer|3s}.",
+   "validé": false
+  },
+  {
+   "phrase": "[Il]S devint{devenir|3s|ps} alors très/ADV malin, mais aussi très/ADV fort (à la/DA bagarre).",
+   "validé": false
+  },
+  {
+   "phrase": "Souvent/ADV [un/DI fâcheux]S s'écriait{s'écrier|3s|imp} en riant :",
+   "validé": false
+  },
+  {
+   "phrase": "[Cyrano]S était{être|3s|imp} aussi un/DI poète.",
+   "validé": false
+  },
+  {
+   "phrase": "Mais souvent/ADV [le/DA fâcheux]S ne comprenait{comprendre|3s|imp} rien à la/DA poésie.",
+   "validé": false
+  },
+  {
+   "phrase": "[Cyrano]S lui tapait{taper|3s|imp} alors sur la/DA tête pour bien lui faire comprendre ses/DPO paroles.",
+   "validé": false
+  },
+  {
+   "phrase": "[Cyrano]S était{être|3s|imp} malheureux.",
+   "validé": false
+  },
+  {
+   "phrase": "[Elle]Sf avait{avoir|3s|imp} une/DI robe rouge.",
+   "validé": false
+  },
+  {
+   "phrase": "[Elles]Sf préféraient{préférer|3p|imp} avoir d'autres occupations, comme monter à cheval ou tomber amoureuse.",
+   "validé": false
+  },
+  {
+   "phrase": "[Christian]S était{être|3s|imp} très/ADV bête.",
+   "validé": false
+  },
+  {
+   "phrase": "[Il]S décida{décider|3s|ps} donc d'aider Christian à avouer son/DPO amour à Roxanne, même si [ça]S le/PRP rendait{rendre|3s|imp} encore/ADV plus malheureux.",
+   "validé": false
+  },
+  {
+   "phrase": "Le/DA soir venu, [Roxanne]Sf flânait{flâner|3s|imp} sur son/DPO balcon.",
+   "validé": false
+  },
+  {
+   "phrase": "[Cyrano]S soufflait{souffler|3s|imp} sa/DPO poésie, tandis que [Christian]S la/PRP clamait{clamer|3s|imp} en prenant son/DPO air le/DA plus inspiré.",
+   "validé": false
+  },
+  {
+   "phrase": "[Christian]S trouva{trouver|3s|ps} Roxanne délicieuse.",
+   "validé": false
+  },
+  {
+   "phrase": "Et soudain/ADV, [l'/DA amour]S les/PRP saisit{saisir|3s|ps} tous/DIND? les/DA deux !",
+   "validé": false
+  },
+  {
+   "phrase": "Heureusement/ADV, avant d'aller se battre, [Christian]S épousa{épouser|3s|ps} Roxanne.",
+   "validé": false
+  },
+  {
+   "phrase": "[Il]S était{être|3s|imp} beau, riche, malin, avait{avoir|3s|imp} un/DI [petit]EPI nez, et [il]S aimait{aimer|3s|imp} la/DA guerre.",
+   "validé": false
+  }
+ ]
+}
