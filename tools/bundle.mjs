@@ -48,6 +48,15 @@ function load(rel) {
 }
 
 load('js/app.js');
+// Espace enseignant : l'aperçu embarque la version chiffrée (cle.json + exos.bin), et le manuel chiffré si le fichier
+// reste sous 15 Mo (limite de l'aperçu : 16 Mo).
+const PROF_DIR = join(PUB, 'prof');
+let PROF_JS = 'globalThis.__PROF = {};';
+try {
+  const P = { 'cle.json': readFileSync(join(PROF_DIR, 'cle.json'), 'utf8'), 'exos.bin': readFileSync(join(PROF_DIR, 'exos.bin')).toString('base64') };
+  try { P['manuel.bin'] = readFileSync(join(PROF_DIR, 'manuel.bin')).toString('base64'); } catch { /* pas de manuel */ }
+  PROF_JS = `globalThis.__PROF = ${JSON.stringify(P)};`;
+} catch { /* pas encore chiffré */ }
 const js = order.map((rel) => `// ───── ${rel}\n__m[${JSON.stringify(rel)}] = (() => {\n${mods[rel].src}\nreturn { ${mods[rel].exportsList.join(', ')} };\n})();`).join('\n\n');
 
 const dataUri = (rel) => `data:image/png;base64,${readFileSync(join(PUB, rel)).toString('base64')}`;
@@ -57,7 +66,12 @@ let html = readFileSync(join(PUB, 'index.html'), 'utf8');
 html = html.replace(/^<!doctype html>/i, '<!DOCTYPE html>')
   .replace(/<link rel="icon"[^>]*>/, `<link rel="icon" href="${dataUri('assets/favicon.png')}">`)
   .replace(/<link rel="stylesheet" href="css\/style.css">\s*<link rel="stylesheet" href="css\/theme.css">/, () => `<style>\n${css}\n</style>`)
-  .replace(/<script type="module" src="js\/app.js"><\/script>/, () => `<script type="module">\nconst __m = {};\n${js.replace(/<\/script/gi, '<\\/script')}\n</script>`);
+  .replace(/<script type="module" src="js\/app.js"><\/script>/, () => `<script type="module">\nconst __m = {};\n${PROF_JS}\n${js.replace(/<\/script/gi, '<\\/script')}\n</script>`);
 mkdirSync(join(ROOT, 'dist'), { recursive: true });
+if (html.length > 15e6 && PROF_JS.includes('manuel.bin')) {
+  // Trop lourd : on retire le manuel de l'aperçu (il reste disponible sur le site).
+  const P = JSON.parse(PROF_JS.slice('globalThis.__PROF = '.length, -1)); delete P['manuel.bin'];
+  html = html.replace(PROF_JS, () => `globalThis.__PROF = ${JSON.stringify(P)};`);
+}
 writeFileSync(join(ROOT, 'dist/apercu.html'), html);
 console.log(`✓ dist/apercu.html (${order.length} modules, ${Math.round(html.length / 1024)} Ko)`);

@@ -1,5 +1,6 @@
 // Orthographe CM2 — routeur et écrans : Accueil, Apprendre, Réviser, S'entraîner.
 import { NOTIONS, byId } from './content/notions.js';
+import { mountProf } from './prof.js';
 import { TEXTS } from './content/corpus.js';
 import { makeModel, makeSet, makeExercise, setConjMode, setSupport, bandsOf, BRUT_IDS } from './gen/index.js';
 import { renderVizList } from './viz.js';
@@ -323,6 +324,7 @@ function route() {
   else if (path === 'reviser') reviseSelect();
   else if (path === 'entrainer') trainSelect();
   else if (path === 'classe') mountClassSetup({ setView, mount, params: params() });
+  else if (path === 'prof') mountProf({ setView, mount });
   else home();
 }
 window.addEventListener('hashchange', route);

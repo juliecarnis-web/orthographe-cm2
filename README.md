@@ -11,7 +11,7 @@ Application web d'entraînement en orthographe pour le CM2, jumelle de « Étude
 
 Types d'exercices : **saisie**, **choix**, **clic sur les mots** (le sujet, le nom noyau, les verbes, « les mots que je peux remplacer par *avait* », « le mot mal écrit »), **tableau** (plusieurs trous dans une phrase ou dans un texte du cahier).
 
-Application 100 % statique : pas de serveur, pas de compte, aucune donnée envoyée. La progression reste dans le navigateur (`localStorage`, clé `cm2-orthographe-v1`, différente de celle de l'étude de la langue).
+Application 100 % statique : pas de serveur, pas de compte, aucune donnée envoyée. Un **espace enseignant** protégé par mot de passe (voir plus bas) donne le manuel d’exercices et ses corrections. La progression reste dans le navigateur (`localStorage`, clé `cm2-orthographe-v1`, différente de celle de l'étude de la langue).
 
 ## Déployer (GitHub + Vercel)
 
@@ -42,6 +42,39 @@ Pour tester en local : `npm start` (ou `python3 -m http.server -d public 8080`),
 
 **Affichage** (même logique que l'application d'étude de la langue) : la phrase support est en grand et les propositions de réponse, plus petites, sont en bas. La taille du texte s'ajuste à l'écran pour tout faire tenir sans défilement. Mesures pour un TNI 1920 × 1080 avec un seul niveau : la phrase fait 94 à 176 px et les réponses 31 à 39 px. Sur un téléphone avec plusieurs niveaux côte à côte, le texte ne descend plus sous une taille lisible (17 px environ) et la page défile.
 
+## Espace enseignant (🔒, mot de passe)
+
+Lien discret « 🔒 Espace enseignant » en bas de chaque page (adresse : `#prof`). Écran de connexion : bouton 👁 pour voir ce qu’on tape, avertissement si la touche Verr. Maj est activée, case « Rester connectée sur cet ordinateur ». Bouton « 🔒 Verrouiller » pour refermer. Après le mot de passe :
+- **Le manuel d’exercices complet** (« Dans mon cahier d’orthographe CM2 », PDF) : l’ouvrir dans un nouvel onglet, ou le télécharger.
+- **Les exercices du manuel, un par un, avec leur correction** : choisissez des exercices de n’importe quels chapitres en tapant « 00, 13, 25 », une plage « 20-25 » ou « 100-109 », un chapitre « ch1 » ou « ch10 », ou en cliquant dans la liste. Un numéro inconnu est signalé. L’ordre suit votre sélection ou les numéros.
+- **Projeter au TNI** : la consigne du chapitre et les phrases en grand, une par une (Espace) ou toutes d’un coup (A). **C** affiche ou masque la correction, en dessous de chaque phrase (mot à écrire en gras ; au chapitre 1, sujet souligné en bleu et verbe en rouge). ← → pour changer d’exercice, F plein écran, Échap pour revenir. Aucun défilement au TNI, correction comprise ; le texte ne descend jamais sous 16 px (sur un petit écran, la page défile). Une espace insécable est placée avant ? ! : ; et dans les guillemets : un « ? » ne se retrouve jamais seul en début de ligne.
+- **Préparer le PDF** : aperçu A4 avec le logo et une ligne « Prénom / Date », exercices à la suite (aucun n’est coupé entre deux pages) ou un par page, lignes pour recopier en option. Case **« Ajouter la correction au verso »** : chaque exercice est au recto et sa correction sur la page suivante ; imprimez en recto verso. Un exercice qui dépasserait une page est signalé. Cliquez sur « Imprimer / Enregistrer en PDF », puis choisissez « Enregistrer au format PDF ». Dans l’aperçu de claude.ai, l’impression est bloquée : un message l’explique.
+- **Banque d’exercices (BEX)** : troisième mise en page de « Préparer le PDF ». Chaque exercice est imprimé en grand sur une page **A4 paysage** : le texte s’agrandit tout seul pour occuper la page (jamais sous 21 pt pour les 120 exercices). Au **verso**, la correction est écrite comme dans le cahier : **cursive scolaire bleue** (Playwrite FR Moderne) sur **papier Seyès** (grandes lignes tous les 8 mm, marge rouge), une ligne d’écriture par grande ligne. Elle ne garde que ce que l’élève écrit, sans les explications pour l’enseignant. Au chapitre 5, la raison demandée par la consigne est écrite à la suite ; au chapitre 1, le sujet est souligné en bleu et le verbe en rouge. Imprimez en **recto verso, retournement sur le bord court**, orientation « Paysage ». Le papier Seyès et le logo sont dessinés comme du contenu, pas comme des fonds : ils s’impriment même quand l’option « Imprimer les arrière-plans » est décochée (Safari par défaut). Pas de ligne « Prénom / Date » sur ces fiches, faites pour resservir.
+- Les lignes pour répondre sont des traits pleins sur fond blanc opaque (aucune transparence) : elles s’impriment de la même façon dans Safari, Chrome, Edge et Firefox, et restent blanches quand le PDF est ouvert dans une autre application.
+
+**Le manuel** : 120 exercices (00 à 119), 12 chapitres de 10 exercices ; chapitre *k* = notion *k* de l’appli (chapitre 0 = notion 00… chapitre 11 = notion 11). Une consigne par chapitre, donnée avec chaque exercice.
+
+**Exercices disponibles** : les 120 exercices du manuel (00 à 119), avec leur correction.
+
+### Protection : comment ça marche
+
+Le dépôt GitHub est public : tout ce qui est dans `public/` peut être lu par n’importe qui. Le contenu de l’espace enseignant est donc **chiffré** (AES-256-GCM, clé tirée de votre mot de passe par PBKDF2-SHA256, 310 000 itérations) :
+- `prive/` contient les originaux : `manuel.pdf` et `exercices.mjs` (phrases, consignes et corrections). **Ce dossier n’est jamais envoyé sur GitHub** (il est dans `.gitignore`).
+- `npm run chiffrer` fabrique `public/prof/` (`cle.json`, `exos.bin`, `manuel.bin`) : ces fichiers sont publiés, mais illisibles sans le mot de passe.
+- Le mot de passe n’est écrit nulle part : ni dans le code, ni sur GitHub, ni sur Vercel. Il est oublié quand vous fermez l’onglet, sauf si vous cochez « Rester connectée sur cet ordinateur » (à éviter sur un ordinateur partagé ; « 🔒 Verrouiller » l’oublie à nouveau). La clé de stockage (`cm2-orthographe-prof`) est propre à cette appli.
+
+**Première mise en place** (une seule fois, dans le terminal de VS Code, dans le dossier du projet) :
+1. Vérifiez que Node est installé : `node -v` doit afficher v18 ou plus. Sinon, installez la version « LTS » depuis nodejs.org.
+2. `npm run chiffrer` : tapez votre mot de passe (au moins 10 caractères ; une petite phrase est idéale). Il s’affiche **en clair** pendant la frappe, puis le script écrit « Mot de passe enregistré : « … » (N caractères) » et demande « Est-ce exactement le mot de passe voulu ? (o/n) ». Les espaces au début et à la fin sont retirées. Répondez `o` : le script vérifie lui-même que ce mot de passe ouvre l’espace (« ✓ Contrôle réussi »). Notez-le, puis tapez `clear`.
+3. `git status` : `public/prof/` doit apparaître, `prive/` jamais. Puis `git add .`, `git commit -m "Espace enseignant"`, `git push`.
+4. `npm run verifier` : retapez le mot de passe ; le script dit si c’est le bon, et si la version chiffrée de votre dossier est bien celle envoyée sur GitHub (donc celle du site).
+
+**Changer de mot de passe, ou après une mise à jour des exercices** : relancez `npm run chiffrer`, puis `git add .`, `git commit`, `git push`. Si vous oubliez le mot de passe, rien n’est perdu : les originaux sont dans `prive/`, il suffit de rechiffrer.
+
+**Attention** : si vous supprimez le dossier `prive/` de votre ordinateur, vous perdez les originaux. Gardez une copie du zip.
+
+L’aperçu publié sur claude.ai utilise un mot de passe de test (`apercu-ortho-2026`) ; le manuel complet y est inclus (le fichier reste sous 16 Mo). Le zip ne contient pas `public/prof/` : c’est votre commande `npm run chiffrer` qui le crée, avec votre mot de passe.
+
 ## Réglages « Support » et « Exercices bruts » (S'entraîner et En classe)
 
 - **Support** : toutes les phrases, **courtes** (8 mots au plus), **moyennes** (9 à 14), **longues** (15 et plus), ou **extrait** (2 à 4 phrases). En extrait, « clique sur tous les… » se fait sur plusieurs phrases qui se suivent ; sinon, la phrase est replacée dans son extrait. Si une notion manque de phrases de la longueur demandée, l'app prend la plus proche et l'indique. Paramètre de lien : `p=toutes|courte|moyenne|longue|extrait`.
@@ -71,7 +104,9 @@ Les tapuscrits sont protégés (`"droits": "protégé"`). L'application n'affich
 ```
 public/
   index.html, css/theme.css (couleur + icône), css/style.css (charte commune), assets/logo.png, favicon.png
-  js/app.js            routeur (#accueil, #apprendre, #reviser, #entrainer, #classe) + écrans
+  js/app.js            routeur (#accueil, #apprendre, #reviser, #entrainer, #classe, #prof) + écrans
+  js/prof.js           espace enseignant (sélection, projection, impression) ; js/coffre.js : déchiffrement
+  prof/                contenu chiffré de l’espace enseignant (créé par npm run chiffrer)
   js/classroom.js      mode En classe
   js/exercise.js       un exercice (saisie, choix, clic, tableau), retours ciblés
   js/homo.js           homophones : rôle de chaque mot, mot de remplacement (avait, était, ici…), familles
@@ -86,7 +121,9 @@ public/
   js/content/lexique.js  banques de mots validées (03, 04, 05) ; verbes de la 07 dans gen/n07.js
   js/gen/brut.js         exercices bruts
   js/gen/index.js        registre des notions, support, vérification des réponses
-tools/  annot.mjs (lecture des annotations), corpus.mjs (validation + index), tag_homophones.mjs
+tools/  annot.mjs (lecture des annotations), corpus.mjs (validation + index), tag_homophones.mjs,
+        chiffrer.mjs, verifier.mjs (espace enseignant), bundle.mjs (aperçu en un seul fichier)
+prive/  originaux de l’espace enseignant (manuel.pdf, exercices.mjs) — JAMAIS publié
 tests/  run.mjs (Node), e2e.py (navigateur)
 ```
 
@@ -104,15 +141,18 @@ tests/  run.mjs (Node), e2e.py (navigateur)
 - **revérifie chaque réponse de façon indépendante** : remise dans le trou, elle doit redonner exactement la phrase du fichier source, relue directement dans le JSON sans passer par l'analyseur. « Le mot mal écrit » doit différer de la source d'un seul mot. Le conjugueur est comparé à une table de formes écrite à la main ;
 - fabrique 3 000 exercices au hasard par notion et par niveau ; contrôle les QCM, les séances, les exercices bruts et le réglage Support.
 
-Dernier passage : **184 990 contrôles, 0 échec**.
+Dernier passage : **186 114 contrôles, 0 échec** (dont l’espace enseignant : chaque question a sa correction, chaque trou ou choix sa réponse, la phrase du manuel reprise dans la correction, nombre d’exercices par chapitre, lecture de « 00, 13, 25 », prive/ dans .gitignore, public/prof/ jamais en clair).
 
-`npm run test:navigateur` (Python + Playwright) parcourt les 4 modes dans Chrome sur téléphone (390 px), portable (1280 px) et TNI (1920 px) : Apprendre pour chaque notion prête, Réviser, S'entraîner (3 réglages de support et d'exercices bruts, « Refaire mes erreurs »), En classe (exercices flash, phrases longues, QCM). Il vérifie qu'aucune bonne réponse n'est refusée, qu'il n'y a ni erreur JavaScript, ni débordement horizontal, ni défilement sur le TNI. Il vérifie aussi le focus visible au clavier et le contraste des textes (≥ 4,5:1). Dernier passage : **1 423 contrôles, 0 problème**.
+`npm run test:navigateur` (Python + Playwright) parcourt les 4 modes dans Chrome sur téléphone (390 px), portable (1280 px) et TNI (1920 px) : Apprendre pour chaque notion prête, Réviser, S'entraîner (3 réglages de support et d'exercices bruts, « Refaire mes erreurs »), En classe (exercices flash, phrases longues, QCM). Il vérifie qu'aucune bonne réponse n'est refusée, qu'il n'y a ni erreur JavaScript, ni débordement horizontal, ni défilement sur le TNI. Il vérifie aussi le focus visible au clavier et le contraste des textes (≥ 4,5:1). Il teste aussi l’espace enseignant : mauvais puis bon mot de passe, sélection et ordre, questions une par une et correction, aucun défilement au TNI sur tous les exercices avec toutes les corrections, impression avec ou sans correction au verso (lignes à fond blanc), banque d’exercices en A4 paysage (Seyès, cursive bleue, aucun exercice sur deux pages), verrouillage. Dernier passage : **2 692 contrôles, 0 problème**.
 
 ## Polices (RGPD)
 
 Titres en cursive scolaire (*Playwrite FR Moderne*) et texte en *Andika*, chargés depuis Google Fonts. Pour un site sans service tiers : placer les `.woff2` dans `public/fonts/`, supprimer les `<link>` Google Fonts de `index.html` et ajouter les `@font-face` en tête de `style.css` (mêmes noms de familles). Sans ces polices, l'application reste utilisable avec les polices du système.
 
 ## À valider par l'enseignante
+
+### Espace enseignant — corrections du manuel (rédigées par Claude)
+Toutes les corrections et remarques de `prive/exercices.mjs` sont à valider : étape 1, chapitres 0 à 2 (00 à 29) ; étape 2, chapitres 3 à 11 (30 à 119). Chaque correction de chapitre à trous donne le mot complet (partie à écrire en gras) ; aux chapitres 5, 6, 7 et 10, elle dit aussi pourquoi (classe du mot, infinitif ou participe passé, temps, auxiliaire et sens de la flèche). Les cas litigieux sont listés plus bas (« Cas litigieux — espace enseignant »).
 
 Tout ce qui suit a été rédigé ou décidé par Claude. Chaque phrase du corpus porte `"validé": false` jusqu'à relecture.
 
@@ -194,3 +234,32 @@ Tout ce qui suit a été rédigé ou décidé par Claude. Chaque phrase du corpu
 - Orthographe d'avant 1990 (*volette*, *ruisselle*, *maîtrise*).
 - 08 : *ramasser, comment, moniteur…* gardés comme pièges (« on n'entend pas /ɔ̃/ ») ; *bonbon* ajouté aux exceptions ; *timide* remplacé dans le mémo.
 - 05 : classement *nom féminin / verbe conjugué / participe passé* (comme le cahier).
+
+## Cas litigieux — espace enseignant, étape 1 (chapitres 0 à 2)
+
+Mon choix s’applique en attendant votre réponse (« 1 ok, 2 retirer… »).
+1. **Ch. 0, phrase 3 de chaque exercice** : le second trou n’est pas un mot de la leçon (« Sens-**la** », « Pose-**le** »). Correction : le pronom, avec une remarque. *Autre option : laisser la remarque de côté.*
+2. **00, phrase 2** : « ______ préfères-tu du lait ? » → **Ou** (c’est un choix), avec une remarque. « Où » n’aurait pas de sens ici.
+3. **11, phrase 1** : « Le village joue sur la place » est correct, mais curieux. Correction gardée.
+4. **12 et 16** : en changeant de sujet, « son équipe » devient « leur équipe », « leur étoile » devient « son étoile ». Remarque ajoutée. *Autre option : ne changer que le verbe, comme le dit la consigne.*
+5. **15** : « La majorité des élèves participe / participent » : les deux sont acceptés (remarque).
+6. **21** : le manuel écrit « (un gâteau ou / ou) ». Projeté et imprimé : « un gâteau **(ou / où)** ». *Autre option : recopier tel quel.*
+7. **23** : « (Quels / Quelles)souvenirs » : espace ajoutée.
+8. **25** : « (mais / mes) chaussures » : aucun choix ne convient ; correction « **mais ses** chaussures ». « ri (et / est) rentrés » : correction « **et sont** rentrés ». « Quel / Quelle drôle d’après-midi » : les deux acceptés. *Autre option : corriger la phrase du manuel (« mais ses chaussures », « et sont rentrés »).*
+9. **26** : « Personne (a / à) encore trouvé » : il manque « n’ ». Correction « Personne **n’a** encore trouvé ».
+10. **28** : « (et / est) resté très calme » : correction « **et est** resté » (rester se conjugue avec être).
+11. **27** : « (leurs / leur) matériel » → **leur** (un seul matériel).
+
+## Cas litigieux — espace enseignant, étape 2 (chapitres 3 à 11)
+
+1. **Ch. 3, mots devinés à partir de peu de lettres** : 34 « je f__ » → **fouille** ; 35 « je le m__ » → **mouille** ; 35 « au berc__ » → **bercail** ; 36 « en vadr__ » → **vadrouille** ; 37 « Les ennemis gr____ » → **grouillent** ; 39 « en plein poitr____ » → **poitrail** (masculin, à cause de « plein »).
+2. **43, phrase 1** : échanger « silencieuse » et « appliqués » ne donne pas de sens (« des cahiers silencieux »). Correction : « Les élèves **silencieux** et **appliqués** rangent leurs cahiers. » *Autre option : « Les élèves appliqués rangent leurs cahiers en silence ».*
+3. **Ch. 4, phrases qui ont déjà un sens** : 46.2 et 49.2 : rien à déplacer (remarque). 43.2 et 44.1 : échange proposé, avec une remarque. *Autre option : traiter 43.2 et 44.1 comme 46.2 (rien à déplacer).*
+4. **45.2** : « des affiches **nouvelles** sur un panneau **coloré** » (on accepte aussi « de nouvelles affiches »).
+5. **Ch. 5, mots sans -e muet** : la consigne donne trois raisons (nom féminin, verbe conjugué, participe passé), mais certains mots n’ont pas de -e muet : infinitifs (préparer, visiter, aider, changer) et participes passés avec avoir (gelé, fermé, monté, planté, rangé). Correction : « pas de -e muet », avec la raison. 59.3 « éteint__ » : rien à ajouter.
+6. **Coquilles du manuel corrigées** à l’écran et à l’impression : 54.3 « lce matin » → « ce matin » ; 56.2 « devevenu » → « devenu » ; 73.3 « s’inquit__ » → « s’inquiét__ » ; 110.2 « au levé du soleil » → « au lever du soleil ». *Autre option : recopier tel quel.*
+7. **Ch. 8** : en 80 et 81, le trou contient aussi la voyelle (c**on**teur, t**om**ber, c**om**ptons, c**am**ping, t**im**bre) ; « timbre » se prononce /ɛ̃/, pas /ɔ̃/. Mots où l’on n’entend pas /ɔ̃/ : ramasser, moniteur, comment, résonne, jardinier, donne (remarques). bonbon : exception. En 80, « Le c__teur » → **conteur** (un compteur ne fait pas tomber une montre).
+8. **Ch. 9, ces ou ses** : en 96.3, 97.1, 98.3 et 99.1, les deux sont possibles ; correction **ces** (je montre), avec une remarque.
+9. **Ch. 10** : « ont été posées / dessinées / installées / envoyées » sont traités comme « être » (accord avec le sujet).
+10. **69.1** « poursuivr__ » → poursuivr**e** (3e groupe) ; 65.1 et 69.1 ont deux trous.
+11. **Ch. 11** : 119.2 « Les **carnavals** de Nice » (il n’y en a qu’un ; on pense à plusieurs années) ; 119.3 « Les **choux-fleurs** poussent dans ces jardins ». Restent au singulier : le soleil, le sol, beaucoup de monde, ce soir, avec aisance, de cheminée.

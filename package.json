@@ -7,7 +7,10 @@
     "corpus": "node tools/corpus.mjs",
     "test": "node tools/corpus.mjs && node tests/run.mjs",
     "test:navigateur": "python3 tests/e2e.py",
-    "start": "npx --yes serve public"
+    "start": "npx --yes serve public",
+    "apercu": "node tools/bundle.mjs",
+    "chiffrer": "node tools/chiffrer.mjs",
+    "verifier": "node tools/verifier.mjs"
   },
   "license": "UNLICENSED"
 }

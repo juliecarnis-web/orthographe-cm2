@@ -17,7 +17,8 @@ import { NOTIONS } from '../public/js/content/notions.js';
 import { buildGroups, buildSession } from '../public/js/session.js';
 import { TEXTS } from '../public/js/content/corpus.js';
 import * as n01 from '../public/js/gen/n01.js';
-import { readFileSync, readdirSync } from 'node:fs';
+import { readFileSync, readdirSync, existsSync } from 'node:fs';
+import { parseSelection, typo, chapOf } from '../public/js/prof.js';
 import { SENTENCES } from '../public/js/textes.js';
 
 // Phrases SOURCES relues directement dans les fichiers JSON (sans l'analyseur du corpus).
@@ -361,6 +362,71 @@ rouge rouge rouges rouges|médiéval médiévale médiévaux médiévales|neuf n
     const [m, ...f] = line.split(' ');
     ok(adjForms(m).slice(0, 4).join(' ') === [m, ...f].join(' '), `adjectif ${m}`, `${adjForms(m).slice(0, 4).join(' ')} ≠ ${[m, ...f].join(' ')}`);
   }
+}
+
+// ───── Espace enseignant : données privées (prive/, absentes du dépôt public) et fichiers chiffrés (public/prof/)
+{
+  ok(/^prive\/$/m.test(readFileSync(new URL('../.gitignore', import.meta.url), 'utf8')), '.gitignore', 'le dossier prive/ doit être ignoré par git');
+  ok(existsSync(new URL('../prive/manuel.pdf', import.meta.url)) || !existsSync(new URL('../prive', import.meta.url)), 'prive/manuel.pdf', 'manuel PDF absent');
+  if (existsSync(new URL('../prive/exercices.mjs', import.meta.url))) {
+    const { EXERCICES: EX, CHAPITRES: CH } = await import('../prive/exercices.mjs');
+    const strip = (h) => h.replace(/<[^>]+>/g, '');
+    // Nombre d'exercices attendus par chapitre (10 dans le manuel) : chapitres déjà saisis.
+    const ATTENDU = { 0: 10, 1: 10, 2: 10, 3: 10, 4: 10, 5: 10, 6: 10, 7: 10, 8: 10, 9: 10, 10: 10, 11: 10 };
+    const PRETS = [...new Set(EX.map((e) => chapOf(e.n)))];
+    ok(new Set(EX.map((e) => e.n)).size === EX.length, 'exercices du manuel', 'numéros en double');
+    ok(Object.keys(CH).length === 12 && Object.keys(CH).every((c, k) => c === String(k) && CH[c].titre && CH[c].consigne && CH[c].notion === String(k).padStart(2, '0')), 'chapitres du manuel', '12 chapitres (0 à 11) avec titre, consigne et notion');
+    for (const c of PRETS) ok(EX.filter((e) => chapOf(e.n) === c).length === ATTENDU[c], `chapitre ${c}`, `${ATTENDU[c]} exercices attendus (${EX.filter((e) => chapOf(e.n) === c).length})`);
+    for (const e of EX) {
+      const w = `manuel ${e.n}`, c = chapOf(e.n);
+      ok(/^(\d\d|1[01]\d)$/.test(e.n) && CH[c], w, 'numéro ou chapitre');
+      ok(Number(e.n) >= 0 && Number(e.n) <= 119, w, 'numéro hors du manuel');
+      ok(e.items.length > 0 && e.items.every((it) => strip(it.q).trim().length > 3 && strip(it.c).trim().length > 3), w, 'chaque question doit avoir sa correction');
+      for (const f of [e.banner, e.img].filter(Boolean)) ok(existsSync(new URL(`../prive/img/${f}`, import.meta.url)), w, `image ${f} absente de prive/img/`);
+      for (const it of e.items) {
+        const trous = (it.q.match(/class="trou"/g) || []).length, choix = (it.q.match(/class="choix"/g) || []).length;
+        const rep = (it.c.match(/<b>/g) || []).length;
+        // Chaque trou ou chaque choix a sa réponse en gras dans la correction.
+        if (['0', '3', '5', '6', '7', '8', '9', '10'].includes(c)) ok(trous > 0 && rep === trous, w, `trous (${trous}) et réponses (${rep}) : ${strip(it.q)}`);
+        if (c === '2') ok(choix > 0 && rep === choix, w, `choix (${choix}) et réponses (${rep})`);
+        if (c === '4') ok((it.q.match(/<b>/g) || []).length === (it.c.match(/<b>/g) || []).length && (it.q.match(/<b>/g) || []).length >= 2, w, 'adjectifs en gras : autant dans la correction que dans la phrase du manuel');
+        if (c === '11') ok(/^<b>.+<\/b>/.test(it.q) && /^(Les|Des|Ces) /.test(strip(it.c)) && /<b>/.test(it.c), w, 'groupe sujet en gras et phrase au pluriel');
+        if (c === '5' || c === '6' || c === '7' || c === '10') ok(/ <i>\(.+\)<\/i>$/.test(it.c), w, 'la correction explique le choix (classe du mot, auxiliaire…)');
+        if (c === '1') ok(/class="su"/.test(it.c) && /class="ve"/.test(it.c) && /pnew/.test(it.q), w, 'sujet (bleu) et verbe (rouge) dans la correction');
+        // La correction reprend la phrase du manuel : mêmes mots hors des trous (chapitres à trous).
+        if (['0', '3', '5', '6', '7', '8', '9', '10'].includes(c)) {
+          const sq = strip(it.q.replace(/<span class="trou"><\/span>/g, '\u0001')).split('\u0001');
+          const sc = strip(it.c.replace(/ <i>\(.*\)<\/i>$/, ''));
+          let pos = 0, fine = true;
+          for (const part of sq) { const k = sc.indexOf(part, pos); if (k < 0) { fine = false; break; } pos = k + part.length; }
+          ok(fine, w, `la correction doit reprendre la phrase du manuel : ${strip(it.q)}`);
+        }
+      }
+    }
+    const sel = parseSelection('00, 13 25 ; 20-21 ch1 x 205', EX);
+    ok(JSON.stringify(sel.list) === JSON.stringify(['00', '13', '25', '20', '21', '10', '11', '12', '14', '15', '16', '17', '18', '19']) && sel.unknown.join() === 'x,205', 'sélection', `lecture de « 00, 13 25 ; 20-21 ch1 x 205 » : ${JSON.stringify(sel)}`);
+    const s2 = parseSelection('00, 13, 25', EX);
+    ok(s2.list.join() === '00,13,25' && !s2.unknown.length, 'sélection', 'lecture de « 00, 13, 25 »');
+    const s3 = parseSelection('5', EX);
+    ok(s3.list.join() === '05', 'sélection', '« 5 » = exercice 05');
+    if (EX.some((e) => e.n === '105')) {
+      const s4 = parseSelection('105, 98-101, ch11', EX);
+      ok(s4.list.slice(0, 5).join() === '105,98,99,100,101' && s4.list.includes('110') && s4.list.length === 15, 'sélection', `numéros à 3 chiffres : ${JSON.stringify(s4)}`);
+    } else {
+      const s4 = parseSelection('105, ch10', EX);
+      ok(s4.later.length === 2 && !s4.unknown.length, 'sélection', `chapitres pas encore saisis signalés : ${JSON.stringify(s4)}`);
+    }
+  }
+  ok(typo('Viens-tu ? Oui ! Note : ceci ; « bien »') === 'Viens-tu ? Oui ! Note : ceci ; « bien »', 'typographie', 'espace insécable avant ? ! : ; et dans les guillemets');
+  ok(typo('<span class="choix">(a / à)</span> ?') === '<span class="choix">(a / à)</span> ?', 'typographie', 'balises intactes');
+  for (const f of ['exos.bin', 'manuel.bin', 'cle.json']) {
+    const u = new URL(`../public/prof/${f}`, import.meta.url);
+    if (!existsSync(u)) continue;
+    const head = readFileSync(u).subarray(0, 6000).toString('latin1');
+    ok(!/%PDF|Consigne|consigne|ORTHO|trou|choix|maîtresse|Recopie/.test(head), `public/prof/${f}`, 'fichier publié en clair : il doit être chiffré');
+  }
+  const idx = readFileSync(new URL('../public/index.html', import.meta.url), 'utf8');
+  ok(idx.includes('href="#prof"'), 'index.html', 'lien « Espace enseignant » en bas de page');
 }
 
 console.log(`\n${failures ? '✗' : '✓'} ${total} contrôles, ${failures} échec(s). ${all.length} exercices possibles à partir de ${TEXTS.reduce((a, t) => a + t.phrases.length, 0)} phrases annotées.`);

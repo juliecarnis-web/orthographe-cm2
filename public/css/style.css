@@ -585,3 +585,171 @@ sup.num { font-family: var(--f-body); font-size: .62em; font-weight: 700; color:
   .cjgrid.in input { width: min(12em, 46vw); }
   .homtab td:first-child { white-space: normal; }
 }
+
+/* ───────────── Espace enseignant (#prof) ───────────── */
+.site-foot { text-align: center; padding: 28px 16px 36px; }
+.prof-link { color: #46523f; font-size: .95rem; text-decoration: none; border-bottom: 1px dotted currentColor; }
+.prof-link:hover, .prof-link:focus-visible { color: var(--subject-ink); }
+body.tni-play .site-foot, body.printing .site-foot { display: none; }
+.plogin { max-width: 460px; }
+.plogin input { width: 100%; font-size: 1.1rem; padding: 10px 12px; border: 1px solid #c3d3bd; border-radius: 10px; margin-top: 6px; }
+.pwrow { display: flex; gap: 8px; align-items: center; margin-top: 6px; }
+.pwrow input { margin-top: 0; flex: 1; }
+.pweye { min-width: 48px; padding: 8px 10px; }
+.pweye[aria-pressed="true"] { background: var(--subject-soft); }
+.premember { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 14px 0 4px; font-weight: 600; cursor: pointer; }
+.premember input { width: 22px; height: 22px; margin: 0; flex: none; }
+.premember .vnote { font-weight: 400; margin: 0; }
+.ptop { margin: 0 0 8px; }
+.psel { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 10px 0 16px; }
+.psel input { font-size: 1.1rem; padding: 10px 12px; border: 1px solid #c3d3bd; border-radius: 10px; min-width: 220px; }
+.pchap { padding: 10px 0; border-top: 1px solid #e1ebdc; }
+.pchap-h { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-bottom: 8px; }
+.pchap-h b { color: var(--subject-ink); }
+.pex b { margin-right: 4px; }
+.pcart { margin: 6px 0 14px; padding-left: 1.6em; display: grid; gap: 6px; }
+.pcart li b { color: var(--subject-ink); }
+.pdel { border: 0; background: none; color: #a12a2a; cursor: pointer; font-size: 1rem; margin-left: 6px; }
+.xmsg { margin-top: 10px; padding: 10px 14px; border-radius: 10px; background: #fff4e5; border: 1px solid #f0b36a; color: #5a3200; }
+.xmsg code { background: #fff; padding: 0 4px; border-radius: 4px; }
+
+/* Supports (texte du manuel) : indices surlignés, mot en gras, mots surlignés du détective */
+.ptexte p { margin: 0 0 .5em; }
+.ptexte .ppas { margin: 0 0 .55em; }
+.ptexte .pl { display: inline-grid; place-items: center; width: 1.6em; height: 1.6em; border-radius: 50%; background: var(--subject); color: #fff; font-size: .8em; margin-right: .3em; vertical-align: .1em; }
+.ptexte .dlg { display: block; margin-bottom: .35em; }
+.ptexte mark { background: #fde2c4; color: inherit; padding: 0 .12em; border-radius: 3px; }
+.ptexte b.mot { font-weight: 800; }
+.pdocs.corr mark.ref[data-r="1"], .xcorr mark.ref[data-r="1"] { background: #ffe58a; }
+.pdocs.corr mark.ref[data-r="2"] { background: #d7c8f2; }
+.pdocs.corr mark.ref[data-r="3"] { background: #c6e2f7; }
+.pban { display: block; width: 100%; max-height: calc(var(--tz, 1) * 20vh); object-fit: contain; margin: 0 auto .6em; border-radius: 8px; }
+.ptitre { font-family: var(--f-title); color: var(--subject-ink); font-size: 1.15em; margin: 0 0 .4em; }
+.pimg { margin: 0 0 .6em; text-align: center; }
+.pimg img { max-width: 100%; max-height: calc(var(--tz, 1) * 60vh); object-fit: contain; }
+
+/* Projection */
+.pplay .pmain { --split: 57; flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 57fr) minmax(0, 43fr); gap: 2.2vh 1.6vw; padding: 1.6vh 1.8vw; }
+@media (max-height: 820px) { .pplay .ftop { padding: 6px 20px 2px; } .pplay .ftop .logo { width: 34px; height: 42px; } .pplay .fctrl { padding: 6px 14px 10px; } .pplay .fctrl .btn { padding-top: 8px; padding-bottom: 8px; } .pdocs, .pq { padding: 1.4vh 1.2vw; } }
+.pdocs { min-height: 0; overflow: hidden; background: #fff; border-radius: 16px; box-shadow: 0 1px 6px rgba(20, 50, 15, .12); padding: 2vh 1.6vw; }
+.psup { --tz: 1; font-size: calc(clamp(16px, 2.4vh, 32px) * var(--tz)); line-height: 1.5; }
+.pq { min-height: 0; overflow: hidden; background: #fff; border-radius: 16px; box-shadow: 0 1px 6px rgba(20, 50, 15, .12); padding: 2.2vh 1.6vw; }
+.pqin { --pz: 1; font-size: calc(clamp(16px, 2.3vh, 30px) * var(--pz)); line-height: 1.38; }
+.pconsigne { font-weight: 700; color: var(--subject-ink); margin: 0 0 .6em; }
+.pql { margin: 0; padding-left: 1.5em; display: grid; gap: .45em; }
+.pql.single, .xql.single { list-style: none; padding-left: 0; }
+.pcorr { display: block; margin-top: .25em; padding: .35em .6em; border-left: 4px solid #2f855a; background: #eaf6ef; color: #1c4532; border-radius: 0 8px 8px 0; font-size: max(16px, .92em); }
+.pnote { margin-top: .8em; padding: .5em .7em; border: 1px dashed #9cbf91; border-radius: 10px; background: #f3f8f1; font-size: max(16px, .88em); }
+@media (max-width: 899px) { .pplay .pmain { grid-template-columns: 1fr !important; } .pq, .pdocs { overflow: visible; } }
+@media (max-width: 699px) { .psup, .pqin { font-size: 17px; } }
+
+/* Aperçu avant impression et impression A4 : couleurs pleines, aucun fond transparent (certains lecteurs PDF les rendent en noir). */
+.pbar { max-width: 210mm; margin: 0 auto; }
+.xpaper { background-color: #ffffff; max-width: 210mm; margin: 18px auto; padding: 14mm 14mm 10mm; box-shadow: 0 2px 16px rgba(20, 50, 15, .15); color: #111111; font-size: 11pt; line-height: 1.38; }
+.xsheet { background-color: #ffffff; }
+.xtop { display: flex; align-items: center; gap: 12px; border-bottom: 2px solid #33702a; padding-bottom: 8px; margin-bottom: 10px; }
+.xtop .logo { width: 44px; height: 54px; flex: none; }
+.xtop b { display: block; color: #23501c; font-size: 14pt; }
+.xtop span { color: #555555; font-size: 10pt; }
+.xname { margin-left: auto; font-size: 10pt; color: #333333; white-space: nowrap; }
+.xex { break-inside: avoid; page-break-inside: avoid; padding: 8px 0 12px; border-bottom: 1px solid #d5e2cf; background-color: #ffffff; }
+.xex:last-child { border-bottom: 0; }
+.perpage .xex + .xex, .xbreak { break-before: page; page-break-before: always; }
+.xh { display: flex; align-items: baseline; gap: 10px; margin-bottom: 4px; }
+.xn { background-color: #33702a; color: #ffffff; font-weight: 700; border-radius: 6px; padding: 1px 8px; font-size: 12pt; }
+.xsf { font-weight: 700; color: #23501c; text-transform: uppercase; font-size: 9.5pt; letter-spacing: .03em; }
+.xch { margin-left: auto; color: #555555; font-size: 9pt; font-style: italic; }
+.xcons { font-weight: 700; margin: 4px 0 6px; }
+.xex.xlong { break-inside: auto; page-break-inside: auto; }
+.xsup .pban { max-height: 22mm; width: auto; max-width: 100%; margin: 0 0 4px; }
+.xsup .pimg img { max-height: 110mm; }
+.xtexte { font-size: 11pt; line-height: 1.45; }
+.xtexte mark { background-color: #fde2c4; }
+.xql { margin: 6px 0 2px; padding-left: 1.4em; }
+.xql li { margin: 2px 0; }
+.xlines { margin-top: 6px; background-color: #ffffff; }
+.xline { height: 8.4mm; border-bottom: 0.3mm solid #8c8c8c; background-color: #ffffff; }
+.xcorr .xcl { margin: 6px 0 0; padding-left: 1.4em; }
+.xcorr .xcl li { margin: 0 0 8px; }
+.xcorr .xq { display: block; color: #555555; font-size: 10pt; }
+.xcorr .xc { display: block; font-size: 11pt; }
+.xnote { font-size: 10pt; font-style: italic; color: #333333; }
+.xfoot { text-align: right; color: #777777; font-size: 8pt; margin-top: 6px; }
+@page { size: A4 portrait; margin: 10mm 10mm 12mm; }
+@media print {
+  html, body { background-color: #ffffff !important; }
+  .site-header, .site-foot, .no-print, .skip { display: none !important; }
+  main#app { max-width: none !important; padding: 0 !important; margin: 0 !important; }
+  .xpaper { box-shadow: none; margin: 0; padding: 0; max-width: none; }
+  .xn, .xtexte mark, .xtop { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+
+.psup.noban .pban { display: none; }
+.pql li.pinl .pcorr { display: inline-block; margin: 0 0 0 .5em; padding: .05em .55em; border-left: 0; border-radius: 6px; }
+.pql li.pinl .pcorr::before { content: "→ "; }
+.pcorr[data-r="1"] { background: #ffe58a; color: #3d2f00; }
+.pcorr[data-r="2"] { background: #d7c8f2; color: #2a1a4d; }
+.pcorr[data-r="3"] { background: #c6e2f7; color: #0d3350; }
+
+.pq.corrq .pql li:not(.pinl) > .pqq { font-size: max(16px, .84em); color: #46523f; }
+.pq.corrq .pql { gap: .3em; }
+.pq.corrq .pcorr { line-height: 1.3; }
+/* Espace enseignant : illustrations (chapitre 5) et bandes dessinées (chapitre 6) */
+.ptexte + .pimg { margin-top: .4em; }
+.pomis { padding: .6em .8em; border: 1px dashed #9cbf91; border-radius: 10px; background: #f3f8f1; font-size: max(16px, .8em); }
+.xsup .pimg.pbd img { max-height: 150mm; }
+
+/* ───── Orthographe : exercices sans support séparé (les phrases à compléter sont le support) ───── */
+.pplay .pmain.solo { grid-template-columns: minmax(0, 1fr) !important; }
+.pmain.solo .pdocs { display: none; }
+.pmain.solo .pq { padding: 2.4vh 3vw; }
+.pmain.solo .pqin { --pz: 1; font-size: calc(clamp(18px, 3vh, 40px) * var(--pz)); line-height: 1.5; }
+.pmain.solo .pql { gap: .7em; }
+.trou { display: inline-block; min-width: 2.2em; border-bottom: .09em solid currentColor; vertical-align: baseline; height: .9em; }
+.trou.l { min-width: 3.6em; }
+.choix { font-weight: 800; white-space: nowrap; }
+.pcorr b, .xc b { color: #1b5e20; }
+.su { text-decoration: underline; text-decoration-color: #1e5bc6; text-decoration-thickness: .12em; text-underline-offset: .18em; }
+.ve { text-decoration: underline; text-decoration-color: #c62828; text-decoration-thickness: .12em; text-underline-offset: .18em; }
+.cons-b { color: #1e5bc6; } .cons-r { color: #c62828; }
+.pnew { display: block; margin-top: .15em; }
+.xql .pnew { margin-top: 0; }
+@media print { .su, .ve, .cons-b, .cons-r { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
+
+/* ───── Banque d'exercices (BEX) : A4 paysage, correction au verso en cursive bleue sur papier Seyès ───── */
+.xpaper.bex { background: none; box-shadow: none; padding: 0; max-width: none; width: 297mm; margin: 18px auto; }
+.bsheet { width: 297mm; height: 209mm; box-sizing: border-box; padding: 10mm; overflow: hidden; background-color: #ffffff; color: #111111;
+  display: flex; flex-direction: column; break-after: page; page-break-after: always; box-shadow: 0 2px 16px rgba(20, 50, 15, .15); margin: 0 0 18px; }
+.bsheet:last-child { break-after: auto; page-break-after: auto; }
+.btop { display: flex; align-items: center; gap: 10px; border-bottom: 2px solid #33702a; padding-bottom: 3mm; margin-bottom: 4mm; flex: none; font-size: 12pt; }
+.btop .logo { width: 34px; height: 42px; flex: none; }
+.btop b { color: #23501c; font-size: 14pt; }
+.btop .bsub { color: #444444; }
+.btop .bnum { margin-left: auto; background-color: #33702a; color: #ffffff; font-weight: 700; border-radius: 6px; padding: 1px 10px; font-size: 16pt; }
+.btop .bch { color: #555555; font-style: italic; font-size: 10pt; }
+.bverso .btop { border-bottom-color: #7d84c4; margin-bottom: 2mm; }
+.bbody { flex: 1; min-height: 0; overflow: hidden; --bz: 2; font-size: calc(12pt * var(--bz)); line-height: 1.5; }
+.bbody .xex { border: 0; padding: 0; }
+.bbody .xcons { font-size: 1em; margin: 0 0 .5em; }
+.bbody .xql { margin: 0; padding-left: 1.5em; }
+.bbody .xql li { margin: 0 0 .45em; }
+.bbody .xline { height: 11mm; }
+/* Verso : papier Seyès (SVG) et correction en cursive scolaire bleue, une ligne d'écriture tous les 8 mm. */
+.bseyes { position: relative; width: 277mm; height: 170mm; flex: none; overflow: hidden; background-color: #ffffff; }
+.bsvg { position: absolute; left: 0; top: 0; display: block; }
+.btext { position: relative; box-sizing: border-box; height: 100%; padding: 0 6mm 0 28mm; font-family: var(--f-title); color: #1d3fa6;
+  font-size: var(--seyes-fs, 4.6mm); line-height: 8mm; font-weight: 400; }
+.btext .bline { margin: 0; }
+.btext .bno { margin-left: -19mm; display: inline-block; width: 14mm; text-align: right; margin-right: 5mm; }
+.btext b { font-weight: 400; color: #1d3fa6; }
+.btext .su, .btext .ve { text-decoration-thickness: .5mm; text-underline-offset: 1mm; }
+.btext .bprobe { display: inline-block; width: 0; height: 0; vertical-align: baseline; }
+@media print {
+  body.print-bex main#app { padding: 0 !important; }
+  .xpaper.bex { margin: 0; width: auto; zoom: 1 !important; }
+  .bsheet { box-shadow: none; margin: 0; }
+  .bsvg, .btop .bnum, .btext { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+
+.xtop .logo-img { width: 44px; height: 54px; object-fit: contain; flex: none; }
+.btop .logo-img { width: 34px; height: 42px; object-fit: contain; flex: none; }

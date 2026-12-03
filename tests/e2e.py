@@ -203,6 +203,90 @@ def keyboard_and_contrast(page, size):
         ok(r >= need, where, f'contraste {r} < {need} pour {tag}')
 
 
+def prof_check(page, size):
+    """Espace enseignant : mot de passe, sélection, projection (question par question, correction), impression, verrouillage."""
+    import os
+    where = f'[{size}] espace enseignant'
+    if not os.path.exists(os.path.join(os.path.dirname(__file__), '..', 'public', 'prof', 'cle.json')):
+        print(f'  {where} : pas encore chiffré, test sauté'); return
+    nav(page, '#accueil')
+    ok(page.locator('.site-foot a[href="#prof"]').count() == 1, where, 'lien « Espace enseignant » absent du bas de page')
+    nav(page, '#prof')
+    page.wait_for_selector('#pw')
+    page.fill('#pw', 'pas-le-bon-mot-de-passe'); page.click('#pweye')
+    ok(page.get_attribute('#pw', 'type') == 'text', where, 'le bouton 👁 n’affiche pas le mot de passe')
+    page.click('#pweye'); page.click('#pgo')
+    page.wait_for_function("document.querySelector('#pmsg').textContent.includes('incorrect')", timeout=20000)
+    ok(page.locator('#pnums').count() == 0, where, 'un mauvais mot de passe ne doit pas ouvrir l’espace')
+    page.fill('#pw', os.environ.get('PROF_MDP', 'apercu-ortho-2026')); page.click('#pgo')
+    try:
+        page.wait_for_selector('#pnums', timeout=20000)
+    except Exception:
+        print(f'  {where} : mot de passe de test refusé (coffre chiffré avec votre mot de passe), test sauté'); return
+    no_overflow(page, where)
+    n_all = page.locator('.pex').count()
+    page.click('#pclear')
+    page.fill('#pnums', '00, 13, 25, 205'); page.click('#psel button')
+    ok(page.locator('#pcart li').count() == 3, where, 'sélection « 00, 13, 25 » non prise en compte')
+    ok('205' in page.inner_text('#punk'), where, 'numéro inconnu non signalé')
+    page.click('[data-g="order"][data-v="num"]')
+    ok([t.strip()[:2] for t in page.locator('#pcart li b').all_inner_texts()] == ['00', '13', '25'], where, 'ordre des numéros')
+    page.click('#pplay'); page.wait_for_selector('.pplay')
+    ok(page.locator('.pql li').count() == 0, where, 'les questions doivent apparaître une par une')
+    page.keyboard.press(' '); page.wait_for_timeout(80)
+    ok(page.locator('.pql li').count() == 1, where, 'Espace n’affiche pas la première question')
+    page.keyboard.press('c'); page.wait_for_timeout(80)
+    ok(page.locator('.pcorr').count() >= 1, where, 'C n’affiche pas la correction')
+    page.keyboard.press('Escape'); page.wait_for_selector('#pprint')
+    # Tous les exercices, toutes les corrections : aucun défilement au TNI, texte jamais sous 16 px.
+    page.click('#pclear'); page.fill('#pnums', '0-119'); page.click('#psel button')
+    page.click('#pplay'); page.wait_for_selector('.pplay')
+    for i in range(n_all):
+        page.keyboard.press('c'); page.wait_for_timeout(120)
+        r = page.evaluate("""() => { const q = document.querySelector('.pq'), d = document.querySelector('.pdocs');
+            const fs = Math.min(...[...document.querySelectorAll('.psup p, .pqq, .pcorr, .pconsigne')].map((e) => parseFloat(getComputedStyle(e).fontSize)));
+            return [document.querySelector('.fnotion b').textContent, Math.max(q.scrollHeight - q.clientHeight, d.scrollHeight - d.clientHeight, document.documentElement.scrollHeight - innerHeight), fs, document.querySelectorAll('.pcorr').length]; }""")
+        ok(r[3] >= 1, where, f'correction absente sur l’exercice {r[0]}')
+        bad = page.evaluate(r"""() => { const t = document.querySelector('.pq').innerText; return (t.match(/[^\u00a0\u202f(«][?!;:](\s|$)/g) || []).concat(t.match(/ [?!;:»]/g) || []); }""")
+        ok(not bad, where, f'espace ordinaire avant ? ! : ; sur l’exercice {r[0]} : {bad}')
+        ok(r[2] >= 15.9, where, f'texte trop petit ({r[2]} px) sur l’exercice {r[0]}')
+        if size == 'tni':
+            ok(r[1] <= 2, where, f'défilement au TNI ({r[1]} px) sur l’exercice {r[0]} avec sa correction')
+        page.keyboard.press('ArrowRight'); page.wait_for_timeout(60)
+    page.keyboard.press('Escape'); page.wait_for_selector('#pprint')
+    # Impression : sans correction, puis avec la correction au verso ; lignes à fond blanc (pas de transparence).
+    page.click('#pclear'); page.fill('#pnums', '00, 13, 25'); page.click('#psel button')
+    page.click('#pprint'); page.wait_for_selector('#xpaper')
+    if page.is_checked('#xcorr'): page.click('#xcorr'); page.wait_for_selector('#xpaper')
+    if not page.is_checked('#xlines'): page.click('#xlines'); page.wait_for_selector('#xpaper')
+    ok(page.locator('.xex').count() == 3 and page.locator('.xcorr').count() == 0, where, 'impression : 3 exercices, sans correction')
+    ok(page.locator('.xtop .logo-img').count() == 1 and 'Prénom' in page.inner_text('.xtop'), where, 'impression : logo et ligne « Prénom / Date »')
+    bg = page.evaluate("() => [...document.querySelectorAll('.xline, .xlines, .xex, .xpaper')].map((e) => getComputedStyle(e).backgroundColor)")
+    ok(len(bg) > 3 and all(b == 'rgb(255, 255, 255)' for b in bg), where, f'lignes : fond blanc opaque attendu ({set(bg)})')
+    page.click('#xcorr'); page.wait_for_selector('.xcorr')
+    ok(page.locator('.xcorr').count() == 3 and page.locator('.xverso').count() == 3, where, 'impression : une correction au verso de chaque exercice')
+    # Banque d'exercices : A4 paysage, un exercice par page, correction au verso en cursive bleue sur Seyès.
+    page.click('[data-g="layout"][data-v="bex"]'); page.wait_for_selector('.bsheet'); page.wait_for_timeout(300)
+    ok(page.locator('.brecto').count() == 3 and page.locator('.bverso').count() == 3, where, 'BEX : 3 rectos et 3 versos')
+    ok('landscape' in page.evaluate("document.getElementById('xpagesize').textContent"), where, 'BEX : page A4 paysage')
+    ok(page.locator('.bverso .bsvg').count() == 3 and page.locator('.bverso .bsvg rect[fill="#ffffff"]').count() == 3, where, 'BEX : papier Seyès dessiné (fond blanc opaque)')
+    ok(page.evaluate("getComputedStyle(document.querySelector('.btext')).color") == 'rgb(29, 63, 166)', where, 'BEX : correction en bleu')
+    ok(page.locator('#xover').is_hidden(), where, 'BEX : aucun exercice ne doit dépasser une page')
+    ok(page.locator('.brecto img.logo-img').count() == 3, where, 'BEX : logo en image (imprimé même sans les fonds)')
+    page.click('[data-g="layout"][data-v="page"]'); page.wait_for_selector('#xcorr')
+    ok('portrait' in page.evaluate("document.getElementById('xpagesize').textContent"), where, 'retour en A4 portrait')
+    if not page.is_checked('#xcorr'): page.click('#xcorr'); page.wait_for_selector('.xcorr')
+    page.emulate_media(media='print')
+    ok(page.locator('.pbar').is_hidden() and page.locator('.site-foot').is_hidden(), where, 'impression : les réglages ne doivent pas être imprimés')
+    page.emulate_media(media='screen')
+    page.click('#xcorr'); page.wait_for_selector('#xpaper')
+    page.click('#xback'); page.wait_for_selector('#plock')
+    page.click('#plock'); page.wait_for_timeout(100)
+    nav(page, '#prof'); page.wait_for_selector('#pw')
+    page.reload(); page.wait_for_selector('#pw')
+    ok(page.evaluate("() => !localStorage.getItem('cm2-orthographe-prof') && !sessionStorage.getItem('cm2-orthographe-prof')"), where, 'Verrouiller doit oublier le mot de passe')
+
+
 def main():
     srv = serve()
     exe = shutil.which('google-chrome') or shutil.which('chromium')
@@ -220,6 +304,7 @@ def main():
             ok(page.locator('.picker .ncard.soon').count() == 12 - len(READY), f'[{size}] accueil', 'notions « Bientôt »')
             no_overflow(page, f'[{size}] accueil')
             keyboard_and_contrast(page, size)
+            prof_check(page, size)
             kinds = set()
             for nid in READY:
                 kinds |= flow_learn(page, size, nid)
