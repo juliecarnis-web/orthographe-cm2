@@ -6,3 +6,8 @@ dist/
 .tmp.driveupload/
 # Contenu privé de l’espace enseignant : seul public/prof/ chiffré est publié
 prive/
+
+# Originaux de l espace enseignant : jamais sur GitHub
+prive/
+dist/
+__pycache__/

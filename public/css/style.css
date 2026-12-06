@@ -737,18 +737,24 @@ body.tni-play .site-foot, body.printing .site-foot { display: none; }
 /* Verso : papier Seyès (SVG) et correction en cursive scolaire bleue, une ligne d'écriture tous les 8 mm. */
 .bseyes { position: relative; width: 277mm; height: 170mm; flex: none; overflow: hidden; background-color: #ffffff; }
 .bsvg { position: absolute; left: 0; top: 0; display: block; }
-.btext { position: relative; box-sizing: border-box; height: 100%; padding: 0 6mm 0 28mm; font-family: var(--f-title); color: #1d3fa6;
-  font-size: var(--seyes-fs, 4.6mm); line-height: 8mm; font-weight: 400; }
+.btext { --z: 1; --zn: 1; --zt: 1; --marge: 24mm; position: relative; box-sizing: border-box; height: 100%; overflow: hidden;
+  padding: 0 calc(5mm * var(--zn)) 0 calc(var(--marge) + 3mm * var(--zn)); font-family: var(--f-title); color: #1d3fa6;
+  font-size: calc(var(--seyes-fs, 4.6mm) * var(--z)); line-height: calc(8mm * var(--z)); font-weight: 400; overflow-wrap: break-word; }
 .btext .bline { margin: 0; }
-.btext .bno { margin-left: -19mm; display: inline-block; width: 14mm; text-align: right; margin-right: 5mm; }
+/* Numéros des questions dans la marge (taille plafonnée à ×2), sans décaler le texte. */
+.btext .bno { display: inline-block; box-sizing: border-box; font-size: calc(var(--seyes-fs, 4.6mm) * var(--zn)); line-height: 1;
+  width: calc(var(--marge) - 3mm * var(--zn)); margin-left: calc(0mm - var(--marge) - 1mm * var(--zn)); margin-right: calc(4mm * var(--zn));
+  padding-right: calc(1.5mm * var(--zn)); text-align: right; vertical-align: baseline; }
+/* Titre de la leçon, en rouge et souligné, comme dans le cahier. */
+.btext .btitre { color: #c62828; text-decoration: underline; text-decoration-color: #c62828; text-decoration-thickness: calc(.3mm * var(--zt)); text-underline-offset: calc(1mm * var(--zn)); }
 .btext b { font-weight: 400; color: #1d3fa6; }
-.btext .su, .btext .ve { text-decoration-thickness: .5mm; text-underline-offset: 1mm; }
+.btext .su, .btext .ve { text-decoration-thickness: calc(.4mm * var(--zt)); text-underline-offset: calc(1mm * var(--zn)); }
 .btext .bprobe { display: inline-block; width: 0; height: 0; vertical-align: baseline; }
 @media print {
   body.print-bex main#app { padding: 0 !important; }
   .xpaper.bex { margin: 0; width: auto; zoom: 1 !important; }
   .bsheet { box-shadow: none; margin: 0; }
-  .bsvg, .btop .bnum, .btext { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .bsvg, .btop .bnum, .btext, .btext .btitre { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
 
 .xtop .logo-img { width: 44px; height: 54px; object-fit: contain; flex: none; }

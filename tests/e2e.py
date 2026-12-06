@@ -7,7 +7,8 @@ Vérifie : aucune erreur JavaScript, aucun débordement horizontal, chaque bonne
 le clavier (Tab → focus visible, Entrée), et le contraste des textes principaux.
 Prérequis : pip install playwright && playwright install chromium (ou Chrome installé).
 """
-import functools, http.server, os, shutil, socketserver, sys, threading
+import functools, http.server, os, re, shutil, socketserver, sys, threading
+from collections import Counter
 from playwright.sync_api import sync_playwright
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'public')
@@ -203,6 +204,61 @@ def keyboard_and_contrast(page, size):
         ok(r >= need, where, f'contraste {r} < {need} pour {tag}')
 
 
+BEX_JS = r"""() => {
+  // Mesure à l'échelle réelle (à l'écran, la feuille est réduite pour tenir dans la fenêtre ; à l'impression, non).
+  const paper = document.getElementById('xpaper'), zoom = paper.style.zoom; paper.style.zoom = '';
+  const R = [];
+  for (const v of document.querySelectorAll('.bverso')) {
+    const z = Number(v.dataset.z), t = v.querySelector('.btext'), sey = v.querySelector('.bseyes');
+    const box = sey.getBoundingClientRect(), mm = box.height / 170, step = 8 * z;
+    const lines = [...t.querySelectorAll('.bline')].map((b) => {
+      const p = document.createElement('span'); p.style.cssText = 'display:inline-block;width:0;height:0;vertical-align:baseline'; b.prepend(p);
+      const y = (p.getBoundingClientRect().top - box.top) / mm; p.remove();
+      const h = b.getBoundingClientRect().height / mm;
+      return { y, h };
+    });
+    const ti = t.querySelector('.bline'), cs = getComputedStyle(ti), ct = getComputedStyle(t);
+    const mains = [...v.querySelectorAll('.bsvg line.bmain')].map((l) => Number(l.getAttribute('y1')));
+    const red = v.querySelector('.bsvg line[stroke="#d9403a"]');
+    R.push({ n: v.dataset.c, z, over: t.scrollHeight > t.clientHeight + 1 || t.scrollWidth > t.clientWidth + 1,
+      lines, titre: ti.textContent, isT: ti.classList.contains('btitre'), color: cs.color, deco: cs.textDecorationLine, decoColor: cs.textDecorationColor,
+      font: cs.fontFamily === ct.fontFamily && /Playwrite/.test(cs.fontFamily), size: cs.fontSize === ct.fontSize,
+      step: mains.length > 1 ? mains[1] - mains[0] : null, marge: red ? Number(red.getAttribute('x1')) : null });
+  }
+  paper.style.zoom = zoom;
+  return R;
+}"""
+ZOOMS = [4, 3.5, 3, 2.5, 2, 1.75, 1.5, 1.25, 1]
+
+
+def bex_versos_check(page, where, full=False):
+    """Versos des BEX : zoom adaptatif, titre rouge en 1re ligne, alignement sur le Seyès (pas de 8 mm × zoom)."""
+    R = page.evaluate(BEX_JS)
+    ok(len(R) > 0, where, 'BEX : aucun verso')
+    for r in R:
+        w = f"{where} BEX verso {r['n']}"
+        z = r['z']
+        ok(z in ZOOMS, w, f'zoom hors des crans ×1 à ×4 : {z}')
+        ok(not r['over'], w, f'la correction déborde du verso (zoom ×{z})')
+        ok(r['isT'] and re.fullmatch(r'Orthographe : .+ \(\d{2,3}\)', r['titre']) and r['titre'].endswith(f"({r['n']})"), w, f"titre de la leçon en 1re ligne, au bon format : {r['titre']!r}")
+        ok(r['color'] == 'rgb(198, 40, 40)' and 'underline' in r['deco'] and r['decoColor'] == 'rgb(198, 40, 40)', w, 'titre en rouge #c62828, souligné en rouge')
+        ok(r['font'] and r['size'], w, 'titre en cursive, de la même taille que l’écriture')
+        ok(r['step'] is not None and abs(r['step'] - 8 * z) < 0.01, w, f"Seyès : grandes lignes tous les 8 mm × {z} ({r['step']})")
+        ok(r['marge'] is not None and abs(r['marge'] - min(24 * z, 32)) < 0.01, w, f"marge = 24 mm × {z}, 32 mm au plus ({r['marge']})")
+        first = (1 if z >= 2 else 2) * 8 * z
+        ok(abs(r['lines'][0]['y'] - first) <= 0.3, w, f"1re ligne sur la {'1re' if z >= 2 else '2e'} grande ligne ({r['lines'][0]['y']:.2f} mm au lieu de {first} mm)")
+        for k, l in enumerate(r['lines']):
+            res = l['y'] % (8 * z)
+            ok(min(res, 8 * z - res) <= 0.3, w, f"ligne {k + 1} posée sur une grande ligne (écart {min(res, 8 * z - res):.2f} mm, pas {8 * z} mm)")
+            n = l['h'] / (8 * z)
+            ok(abs(n - round(n)) <= 0.04, w, f"ligne {k + 1} : hauteur multiple de 8 mm × {z} ({l['h']:.2f} mm)")
+    rep = Counter(r['z'] for r in R)
+    if full:
+        ok(max(rep) >= 3, where, f'au moins une fiche doit atteindre ×3 : {dict(rep)}')
+        print(f"  {where} BEX, répartition des agrandissements ({len(R)} versos) : " + ', '.join(f'×{str(z).replace(".", ",")} : {rep[z]}' for z in ZOOMS if rep[z]))
+    return rep
+
+
 def prof_check(page, size):
     """Espace enseignant : mot de passe, sélection, projection (question par question, correction), impression, verrouillage."""
     import os
@@ -273,6 +329,7 @@ def prof_check(page, size):
     ok(page.evaluate("getComputedStyle(document.querySelector('.btext')).color") == 'rgb(29, 63, 166)', where, 'BEX : correction en bleu')
     ok(page.locator('#xover').is_hidden(), where, 'BEX : aucun exercice ne doit dépasser une page')
     ok(page.locator('.brecto img.logo-img').count() == 3, where, 'BEX : logo en image (imprimé même sans les fonds)')
+    bex_versos_check(page, where)
     page.click('[data-g="layout"][data-v="page"]'); page.wait_for_selector('#xcorr')
     ok('portrait' in page.evaluate("document.getElementById('xpagesize').textContent"), where, 'retour en A4 portrait')
     if not page.is_checked('#xcorr'): page.click('#xcorr'); page.wait_for_selector('.xcorr')
@@ -281,6 +338,15 @@ def prof_check(page, size):
     page.emulate_media(media='screen')
     page.click('#xcorr'); page.wait_for_selector('#xpaper')
     page.click('#xback'); page.wait_for_selector('#plock')
+    if size == 'tni':
+        # Les 120 exercices en banque d'exercices : aucun verso ne déborde, zoom ×1 à ×4, répartition affichée.
+        page.click('#pclear'); page.fill('#pnums', '0-119'); page.click('#psel button')
+        page.click('#pprint'); page.wait_for_selector('#xpaper')
+        page.click('[data-g="layout"][data-v="bex"]'); page.wait_for_selector('.bsheet'); page.wait_for_timeout(500)
+        ok(page.locator('.bverso').count() == 120 and page.locator('#xover').is_hidden(), where, 'BEX : 120 versos, aucun dépassement')
+        bex_versos_check(page, where, full=True)
+        page.click('[data-g="layout"][data-v="page"]'); page.wait_for_selector('#xpaper')
+        page.click('#xback'); page.wait_for_selector('#plock')
     page.click('#plock'); page.wait_for_timeout(100)
     nav(page, '#prof'); page.wait_for_selector('#pw')
     page.reload(); page.wait_for_selector('#pw')

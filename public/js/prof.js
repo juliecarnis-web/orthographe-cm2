@@ -283,15 +283,21 @@ const PAGE_PX = 257 * 96 / 25.4; // hauteur utile d'une page A4 (297 mm − marg
 const linesFor = (ex) => (chapOf(ex.n) === '2' ? 6 : Math.min(10, ex.items.length * 2));
 // ───── Banque d'exercices (BEX) : A4 paysage, un exercice par page, correction au verso en cursive bleue sur papier Seyès
 const MM = 96 / 25.4; // pixels CSS par millimètre
-const SEYES = { w: 277, h: 170, big: 8, small: 2, marge: 24 }; // zone Seyès du verso (mm)
+const SEYES = { w: 277, h: 170, big: 8, small: 2, marge: 24, margeMax: 32 }; // zone Seyès du verso (mm), au zoom ×1
+// Agrandissement adaptatif du verso : le cahier entier est agrandi (carreaux, écriture, traits, marge). Pour chaque fiche,
+// on garde le plus grand cran pour lequel la correction tient sur le verso, en une seule page.
+export const ZOOMS = [4, 3.5, 3, 2.5, 2, 1.75, 1.5, 1.25, 1];
+const margeOf = (z) => Math.min(SEYES.marge * z, SEYES.margeMax);
 // Papier Seyès dessiné en SVG (et non en image de fond) : il s'imprime même quand le navigateur n'imprime pas les fonds
-// (Safari par défaut), avec des traits pleins, sans transparence.
-function seyesSvg() {
-  const { w, h, big, small, marge } = SEYES; let l = '';
-  for (let y = small; y < h; y += small) { const main = Math.round(y / small) % 4 === 0; if (!main) l += `<line x1="0" y1="${y}" x2="${w}" y2="${y}" stroke="#c6cdea" stroke-width="0.12"/>`; }
-  for (let x = marge + big; x < w; x += big) l += `<line x1="${x}" y1="0" x2="${x}" y2="${h}" stroke="#c6cdea" stroke-width="0.12"/>`;
-  for (let y = big; y < h; y += big) l += `<line x1="0" y1="${y}" x2="${w}" y2="${y}" stroke="#7d84c4" stroke-width="0.25"/>`;
-  l += `<line x1="${marge}" y1="0" x2="${marge}" y2="${h}" stroke="#d9403a" stroke-width="0.35"/>`;
+// (Safari par défaut), avec des traits pleins, sans transparence. Au zoom z, tout est multiplié par z (traits : ×2,5 au plus).
+function seyesSvg(z = 1) {
+  const { w, h } = SEYES, big = SEYES.big * z, small = SEYES.small * z, marge = margeOf(z), t = Math.min(z, 2.5);
+  const r = (v) => Math.round(v * 1000) / 1000;
+  let l = '';
+  for (let k = 1; k * small < h; k++) if (k % 4) l += `<line x1="0" y1="${r(k * small)}" x2="${w}" y2="${r(k * small)}" stroke="#c6cdea" stroke-width="${r(0.12 * t)}"/>`;
+  for (let x = marge + big; x < w; x += big) l += `<line x1="${r(x)}" y1="0" x2="${r(x)}" y2="${h}" stroke="#c6cdea" stroke-width="${r(0.12 * t)}"/>`;
+  for (let k = 1; k * big < h; k++) l += `<line class="bmain" x1="0" y1="${r(k * big)}" x2="${w}" y2="${r(k * big)}" stroke="#7d84c4" stroke-width="${r(0.25 * t)}"/>`;
+  l += `<line x1="${r(marge)}" y1="0" x2="${r(marge)}" y2="${h}" stroke="#d9403a" stroke-width="${r(0.35 * t)}"/>`;
   return `<svg class="bsvg" viewBox="0 0 ${w} ${h}" width="${w}mm" height="${h}mm" aria-hidden="true"><rect width="${w}" height="${h}" fill="#ffffff"/>${l}</svg>`;
 }
 // Correction telle que l'élève l'écrit dans son cahier : la phrase juste, sans les explications pour l'enseignant.
@@ -303,15 +309,41 @@ function cahierLine(ex, it) {
   if (why && chapOf(ex.n) === '5') c += ` → ${why[1].replace(/^pas de -e muet : /, 'pas de -e muet : ')}`;
   return typo(c);
 }
-// Place la première ligne d'écriture exactement sur une grande ligne du Seyès (toutes les lignes font 8 mm).
-function alignSeyes(root) {
-  root.querySelectorAll('.btext').forEach((t) => {
-    t.style.paddingTop = '0px';
-    const probe = document.createElement('span'); probe.className = 'bprobe'; t.firstElementChild?.prepend(probe);
-    const base = probe.getBoundingClientRect().top - t.getBoundingClientRect().top; probe.remove();
-    const target = 2 * SEYES.big * MM; // la première ligne d'écriture est la 2e grande ligne
-    t.style.paddingTop = `${Math.max(0, target - base)}px`;
-  });
+// Titre de la leçon, écrit en rouge en première ligne comme dans le cahier : « Orthographe : titre (12) ».
+export const titreCahier = (ex) => `Orthographe : ${chap(ex).titre} (${ex.n.padStart(2, '0')})`;
+
+// Applique le zoom z à un verso (écriture, interligne, marge) — sans le SVG, redessiné une seule fois à la fin.
+function setZoom(v, z) {
+  const t = v.querySelector('.btext');
+  v.dataset.z = String(z);
+  t.style.setProperty('--z', z);
+  t.style.setProperty('--zn', Math.min(z, 2));
+  t.style.setProperty('--zt', Math.min(z, 2.5));
+  t.style.setProperty('--marge', `${margeOf(z)}mm`);
+  t.style.paddingTop = '0px';
+}
+// Mise en page de tous les versos, par lots : toutes les fiches essaient ×4, puis seules celles qui débordent essaient le
+// cran suivant, etc. Chaque lot groupe les écritures puis les lectures du DOM. La première ligne d'écriture est posée
+// sur une grande ligne (la 1re à partir de ×2, la 2e en dessous), et toutes les lignes font 8 mm × z.
+function layoutVersos(root) {
+  const versos = [...root.querySelectorAll('.bverso')];
+  let pending = versos;
+  for (const z of ZOOMS) {
+    if (!pending.length) break;
+    pending.forEach((v) => setZoom(v, z)); // écritures
+    const probes = pending.map((v) => { const p = document.createElement('span'); p.className = 'bprobe'; v.querySelector('.btext .bline').prepend(p); return p; });
+    const bases = pending.map((v, k) => probes[k].getBoundingClientRect().top - v.querySelector('.btext').getBoundingClientRect().top); // lectures
+    probes.forEach((p) => p.remove());
+    pending.forEach((v, k) => { // écritures
+      const target = (z >= 2 ? 1 : 2) * SEYES.big * z * MM;
+      v.querySelector('.btext').style.paddingTop = `${Math.max(0, target - bases[k])}px`;
+    });
+    const fits = pending.map((v) => { const t = v.querySelector('.btext'); return t.scrollHeight <= t.clientHeight + 1 && t.scrollWidth <= t.clientWidth + 1; }); // lectures
+    pending = z === ZOOMS.at(-1) ? [] : pending.filter((_, k) => !fits[k]);
+  }
+  // Le papier Seyès est redessiné une fois, au zoom retenu.
+  versos.forEach((v) => { const z = Number(v.dataset.z); if (v.dataset.svgz !== v.dataset.z) { v.querySelector('.bsvg').outerHTML = seyesSvg(z); v.dataset.svgz = v.dataset.z; } });
+  return versos.filter((v) => { const t = v.querySelector('.btext'); return t.scrollHeight > t.clientHeight + 1 || t.scrollWidth > t.clientWidth + 1; }).map((v) => `${v.dataset.c} (correction)`);
 }
 function fitRecto(root) {
   const over = [];
@@ -322,7 +354,6 @@ function fitRecto(root) {
     while (!ok() && z > 0.92) { z -= 0.05; box.style.setProperty('--bz', z.toFixed(2)); }
     if (!ok()) over.push(r.dataset.n);
   });
-  root.querySelectorAll('.bverso').forEach((v) => { const t = v.querySelector('.btext'); if (t.scrollHeight > SEYES.h * MM + 1) over.push(`${v.dataset.c} (correction)`); });
   return over;
 }
 
@@ -347,7 +378,7 @@ export function printView(ctx, list, cfg, save) {
     </section>`;
   const bexVerso = (ex) => `<section class="bsheet bverso xverso" data-c="${ex.n}">
       <header class="btop"><span class="bsub">Correction de l’exercice</span><span class="bnum">${ex.n}</span><span class="bch">${esc(chap(ex).titre)}</span></header>
-      <div class="bseyes">${seyesSvg()}<div class="btext">${ex.items.map((it, k) => `<p class="bline">${ex.items.length > 1 ? `<span class="bno">${k + 1})</span> ` : ''}${cahierLine(ex, it)}</p>`).join('')}</div></div>
+      <div class="bseyes">${seyesSvg()}<div class="btext"><p class="bline btitre">${esc(titreCahier(ex))}</p>${ex.items.map((it, k) => `<p class="bline">${ex.items.length > 1 ? `<span class="bno">${k + 1})</span>` : ''}${cahierLine(ex, it)}</p>`).join('')}</div></div>
     </section>`;
   const body = bex
     ? list.map((ex) => bexRecto(ex) + bexVerso(ex)).join('')
@@ -391,16 +422,20 @@ export function printView(ctx, list, cfg, save) {
   if (bex) {
     const layout = () => {
       paper.style.zoom = '';
-      alignSeyes(paper);
-      const over = fitRecto(paper);
+      const over = [...fitRecto(paper), ...layoutVersos(paper)];
       const m = $('#xover');
       if (m) { m.hidden = !over.length; m.innerHTML = over.length ? `Attention : l’exercice ${over.join(', ')} dépasse une page (le verso ne serait plus en face). Décochez les lignes ou imprimez-le à part.` : ''; }
       // À l'écran seulement : les pages paysage sont réduites pour tenir dans la fenêtre.
       const w = 297 * MM + 24; paper.style.zoom = innerWidth < w ? String(Math.max(0.3, (innerWidth - 24) / w)) : '';
     };
     layout();
+    // La cursive change la largeur du texte : on recalcule quand les polices sont prêtes.
     document.fonts?.ready.then(() => { if (document.body.contains(paper)) layout(); });
-    window.addEventListener('beforeprint', () => { if (document.body.contains(paper)) { paper.style.zoom = ''; alignSeyes(paper); } });
+    // Une image chargée après coup ne relance que le recto, en un seul passage par image (regroupé).
+    let raf = 0;
+    const recto = () => { if (raf) return; raf = requestAnimationFrame(() => { raf = 0; if (!document.body.contains(paper)) return; const z = paper.style.zoom; paper.style.zoom = ''; fitRecto(paper); paper.style.zoom = z; }); };
+    paper.querySelectorAll('.brecto img').forEach((im) => { if (!im.complete) im.addEventListener('load', recto, { once: true }); });
+    window.addEventListener('beforeprint', () => { if (document.body.contains(paper)) { paper.style.zoom = ''; layoutVersos(paper); } });
     window.addEventListener('afterprint', () => { if (document.body.contains(paper)) layout(); });
   } else {
     // Un exercice plus haut qu'une page peut être coupé (sinon il laisserait une page presque vide).
