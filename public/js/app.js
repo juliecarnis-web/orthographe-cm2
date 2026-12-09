@@ -1,6 +1,7 @@
 // Orthographe CM2 — routeur et écrans : Accueil, Apprendre, Réviser, S'entraîner.
 import { NOTIONS, byId } from './content/notions.js';
 import { mountProf } from './prof.js';
+import { HUB, hubSend, hubDoneHtml, hubCatalogue } from './hub.js';
 import { TEXTS } from './content/corpus.js';
 import { makeModel, makeSet, makeExercise, setConjMode, setSupport, bandsOf, BRUT_IDS } from './gen/index.js';
 import { renderVizList } from './viz.js';
@@ -95,7 +96,8 @@ function learnSelect() {
   $('#go').addEventListener('click', () => startLearn(orderedIds(selected)));
 }
 
-const PHASES = ['Je retiens', 'Ma méthode', 'Exemple guidé', 'À toi de jouer'];
+// Depuis l'accueil « Je révise, je mémorise » : Apprendre = relire la leçon (sans « À toi de jouer », qui est l'activité S'entraîner).
+const PHASES = ['Je retiens', 'Ma méthode', 'Exemple guidé', 'À toi de jouer'].slice(0, HUB ? 3 : 4);
 
 function startLearn(ids) {
   const L = { ids, i: 0, phase: 0, pstep: 0, mstep: 0, model: null, exs: [], ei: 0, results: [], ex: null, ctl: null };
@@ -143,12 +145,12 @@ function startLearn(ids) {
         ${L.mstep ? `<div class="sol-wrap"><h3>Je réfléchis à voix haute</h3><ol class="sol model-reveal" aria-live="polite">${steps}</ol>${L.mstep >= 3 ? `<div class="viz-row two">${renderVizList(m.viz)}</div>` : ''}</div>` : ''}
         ${done ? `<div class="fb ok" style="margin-top:16px"><strong class="v">Réponse</strong><span class="ans">${m.answerHtml}</span></div>` : ''}
         <div class="actions">
-          ${done ? '<button class="btn ghost" id="again">↺ Revoir l\'exemple</button><button class="btn big" id="next">À toi de jouer →</button>'
+          ${done ? '<button class="btn ghost" id="again">↺ Revoir l\'exemple</button><button class="btn big" id="next">' + (HUB ? 'J’ai fini ma leçon ✓' : 'À toi de jouer →') + '</button>'
                  : `<button class="btn big" id="step">${L.mstep ? 'Étape suivante →' : 'Montre-moi la méthode →'}</button>`}
         </div></div>`, { title: n.short });
       $('#step')?.addEventListener('click', () => { L.mstep++; render(); });
       $('#again')?.addEventListener('click', () => { L.mstep = 0; render(); });
-      $('#next')?.addEventListener('click', () => goPhase(3));
+      $('#next')?.addEventListener('click', () => (HUB ? (location.hash = '#accueil') : goPhase(3)));
       if (L.mstep) $('#step, #next')?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
     } else {
       if (!L.exs.length) {
@@ -316,8 +318,22 @@ function runTraining(ids, cfg, presetItems = null, opts = {}) {
 const regen = (ex) => (ex.concept ? buildConcept(ex.notion, Number(ex.key.split('|')[2])) : makeExercise(ex.notion, ex.level, Math.random, { brut: !!ex.brut }));
 
 // ───────────────────────────── Routeur ─────────────────────────────
+// Depuis l'accueil « Je révise, je mémorise » (voir hub.js) : liste des chapitres, démarrage direct, fin signalée.
+function hubRoute(path) {
+  if (path === 'catalogue') { hubCatalogue(NOTIONS.filter((n) => n.ready)); return true; }
+  if (path === '' || path === 'accueil') { mount(null); setView(hubDoneHtml(), { title: 'Terminé' }); hubSend('fini'); return true; }
+  const p = params(), ids = orderedIds(idsFromParams(p)), q = Number(p.get('q')) || 8;
+  if (!p.has('auto') || !ids.length) return false;
+  if (path === 'apprendre') startLearn(ids);
+  else if (path === 'reviser') runTraining(ids, { count: q, time: 0 }, null, { concept: true });
+  else if (path === 'entrainer') runTraining(ids, { count: q, level: 'adapt', time: 0, spread: 'mix', conj: 'mix', support: 'toutes' });
+  else return false;
+  return true;
+}
+
 function route() {
   const path = location.hash.replace(/^#\/?/, '').split('?')[0].replace(/\/$/, '');
+  if (HUB && hubRoute(path)) return;
   $$('#nav a').forEach((a) => (a.dataset.r === path ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')));
   document.body.classList.remove('tni-play');
   if (path === 'apprendre') learnSelect();
