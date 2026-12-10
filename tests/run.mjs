@@ -214,6 +214,59 @@ for (const [id, qs] of Object.entries(QCM)) {
   ok(buildConceptSet({ ids: [id], count: 10 }).length === Math.min(10, qs.length), `qcm ${id}`, 'série');
 }
 
+// ───── 6 bis. Banque de QCM : 40 questions par chapitre, propositions distinctes, typographie, doublons ─────
+{
+  const { createHash } = await import('node:crypto');
+  // Empreintes des questions d'origine de chaque chapitre (version en ligne avant l'ajout) : elles ne doivent pas changer.
+  // Chapitre 00 : 10 questions d'origine (la question « Comment s'écrit le mot qui sert à montrer… » a été retirée à la demande de l'enseignante).
+  const ORIG = { '00': 'caa3ff63b036ef45', '01': 'edfbcba094a22b7e', '02': '1befd84b215849f6', '03': 'c3d11c7659701893', '04': '2551993e96bea8a8', '05': '47e5eec2dcf6346d', '06': 'dd28656be9964b1a', '07': 'a2b1dcb1b640740d', '08': 'a81fc53598c316ef', '09': '94d0e109757b0903', '10': '8dae4d888d477918', '11': '28f71ad79bc93377' };
+  const MIN = 40;
+  const NO = (id) => (id === '00' ? 10 : 11); // nombre de questions d'origine
+  // Normalisation : casse, espaces, ponctuation et apostrophes droites ou courbes comptées comme identiques.
+  const norm = (t) => String(t).normalize('NFC').replace(/<[^>]+>/g, '').replace(/[’']/g, "'").toLowerCase().replace(/[\s  .,;:!?«»…()\-–—"]+/g, '');
+  const strip = (t) => String(t).replace(/<[^>]+>/g, '');
+  const seen = new Map();
+  for (const id of Object.keys(ORIG)) {
+    const qs = QCM[id] || [];
+    ok(qs.length >= MIN, `qcm ${id}`, `au moins ${MIN} questions (${qs.length})`);
+    const h = createHash('sha256').update(JSON.stringify(qs.slice(0, NO(id)))).digest('hex').slice(0, 16);
+    ok(h === ORIG[id], `qcm ${id}`, 'les questions existantes doivent rester présentes et inchangées (même ordre, même texte)');
+    qs.forEach(([q, good, bad, why], i) => {
+      const w = `qcm ${id}-${i + 1}`;
+      const opts = [good, ...bad];
+      ok(opts.length === 4 && new Set(opts.map(norm)).size === 4 && opts.every((o) => norm(o)), w, `4 propositions distinctes : ${opts.join(' / ')}`);
+      ok(strip(why).trim().length > 5, w, 'explication non vide');
+      const key = norm(q) + '|' + norm(good);
+      ok(!seen.has(key), w, `question en double avec ${seen.get(key)}`);
+      seen.set(key, w);
+      if (i < NO(id)) return;
+      // Typographie française des nouvelles questions.
+      for (const t of [q, good, ...bad, why]) {
+        ok(!t.includes("'"), w, `apostrophe droite : ${t}`);
+        ok(!/(^|[^  ])[?!;:]/.test(strip(t)), w, `espace insécable manquante avant ? ! : ; → ${t}`);
+        ok(!/«(?! )/.test(t) && !/(?<! )»/.test(t), w, `espace insécable manquante dans les guillemets → ${t}`);
+      }
+      // Une proposition qui est une phrase (majuscule, au moins 3 mots) finit par . ! ? — sauf un extrait recopié de l'énoncé ou une étiquette « x : … ».
+      for (const o of opts) if (/^\p{Lu}/u.test(o) && o.split(/\s+/).length >= 3 && !norm(q).includes(norm(o)) && !o.includes('\u00a0: ')) ok(/[.!?]$/.test(o), w, `phrase proposée sans point final : ${o}`);
+      for (const m of q.matchAll(/« ([^»]*?___[^»]*?) »/g)) ok(/[.!?]$/.test(m[1]) && /^(\p{Lu}|_)/u.test(m[1]), w, `phrase à compléter : majuscule et point final → ${m[1]}`);
+    });
+  }
+  // Questions trop proches dans toute la banque (énoncé et propositions), dès qu'une nouvelle question est en jeu.
+  const tok = (t) => new Set(String(t).normalize('NFC').toLowerCase().replace(/<[^>]+>/g, '').replace(/[’']/g, "'").replace(/[^\p{L}\p{N}' ]+/gu, ' ').split(/\s+/).filter((x) => x.length > 2));
+  const jac = (a, b) => { let n = 0; for (const x of a) if (b.has(x)) n++; return n / (a.size + b.size - n || 1); };
+  const all = Object.entries(QCM).flatMap(([id, qs]) => qs.map(([q, g, b], i) => ({ w: `${id}-${i + 1}`, fresh: i >= NO(id), st: tok(q), op: tok([g, ...b].join(' ')) })));
+  let close = 0;
+  for (let a = 0; a < all.length; a++) for (let b = a + 1; b < all.length; b++) {
+    const x = all[a], y = all[b];
+    if (!x.fresh && !y.fresh) continue;
+    const s1 = jac(x.st, y.st), s2 = jac(x.op, y.op);
+    const sc = (s1 + s2) / 2;
+    total++;
+    if (sc >= 0.7 || (s1 >= 0.85 && s2 >= 0.6)) { close++; fail(`qcm ${x.w} / ${y.w}`, `questions trop proches (énoncé ${s1.toFixed(2)}, propositions ${s2.toFixed(2)})`); }
+  }
+  console.log(`  QCM : ${Object.values(QCM).reduce((n, q) => n + q.length, 0)} questions, ${close} paire(s) trop proche(s).`);
+}
+
 // ───── 7. Séances ─────
 {
   const ids = Object.keys(GENS);

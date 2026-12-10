@@ -353,6 +353,30 @@ def prof_check(page, size):
     ok(page.evaluate("() => !localStorage.getItem('cm2-orthographe-prof') && !sessionStorage.getItem('cm2-orthographe-prof')"), where, 'Verrouiller doit oublier le mot de passe')
 
 
+def qcm_tni_check(page):
+    """Toutes les questions de QCM, au TNI, en mode « En classe » QCM : aucun défilement, texte d'au moins 16 px."""
+    where = '[tni] QCM au TNI'
+    total = 0
+    for n in READY:
+        page.goto(f'http://127.0.0.1:{PORT}/#classe?n={n}&m=qcm&c=60&t=0'); page.wait_for_selector('#launch')
+        page.click('#launch'); page.wait_for_selector('.flash')
+        nb = int(page.inner_text('.fcount').split('/')[1])
+        seen = set()
+        for k in range(nb):
+            page.wait_for_selector('.fq')
+            seen.add(page.inner_text('.flash'))
+            for state in ('question', 'réponse'):
+                h = page.evaluate('() => [document.documentElement.scrollHeight, innerHeight, document.documentElement.scrollWidth, innerWidth, Math.min(...[...document.querySelectorAll(".fq, .fchoices *, .fans .val, .fwhy")].filter(e => e.offsetParent && e.textContent.trim()).map(e => parseFloat(getComputedStyle(e).fontSize)))]')
+                ok(h[0] <= h[1] + 2 and h[2] <= h[3] + 2, f'{where} {n} écran {k + 1} ({state})', f'défilement {h[:4]}')
+                ok(h[4] >= 16, f'{where} {n} écran {k + 1} ({state})', f'texte de {h[4]} px')
+                if state == 'question':
+                    page.keyboard.press('Space'); page.wait_for_selector('.fans')
+            page.keyboard.press('ArrowRight')
+        ok(len(seen) == nb, f'{where} {n}', f'{nb} questions attendues, {len(seen)} affichées')
+        total += len(seen)
+    print(f'  {where} : {total} questions vérifiées')
+
+
 def main():
     srv = serve()
     exe = shutil.which('google-chrome') or shutil.which('chromium')
@@ -381,6 +405,8 @@ def main():
             flow_class(page, size)
             flow_class(page, size, support='longue')
             flow_class(page, size, mode='qcm')
+            if size == 'tni':  # en dernier : l'écran de réglages garde le nombre d'écrans choisi
+                qcm_tni_check(page)
             print(f'  {size} : parcours terminés (types vus en Apprendre : {", ".join(sorted(kinds))})')
             ctx.close()
         browser.close()

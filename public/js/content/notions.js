@@ -273,7 +273,7 @@ const CONTENT = {
       traps: [
         `<b>ces / ses</b> : ces enfants-là (je montre) ≠ ses enfants (les siens).`,
         `<b>c'est / s'est</b> : c'est = cela est ; s'est est suivi d'un participe passé (il s'est levé).`,
-        `<b>ça / sa</b> : ça = cela ; sa = la sienne. Ça prend une cédille et un accent grave.`,
+        `<b>ça / sa</b> : ça = cela ; sa = la sienne. Ça prend une cédille, sans accent.`,
       ],
       viz: [{ t: 'html', html: `<figure class="ctab-wrap"><figcaption>s ou c ?</figcaption><table class="ctab homtab"><tbody><tr><td>ce, cet, cette, ces</td><td>je montre : ce…-là (ce chien, ces chiens-là)</td></tr><tr><td>sa, ses</td><td>à lui, à elle : la sienne, les siens</td></tr><tr><td>se, s'</td><td>verbe pronominal : je me…, tu te…, il se…</td></tr><tr><td>c', ça</td><td>cela : c'est = cela est ; ça = cela</td></tr></tbody></table></figure>` }],
     },
