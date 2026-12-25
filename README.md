@@ -270,3 +270,9 @@ Mon choix s’applique en attendant votre réponse (« 1 ok, 2 retirer… »).
 1. **Numéro de l’exercice dans le titre** : sur 2 chiffres (00 à 99), mais 3 chiffres pour 100 à 119 (« (105) »), qui ne s’écrivent pas sur 2 chiffres. *Autre option : n’écrire que le numéro dans le chapitre.*
 2. **Titre** : c’est le titre du chapitre du manuel (« J’accorde le verbe avec le sujet »), pas le nom court de la notion de l’appli. *Autre option : le nom court (« accord sujet-verbe »).*
 3. **Corrections les plus longues** (chapitre 5 avec les raisons, textes du chapitre 2) : elles restent à ×2 ou ×2,5. Aucune ne descend sous ×2.
+
+## Pont avec « Dans ma classe ! »
+Trois changements seulement : `public/js/pont-prof.js` (commun à toutes les applis), `public/js/pont-appli.js` (propre à cette appli) et une ligne d'import dans `public/js/app.js`.
+Le pont est inactif quand l'appli est ouverte normalement. Il n'obéit qu'à l'adresse écrite dans `ORIGINES` (`pont-prof.js`), et ne donne les exercices qu'avec le mot de passe de l'espace enseignant, qui n'est enregistré nulle part.
+La fiche (PDF, modelage) et la projection d'un exercice sont celles de l'appli : le pont utilise ses boutons « Préparer le PDF » et « Projeter au TNI » (`#pprint`, `#pplay`) et la classe `.xex`. Garder ces noms si `prof.js` change.
+Tests : `node tests/pont.mjs`.

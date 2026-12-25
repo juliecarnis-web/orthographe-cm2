@@ -2,6 +2,7 @@
 import { NOTIONS, byId } from './content/notions.js';
 import { mountProf } from './prof.js';
 import { HUB, hubSend, hubDoneHtml, hubCatalogue } from './hub.js';
+import { PONT } from './pont-prof.js'; // pont avec « Dans ma classe ! » : inactif hors de ce site
 import { TEXTS } from './content/corpus.js';
 import { makeModel, makeSet, makeExercise, setConjMode, setSupport, bandsOf, BRUT_IDS } from './gen/index.js';
 import { renderVizList } from './viz.js';
